@@ -41,3 +41,5 @@ We've connected to our server via the command line. Now we'll use a handy tool m
      * Server: Your IP address, from above
      * Username: root
      * Password: new password you created in Part II
+
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_connect.png)
