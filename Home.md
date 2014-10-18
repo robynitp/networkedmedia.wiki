@@ -32,3 +32,12 @@ Welcome to the Networked Media wiki!
 **Part III : FTP** (Cyberduck or other FTP Client)
 
 We've connected to our server via the command line. Now we'll use a handy tool make it easy to upload files to our server. The method for uploading/and downloading files we're using is called FTP, or **File Transfer** Protocol. There are many different applications that let you connect via FTP, just like there are many different applications that let you connect to email -- Outlook, Mail, etc. One such FTP application, aka [FTP client](http://en.wikipedia.org/wiki/Comparison_of_FTP_client_software), is [Cyberduck](https://cyberduck.io/). 
+
+1. In Cyberduck, click "Open Connection"
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_open_connection.png)
+1. From the dropdown at the top, choose "SFTP (SSH File Transfer Protocol)"
+1. Fill in the following details:
+
+     * Server: Your IP address, from above
+     * Username: root
+     * Password: new password you created in Part II
