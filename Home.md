@@ -43,3 +43,6 @@ We've connected to our server via the command line. Now we'll use a handy tool m
      * Password: new password you created in Part II
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_connect.png)
+
+1. Once connected, you'll see, by default, the contents of the "root" folder on your server. There is nothing in the folder yet. To upload files here, drag them into this window.
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_connected.png)
