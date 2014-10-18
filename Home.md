@@ -13,7 +13,7 @@ Welcome to the Networked Media wiki!
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/digital_ocean_create_droplet.png)
 
-** Part II: Command Line
+**Part II: Command Line**
 
 1. Look for an email from Digital Ocean with the credentials for your newly created droplet. You will get an IP address, and a password. The default username is always "root".
 1. Using Terminal on Mac (or PuTTY on Windows) you can connect to your droplet. Digital Ocean makes you log in this way first and change your password before you can do anything else. In a terminal window, type:
