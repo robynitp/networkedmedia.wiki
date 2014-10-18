@@ -19,5 +19,12 @@ Welcome to the Networked Media wiki!
 1. Using Terminal on Mac (or PuTTY on Windows) you can connect to your droplet. Digital Ocean makes you log in this way first and change your password before you can do anything else. In a terminal window, type:
 
    `ssh root@YOUR.IP.ADDRESS`
+    
+    Instead of *YOUR.IP.ADDRESS*, type the IP address from the Digital Ocean email -- it is a series of numbers separated by dots.
+1. If you get a question about "RSA key fingerprint", say "yes"
+1. Type the password from the email. Then once logged in, it will prompt you for the password once more and ask you to choose a new password. Remember your new password!
+1. Make sure node is installed. Type:
 
-But instead of *YOUR.IP.ADDRESS* type the IP address from the Digital Ocean email -- it is a series of numbers separated by dots.
+   `which node`
+   
+   You should get something like `/usr/local/bin/node` in response. If you get no response, it means node is not installed. You may need to re-create your droplet or [install node manually](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server). 
