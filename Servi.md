@@ -1,3 +1,5 @@
+If you've hosted a web site with a company like Dreamhost, Bluehost, or GoDaddy, you may be familiar with uploading files via FTP and having them immediately appear on your web site. That's because in shared hosting services like those, all the server set-up has been done for you behind the scenes. We're going to do things differently in order to explore how a server works.
+
 ## What is Node?
 
 ## What is Servi?
