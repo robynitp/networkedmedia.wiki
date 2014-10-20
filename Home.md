@@ -67,9 +67,9 @@ Class will culminate final projects. You are expected to push your abilities to 
 Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
 
 ### Week 3: HTML meets Javascript -- the DOM
-HTML and CSS continued
-
-JavaScript Events: Manipulating the Document Object Model
+* HTML and CSS continued
+* Manipulating the Document Object Model with Javascript
+* JavaScript Events
 
 ### Week 4: Consuming Data
 * HTML Forms
