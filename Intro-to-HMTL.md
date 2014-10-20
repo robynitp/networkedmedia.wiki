@@ -1,4 +1,8 @@
-## Intro to HTML
+**Go here instead: http://itp.robynoverstreet.com/html-intro/ **
+
+
+# ----- 
+# ----- 
 
 HTML is a markup language. It’s not a programming language because it doesn’t understand logic; it simply contains information about the structure and display of a document. HTML is a type of XML, or Extensible Markup Language, which is just a more general markup language.
 
