@@ -42,12 +42,12 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 ## Weekly Schedule
 ### Week 1
-Full details: [[Week 1 Notes]]
+ 
+* What is "networked media"?
+* Client-Server and HTTP
+* Introduction to HTML and CSS
 
-Introduction 
-   * What is "networked media"
-   * Client-Server and HTTP
-   * Introduction to HTML and CSS
+**Details:** [[Week 1 Notes]]
 
 **Assignments**
 
