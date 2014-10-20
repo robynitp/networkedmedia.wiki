@@ -37,4 +37,4 @@ Our first use for Servi is going to be to serve static HTML files on Digital Oce
    
    and save the new project.
 1. Now servi will look in a directory called "public" for the files. That directory doesn't exist yet, so we need to create it. Outside of Servi, navigate to the Servi project directory that you created, and make a directory called "public" (You can call it anything you want as long as it matches the name in the code. You might call it "www", for example.)
-1. Servi is set up to recognize a page called *index.html* as the home page in a directory. Create an HTML page called "index.html" and save it in your "public" (or whatever you named it) directory.
+1. Servi is set up to recognize a page called *index.html* as the home page in a directory. Create an HTML page called "index.html" and save it in your "public" (or whatever you named it) directory. Here's a simple HTML page you can copy-paste: https://github.com/robynitp/networkedmedia/blob/master/1-html/basic.html
