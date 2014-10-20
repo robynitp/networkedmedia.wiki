@@ -52,11 +52,13 @@ Introduction
    * Introduction to HTML and CSS
 
 **Assignments**
+
 1. Add the URL to your class blog to the google doc ( link to document will be distributed via email and in class )
 1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
-1. Write a response to the readings on your blog. 
+1. Write a short response to the reading on your blog.
      * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
-     * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
+1. Make some hypertext art! Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work.
+    *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects)
 
 ### Week 2
 Programming in JavaScript JavaScript Basics with p5.js
