@@ -3,6 +3,8 @@
 
 [[Web Servers with Servi]]
 
+For HTML and CSS work, download [Sublime](http://www.sublimetext.com/) OR [TextWrangler](http://www.barebones.com/products/textwrangler/), OR a text editor of your choice.
+
 ### HTML and CSS  
 
 [[Intro to HTML]]
