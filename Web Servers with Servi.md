@@ -53,11 +53,11 @@ Now we need to get the project from the Servi IDE out to the real web. Here's ho
 
 1. Under the *File* menu in Servi, choose *Export*. 
 1. This will create a new file, called server-exported.js, along with the other files and directories in the project: 
-    * server.js Your main javascript file, works only within Servi IDE.
-    * public/ The directory you created with 1 or more html files
-    * node_modules/ Directory created by Servi
-    * package.json File created by Servi
-    * server-exported.js A version of your original servi.js file, created by Servi. This one will work outside the Servi IDE.
+    * __server.js__ Your main javascript file, works only within Servi IDE.
+    * __public/__ The directory you created with 1 or more html files
+    * __node_modules/__ Directory created by Servi
+    * __package.json__ File created by Servi
+    * __server-exported.js__ A version of your original servi.js file, created by Servi. This one will work outside the Servi IDE.
 1. Upload **all** of these files to Digital Ocean via FTP (Cyberduck)
 1. In the command line, ssh to your server (see the "Digital Ocean Set-up" page of this wiki for info) and navigate to the folder that contains *server-exported.js*. Once there, type:
 
