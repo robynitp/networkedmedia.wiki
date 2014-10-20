@@ -13,8 +13,7 @@ information is usually stored outside of the main HTML, so that an HTML
 document can focus on the information it intends to deliver.
 
 As an added advantage, an HTML page can change its entire look by just
-applying a different style sheet. [CSS Zen Garden][]
-[<http://www.csszengarden.com/>] is a popular site that demonstrates
+applying a different style sheet. [CSS Zen Garden](http://www.csszengarden.com/) is a popular site that demonstrates
 this concept — it provides designers with an HTML document and invites
 them to submit CSS that implements a design without changing the
 original HTML. A quick look at the site shows you how vastly differently
