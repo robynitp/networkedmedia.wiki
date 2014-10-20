@@ -368,3 +368,45 @@ horizontal navigation bar.
       }
 
   [boxModel]: http://itp.robynoverstreet.com/wp-content/uploads/2014/06/boxModel.png
+
+Floating
+--------
+
+To allow elements to flow around each other horizontally, CSS uses
+floating. Floating is similar to what you might think of in the print
+world as wrapping. Elements can float to the left or the right, allowing
+other elements to fill in the horizontal space next to them. Think of a
+page with a narrow sidebar down the right side and a wider content
+section to its left. The sidebar is most likely floated right.
+
+[![sidebar][]][sidebar]
+
+To position two boxes side-by-side on a page, we need to first give them
+widths so that they can reasonably both fit in the area of the browser.
+For instance, the browser window may be 1000 pixels wide, so we could
+make both boxes 400px just to make sure we have enough room. This would
+be plenty of space for most windows, but keep in mind that if the user
+makes the window smaller than the two boxes, then they’ll stack
+vertically. You can try this out by changing the size of your browser
+window.
+
+Here’s what the CSS would look like:
+
+        #box1{
+            width:400px;
+            margin-right: 25px;
+            float:left;
+        }
+        #box2{
+            width:400px;
+            float:left;
+        }
+
+Notice that both of these boxes are floated left, and the first one has
+a right margin of 25px. This will make them sit next to each other on
+the left side of the page with a 25px gutter between them. You could
+also float the second box to the right, and it would stick to the far
+right of the page, making the size of the gutter vary depending on the
+size of the window.
+
+  [sidebar]: http://itp.robynoverstreet.com/wp-content/uploads/2014/06/sidebar.png
