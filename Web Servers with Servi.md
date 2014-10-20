@@ -1,13 +1,12 @@
 If you've hosted a web site with a company like Dreamhost, Bluehost, or GoDaddy, you may be familiar with uploading files via FTP and having them immediately appear on your web site. That's because in [shared hosting services] (https://en.wikipedia.org/wiki/Shared_web_hosting_service) like these, the server set-up has been done for you behind the scenes. We're going to do things differently in order to explore how a server works. Instead of using a pre-installed server software, we're going to program our own simple server using Node.js and a tool to simplify the process of building a web server in Node, called Servi.js.
 
-## What is Node?
+### What is Node?
 Javascript has been around since the early days of the web. Until recently, it was something used exclusively in a web browser -- on the *"client side"* or *"front end"*, as you'll hear it called. With [Node.js](http://nodejs.org/), Javascript runs on the server side, or *"back end"*. Node is a new player in server-side programming languages; some of the more established ones you may have heard of are PHP, Ruby, and Python. 
 
 One nice thing about node is that, since it's Javascript, the programming language is the same on both the front end and back end. That makes it a great choice for this class, where we're learning a lot of things quickly about both the client side and the server side.
 
-## What is Servi?
+### What is Servi?
 ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](https://github.com/antiboredom/servi.js/wiki) to wrap some of the common tasks for building web servers in Node.js. Anything you can do in Servi, you can do in regular Node; Servi just saves you some steps. 
 
-## Why?
-
-## How?
+## Using Servi
+Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from Servi and upload it to your server via FTP. 
