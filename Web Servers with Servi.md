@@ -48,6 +48,7 @@ Our first use for Servi is going to be to serve static HTML files on Digital Oce
 
 ### Exporting from Servi IDE
 Now we need to get the project from the Servi IDE out to the real web. Here's how:
+
 1. Under the *File* menu in Servi, choose *Export*. 
 1. This will create a new file, called server-exported.js, along with the other files and directories in the project: 
     * server.js Your main javascript file, works only within Servi IDE.
@@ -55,3 +56,9 @@ Now we need to get the project from the Servi IDE out to the real web. Here's ho
     * node_modules/ Directory created by Servi
     * package.json File created by Servi
     * server-exported.js A version of your original servi.js file, created by Servi. This one will work outside the Servi IDE.
+1. Upload **all** of these files to Digital Ocean via FTP (Cyberduck)
+1. In the command line, ssh to your server (see the Home page of this wiki for info) and navigate to the folder that contains *server-exported.js*. Once there, type:
+
+    `node server-exported.js`
+
+1. Now type your server's IP address into a browser window to see if your server is serving files.
