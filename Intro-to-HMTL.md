@@ -96,3 +96,27 @@ The link tag, or &lt;a&gt; tag, is in some ways the most important tag This is w
 	You can read more on <a href="mypage.html">my page</a> or just try <a href="http://google.com">googling</a> it.
 
 The a tag requires an attribute of ‘href’, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
+
+### \<img\>
+
+The image tag is another tag that doesn’t open and close. It’s also a
+tag that requires an attribute.
+
+    <img src="opal.jpg" />
+
+In this case, the attribute you need is ‘src’, which is short for
+*source*. In other words, the source of the image: tell the tag which
+image you want to display.
+
+
+### lists \<ul\>, \<ol\>, \<li\>
+
+There are lots of reasons to use lists in HTML. They are often used to
+display navigation menus, for example:
+
+    <ul>
+
+    <li><a href="index.html">Home</a></li>
+    <li><a href="news.html">Breaking News</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
