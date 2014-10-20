@@ -42,7 +42,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 ## Weekly Schedule
 ### Week 1
-[[Week 1 Notes]]
+Full details: [[Week 1 Notes]]
 
 Introduction 
    * What is "networked media"
