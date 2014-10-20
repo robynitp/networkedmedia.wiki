@@ -17,7 +17,12 @@ Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Developm
         function run(request) {
             request.respond("Hello World");
         }
-    Save the file and call it anything you like. Store it in a new directory.
+    Save the file. A new project directory will be created.
     
     ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-hello.png)
-1. asdfs
+1. Click the Run button
+
+    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-run.png)
+1. In the Servi app, a browser window will now appear with the text "Hello World".
+
+    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-browser.png)
