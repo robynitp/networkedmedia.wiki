@@ -61,4 +61,4 @@ Now we need to get the project from the Servi IDE out to the real web. Here's ho
 
     `node server-exported.js`
 
-1. Now type your server's IP address into a browser window to see if your server is serving files.
+1. Now type your server's IP address into a browser window to see if your server is serving files. You may need to add the port number 3000 after the IP address. For example, 123.45.12.12:3000 
