@@ -120,3 +120,48 @@ display navigation menus, for example:
         <li><a href="about.html">About Us</a></li>
         <li><a href="contact.html">Contact Us</a></li>
     </ul>
+
+The \<ul\> tag, or unordered list tag, encloses each of the list items,
+which are wrapped in \<li\> tags. In the example above, each list item
+consists of a link, so you have \<a\> tags too.
+
+When you need a numbered list, use the \<ol\>, or ordered list, tag:
+
+    <h1>Top 5 complaints</h1>
+    <ol>
+        <li>It's too loud.</li>
+        <li>I am hungry.</li>
+        <li>I am sleepy.</li>
+        <li>I hate the phone.</li>
+        <li>Facebook stole my identity</li>
+    </ol>
+
+### tables \<table\>,\<tr\>,\<td\>,\<th\>
+
+Tables are used to diplay data in a grid. Think, spreadsheet. Whereas
+Excel and Word show you the grid literally, in HTML, you put tags around
+the different elements in the table.
+
+The entire table begins and ends with the \<table\> tag.
+
+Next come the rows, the \<tr\> tags. Within each row, there are table
+cells, denoted by \<td\>, or table data, tags. For your table to display
+properly, there should be the same number of cells in every row.
+(There’s an exception to that: look up ‘rowspan’ and ‘colspan’ if you
+want to know.)
+
+Because we write HTML tables one row at a time, there are no columns,
+per se, as there are in Excel. However, there is the table header, or,
+\<th\> tag, which you can use in the first row of your table to label
+the columns.
+
+    <table>
+        <tr><th>Name</th><th>Number</th></tr>
+        <tr><td>Jose</td><td>154</td></tr>
+        <tr><td>Gladiola</td><td>231</td></tr>
+        <tr><td>Francois</td><td>98</td></tr>
+    </table>
+
+In the browser, you'll see this:
+
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week1/html_table.png)
