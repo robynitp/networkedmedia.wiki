@@ -44,12 +44,19 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 ## Weekly Schedule
 ### Week 1
+[[Week 1 Notes]]
+
 Introduction 
    * What is "networked media"
    * Client-Server and HTTP
    * Introduction to HTML and CSS
 
-[[Week 1 Notes]]
+**Assignments**
+1. Add the URL to your class blog to the google doc ( link to document will be distributed via email and in class )
+1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
+1. Write a response to the readings on your blog. 
+     * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
+     * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
 
 ### Week 2
 Programming in JavaScript JavaScript Basics with p5.js
