@@ -46,7 +46,8 @@ Introduction
    * What is "networked media"
    * Client-Server and HTTP
    * Introduction to HTML and CSS
-[[Digital Ocean set-up]]
+
+[[Week 1 Notes]]
 
 ### Week 2
 Programming in JavaScript JavaScript Basics with p5.js
