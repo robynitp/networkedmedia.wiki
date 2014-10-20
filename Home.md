@@ -1,10 +1,4 @@
-# Comm Lab Networked Media 
-
-![How the internet works](http://itp.robynoverstreet.com/wp-content/uploads/2013/10/comic-vlad-how-the-internet-works.png)
-
-*artwork by Vlad Gerasimov*
-
-#Syllabus
+# Comm Lab Networked Media Syllabus
 [Weekly Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule) 
 
 Fall 2014, Oct. 20 - Dec. 1
