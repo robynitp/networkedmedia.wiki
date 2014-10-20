@@ -1,35 +1,69 @@
 Comm Lab Networked Media
 
 # Syllabus
-## Week 1
+## Grades
+Grades will be determined according to the following breakdown:
+
+* Regular Assignments 40%
+* Participation and Attendance 40%
+* Final Project 20%
+* Please see ITP’s statement on Pass/Fail which states that a “Pass” is equivalent to an “A” or a “B” while anything less would be considered a “Fail”.
+
+## Blogs
+It is expected that everyone in the class will create and maintain a blog for their assignments.
+
+Be sure to email me your preferred email address and the URL to your blog.
+
+## Listserv (Google Group)
+This class is very participatory in nature and discussions will certainly take place outside of the classroom. Along with the blog, one of the primary vehicles for these discussions (as well as administrative issues) will be the Google group / listserv. Use the listserv to ask questions about homework assignments and try to answer other people’s questions when you can.
+
+## Laptops and WiFi
+Laptops and WiFi available are valuable tools for use in the classroom. Unfortunately, they can very easily be a distraction as well. Since this class is technical in nature and we’ll likely be trying code and looking at online resources laptops use will likely be very useful. We should though be courteous to one another and during discussion or student presentations laptops use should be curtailed.
+
+## Weekly Assignments
+We will have weekly assignments that are relevant to material from the previous class. These assignments are required and you should be prepared to show/talk about them in class. This is 40% of your grade.
+
+## Attendance
+Attendance is mandatory. Please inform me via email if you are going to miss a class. Habitually showing up late for class or an excessive number of absences will adversely affect your grade.
+
+## Class Participation
+This class will be participatory, you are expected to participate in discussions and give feedback to other students both in class and participate with their projects.  Be cognizant of how you interact in class discussions. If you find yourself commenting more frequently than most other people in the class, step back and give others a chance to contribute (even if you have something to say). If you tend to hesitate to join discussions, challenge yourself to jump in. Check out the ITP Rules of Play for more info on the participation philosophy.
+
+Class participation (along with attendance) is 40% of your grade.
+
+## Final Projects
+Class will culminate final projects. You are expected to push your abilities to produce something that utilizes what you have learned in the class that is useful in some manner to yourself or the world. This will comprise 20% of your grade.
+
+## Weekly Schedule
+### Week 1
 Introduction: What is "networked media", Client-Server, Basic HTTP Server, Introduction to HTML and CSS
 
-## Week 2
+### Week 2
 Programming in JavaScript JavaScript Basics with p5.js
 
-## Week 3
+### Week 3
 HTML and CSS continued
 
 JavaScript Events: Manipulating the Document Object Model
 
-## Week 4
+### Week 4
 HTML Forms
 
 Web Services: AJAX and JSON
 
-## Week 5
+### Week 5
 Server-side JavaScript: writing basic HTTP servers with Servi and Node.js
 
 Data Storage
 
 Query Strings, GET vs. POST
 
-## Week 6
+### Week 6
 Review and Wrap-up
 
 Project proposals
 
 (time permitting) Serial: Interfacing with the Arduino
 
-## Week 7
+### Week 7
 Presentations
