@@ -6,3 +6,4 @@
 * [[Week 1 Notes]]
 * [[Digital Ocean Set up]]
 * [[Web Servers with Servi]]
+* [[Intro to HTML]]
