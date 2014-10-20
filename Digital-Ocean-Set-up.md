@@ -28,7 +28,7 @@
 
 ##Part III : FTP (Cyberduck or other FTP Client)
 
-We've connected to our server via the command line. Now we'll use a handy tool make it easy to upload files to our server. The method for uploading/and downloading files we're using is called FTP, or **File Transfer** Protocol. There are many different applications that let you connect via FTP, just like there are many different applications that let you connect to email -- Outlook, Mail, etc. One such FTP application, aka [FTP client](http://en.wikipedia.org/wiki/Comparison_of_FTP_client_software), is [Cyberduck](https://cyberduck.io/). 
+We've connected to our server via the command line. Now we'll use a handy tool that makes it easy to upload files to our server. The method for uploading and downloading files we're using is called FTP, or **File Transfer** Protocol. There are many different applications that let you connect via FTP, just like there are many different applications that let you connect to email (Outlook, Mail, etc). One such FTP application, aka [FTP client](http://en.wikipedia.org/wiki/Comparison_of_FTP_client_software), is [Cyberduck](https://cyberduck.io/). Download it.
 
 1. In Cyberduck, click "Open Connection"
 
