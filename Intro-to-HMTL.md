@@ -72,7 +72,7 @@ These are header tags. h1 is the largest, then h2, etc. If you think in terms of
 
 The &lt;p&gt; tag wraps paragraphs. In general, most of the text of your page will be within p tags. The &lt;p&gt; tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is &lt;br/&gt; , or break. You’ll notice that &lt;br/&gt; has a slash at the end of it. That’s because it doesn’t wrap anything within it; it’s just a break in the text. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
 
-    &lt;p&gt;Here is my paragraph. I'd like to end this line&lt;br/&gt;and move on to the next line.&lt;/p&gt;
+    <p>Here is my paragraph. I'd like to end this line<br/>and move on to the next line.</p>
 
 Notice that in the html code, this is all one line. But in the browser, you’ll see the line break where you put the &lt;br/&gt; tag. Similarly, if you have line breaks in your code, they won’t show up unless you use the break tag.
 
@@ -82,3 +82,17 @@ Notice that in the html code, this is all one line. But in the browser, you’ll
     the next line.</p>
 
 The piece of code above will display in the browser exactly the same way the code before it does. Line breaks in your text don’t matter.
+
+### A little theory
+
+Ideally, HTML tags should tell you something about what the different parts of the document are for. If some text is in an H1 tag, it should not be because it just needs to be a certain size, but that it is the main subject — the first header– of the page. To control the look of text, the best practice is to use CSS (Cascading Style Sheets) instead of relying on the HTML for the display. The idea is to separate the content and the visual display, so that an HTML page tells you about the structure of the document but can be displayed in a variety of ways. This concept is sometimes referred to as the **Semantic Web**.
+
+### More tags
+
+#### &lt;a&gt;  The link tag. The most important tag.
+
+The link tag, or &lt;a&gt; tag, is in some ways the most important tag This is what it looks like:
+
+	You can read more on <a href="mypage.html">my page</a> or just try <a href="http://google.com">googling</a> it.
+
+The a tag requires an attribute of ‘href’, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
