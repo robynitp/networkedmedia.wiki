@@ -64,6 +64,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 * JavaScript Basics with p5.js
 
 **Assignment**
+
 Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
 
 ### Week 3: HTML meets Javascript -- the DOM
@@ -71,18 +72,40 @@ Create an animation using JavaScript and p5.js. Allow the user some ability to i
 * Manipulating the Document Object Model with Javascript
 * JavaScript Events
 
+**Assignment**
+
+Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using CSS and the DOM through JavaScript.
+
 ### Week 4: Consuming Data
 * HTML Forms
 * Web Services, APIs: AJAX and JSON
+
+**Assignment**
+
+1. Publish some JSON data online that your classmates can access. It can be anything: a list of your favorite movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to check. Link your JSON document from your blog.
+1. Create a page(s) that 
+     1. uses JSON data from an outside source, like NYC Open Data, OpenWeatherMap, or Instagram.
+     1. gets input from the user through a form
+   For example, a page that asks the user what city they are in, then shows them the weather in that city.
 
 ### Week 5: Server-side JavaScript
 * Writing basic HTTP servers with Servi and Node.js
 * Data Storage
 * Query Strings, GET vs. POST
 
+**Assignment**
+
+TBA
+
 ### Week 6: Putting the pieces together
 * Review and Wrap-up
 * Project proposals
 * (time permitting) Serial: Interfacing with the Arduino
+
+**Assignment**
+
+1. Prepare for project presentation.
+1. Document your final project on your blog. Start with the idea, include some demonstration documentation (pictures/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
+
 
 ### Week 7: Presentations
