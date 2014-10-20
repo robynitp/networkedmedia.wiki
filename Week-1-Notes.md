@@ -2,7 +2,8 @@
 
 [[Web Servers with Servi]]
 
-HTML: 
+Read up on HTML and CSS:  
+
 [[Intro to HTML]]
 
-CSS: [Intro to CSS](http://itp.robynoverstreet.com/intro-to-css/)
+[[Intro to CSS]]
