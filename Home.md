@@ -64,6 +64,9 @@ Programming in JavaScript
 
 JavaScript Basics with p5.js
 
+**Assignment**
+Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
+
 ### Week 3
 HTML and CSS continued
 
