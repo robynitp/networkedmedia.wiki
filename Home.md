@@ -7,6 +7,8 @@ Monday 3:20 - 5:50pm
 
 Instructor: Robyn Overstreet, robynover at gmail
 
+Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
+
 ## Grades
 Grades will be determined according to the following breakdown:
 
