@@ -15,7 +15,7 @@ Just as Servi.js saves you some steps in Node.js, the Servi IDE (*Integrated Dev
 
 #### Hello World
 1. Download Servi https://github.com/antiboredom/servi.js/releases
-1. Open Servi and type in the new document:
+1. Open Servi and in the new server.js document, type:
 
         function run(request) {
             request.respond("Hello World");
