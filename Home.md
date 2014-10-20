@@ -42,7 +42,10 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 ## Weekly Schedule
 ### Week 1
-Introduction: What is "networked media", Client-Server, Basic HTTP Server, Introduction to HTML and CSS
+Introduction: 
+   * What is "networked media"
+   * Client-Server and HTTP
+   * Introduction to HTML and CSS
 
 ### Week 2
 Programming in JavaScript JavaScript Basics with p5.js
