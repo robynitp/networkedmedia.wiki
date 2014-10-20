@@ -15,7 +15,7 @@ Grades will be determined according to the following breakdown:
 * Regular Assignments 40%
 * Participation and Attendance 40%
 * Final Project 20%
-* Please see ITP’s statement on Pass/Fail which states that a “Pass” is equivalent to an “A” or a “B” while anything less would be considered a “Fail”.
+* Please see [ITP’s statement on Pass/Fail](http://itp.nyu.edu/help/Help/PassFail) which states that a “Pass” is equivalent to an “A” or a “B” while anything less would be considered a “Fail”.
 
 ## Blogs
 It is expected that everyone in the class will create and maintain a blog for their assignments.
@@ -35,7 +35,7 @@ We will have weekly assignments that are relevant to material from the previous 
 Attendance is mandatory. Please inform me via email if you are going to miss a class. Habitually showing up late for class or an excessive number of absences will adversely affect your grade.
 
 ## Class Participation
-This class will be participatory, you are expected to participate in discussions and give feedback to other students both in class and participate with their projects.  **Be cognizant of how you interact in class discussions.** If you find yourself commenting more frequently than most other people in the class, step back and give others a chance to contribute (even if you have something to say). If you tend to hesitate to join discussions, challenge yourself to jump in. Check out the ITP Rules of Play for more info on the participation philosophy.
+This class will be participatory, you are expected to participate in discussions and give feedback to other students both in class and participate with their projects.  **Be cognizant of how you interact in class discussions.** If you find yourself commenting more frequently than most other people in the class, step back and give others a chance to contribute (even if you have something to say). If you tend to hesitate to join discussions, challenge yourself to jump in. Check out the [ITP Rules of Play](https://itp.nyu.edu/help/Help/RulesOfPlay) for more info on the participation philosophy.
 
 Class participation (along with attendance) is 40% of your grade.
 
