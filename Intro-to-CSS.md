@@ -137,3 +137,95 @@ the \<head\> area of the page.
     <head>
         <link rel="stylesheet" type="text/css" href="style.css" />
     </head>
+
+ID and Class Selectors
+----------------------
+
+Often, you’ll want more specific control over which tags are styled,
+beyond all paragraph tags, or all link tags. CSS selectors provide a
+great deal of precision. Some of the more common selectors allow you to
+select a tag based on its id or class attribute.
+
+For example, a div tag like this:
+
+      <div id="navigation">
+      nav bar goes here
+      </div>
+
+would be styled in CSS using the pound sign (\#) like this:
+
+      #navigation{
+        background-color: #ccc;
+      }
+
+A paragraph tag with the following class attribute:
+
+      <p class="highlight">My paragraph here</p>
+
+will be styled using the period (.) like this:
+
+      .highlight{
+        border: 1px solid #333;
+        background-color: yellow;
+      }
+
+Pseudo-class selectors
+----------------------
+
+The link tags have special selectors because a link can be in various
+states of activity — for example, a link tag changes color by default
+when its been visited. The states of a link are as follows:
+
+-   Normal – the default state for a link the user has not visited
+-   Visited – a link to a page the user has been to
+-   Hover – when the user rolls the mouse over the link
+-   Active – the moment the link is clicked
+
+Most browsers default the normal links to blue, the visited ones to
+purple, and active to red. They generally will underline the link text
+as well. But you can change all that!
+
+      a:link{
+        color: #990000;
+           text-decoration: none;
+      }
+      a:visited{
+        color: #ccc;
+           text-decoration: none;
+      }
+      a:hover{
+           text-decoration: underline;
+      }
+      a:active{
+        color: #99ff00;
+      }
+
+**Order matters**. This is one of the few places in CSS where the order
+in which you list the selectors matters. They should go in the order:
+link, visited, hover, active. The pneumonic device to remember this is
+“Love Hate” or “L.V.H.A.”
+
+Units in CSS
+------------
+
+Units of measurement in CSS can be absolute, like the size of a pixel,
+or relative, such as 75 percent of the height of the page. There are
+lots of units that CSS will acknowledge, but the most commonly used ones
+are pixels (px), percent (%) and the height of the font (em). Sometimes
+you’ll want to set an element at a particular width or height, but it’s
+suggested that you use the unit em where possible, because it scales as
+the font scales. The em unit is particularly relevant to font sizes.
+
+Let’s look at some width and height examples:
+
+       #nav{
+            height: 20px;
+            width: 300px;
+            border: 1px solid #333;
+        }
+
+When you set the width and/or height on an element, keep in mind that if
+contents of the element make it larger than your specifications, those
+properties will be ignored. If you’d like the element to keep the width
+and height regardless of how much content it includes, you can set the
+*overflow* property to *hidden*.
