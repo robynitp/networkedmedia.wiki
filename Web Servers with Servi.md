@@ -11,8 +11,9 @@ ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](
 ## Using Servi
 Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from Servi and upload it to your server via FTP. 
 
+#### Hello World
 1. Download Servi https://github.com/antiboredom/servi.js/releases
-1. Open Servi and type in the new Untitled document:
+1. Open Servi and type in the new document:
 
         function run(request) {
             request.respond("Hello World");
@@ -26,3 +27,13 @@ Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Developm
 1. In the Servi app, a browser window will now appear with the text "Hello World".
 
     ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-browser.png)
+
+#### A File Server
+Our first use for Servi is going to be to serve static HTML files on Digital Ocean. We're going to tell Servi which directory to look in to find the files we want to display. We can do it in one line of code.
+
+1. Start a new Servi project and in server.js, type:
+   
+    `serveFiles("public");`
+   
+   and save the new project.
+1. Now servi will look in a directory called "public" for the files. That directory doesn't exist yet, so we need to create it. Outside of Servi, navigate to the Servi project directory that you created, and make a directory called "public" (You can call it anything you want as long as it matches the name in the code. You might call it "www", for example.)
