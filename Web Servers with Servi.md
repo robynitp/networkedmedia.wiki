@@ -6,6 +6,7 @@ Javascript has been around since the early days of the web. Until recently, it w
 One nice thing about node is that, since it's Javascript, the programming language is the same on both the front end and back end. That makes it a great choice for this class, where we're learning a lot of things quickly about both the client side and the server side.
 
 ## What is Servi?
+ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](https://github.com/antiboredom/servi.js/wiki) to wrap some of the common tasks for building web servers in Node.js. Anything you can do in Servi, you can do in regular Node; Servi just saves you some steps. 
 
 ## Why?
 
