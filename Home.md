@@ -41,7 +41,7 @@ Class participation (along with attendance) is 40% of your grade.
 Class will culminate final projects. You are expected to push your abilities to produce something that utilizes what you have learned in the class that is useful in some manner to yourself or the world. This will comprise 20% of your grade.
 
 ## Weekly Schedule
-### Week 1
+### Week 1: Client and Server
  
 * What is "networked media"?
 * Client-Server and HTTP
@@ -59,37 +59,30 @@ Class will culminate final projects. You are expected to push your abilities to 
 
     *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects)
 
-### Week 2
-Programming in JavaScript 
-
-JavaScript Basics with p5.js
+### Week 2: Beginning Javascript
+* Programming in JavaScript 
+* JavaScript Basics with p5.js
 
 **Assignment**
 Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
 
-### Week 3
+### Week 3: HTML meets Javascript -- the DOM
 HTML and CSS continued
 
 JavaScript Events: Manipulating the Document Object Model
 
-### Week 4
-HTML Forms
+### Week 4: Consuming Data
+* HTML Forms
+* Web Services, APIs: AJAX and JSON
 
-Web Services: AJAX and JSON
+### Week 5: Server-side JavaScript
+* Writing basic HTTP servers with Servi and Node.js
+* Data Storage
+* Query Strings, GET vs. POST
 
-### Week 5
-Server-side JavaScript: writing basic HTTP servers with Servi and Node.js
+### Week 6: Putting the pieces together
+* Review and Wrap-up
+* Project proposals
+* (time permitting) Serial: Interfacing with the Arduino
 
-Data Storage
-
-Query Strings, GET vs. POST
-
-### Week 6
-Review and Wrap-up
-
-Project proposals
-
-(time permitting) Serial: Interfacing with the Arduino
-
-### Week 7
-Presentations
+### Week 7: Presentations
