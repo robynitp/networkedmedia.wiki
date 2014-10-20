@@ -18,4 +18,6 @@ Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Developm
             request.respond("Hello World");
         }
     Save the file and call it anything you like. Store it in a new directory.
+    
+    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-hello.png)
 1. asdfs
