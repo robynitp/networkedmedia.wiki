@@ -115,8 +115,8 @@ There are lots of reasons to use lists in HTML. They are often used to
 display navigation menus, for example:
 
     <ul>
-
-    <li><a href="index.html">Home</a></li>
-    <li><a href="news.html">Breaking News</a></li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">Breaking News</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
