@@ -3,7 +3,7 @@
 
 [[Web Servers with Servi]]
 
-Download [Sublime](http://www.sublimetext.com/) OR [TextWrangler](http://www.barebones.com/products/textwrangler/), OR a text editor of your choice.
+If you don't have a text editor already, download [Sublime](http://www.sublimetext.com/) OR [TextWrangler](http://www.barebones.com/products/textwrangler/), OR a text editor of your choice.
 
 ### HTML and CSS  
 
