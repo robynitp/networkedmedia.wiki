@@ -31,6 +31,8 @@ See the following courses:
 
 *Pro-tip:* You can play the videos at a faster or slower speeds.
 
+**ITP Residents** can also help you if you're stuck. See their office hours here: https://itp.nyu.edu/inwiki/ (left sidebar, bottom)
+
 ### Command Line
 We'll be using the command line regularly in this class. Nothing too fancy; just the basics. Get familiar, at the very least, with the commands `ls`, `cd`, and `mkdir`.
 http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands
