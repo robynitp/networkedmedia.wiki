@@ -46,4 +46,12 @@ Our first use for Servi is going to be to serve static HTML files on Digital Oce
 
     ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-other-page.png)
 
-### Exporting Servi
+### Exporting from Servi IDE
+Now we need to get the project from the Servi IDE out to the real web. Here's how:
+1. Under the *File* menu in Servi, choose *Export*. 
+1. This will create a new file, called server-exported.js, along with the other files and directories in the project: 
+    * server.js Your main javascript file, works only within Servi IDE.
+    * public/ The directory you created with 1 or more html files
+    * node_modules/ Directory created by Servi
+    * package.json File created by Servi
+    * server-exported.js A version of your original servi.js file, created by Servi. This one will work outside the Servi IDE.
