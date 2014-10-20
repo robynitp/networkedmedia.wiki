@@ -13,8 +13,7 @@ Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Developm
 
 1. Download Servi https://github.com/antiboredom/servi.js/releases
 1. Open Servi and type in the new Untitled document:
-
-    `function run(request) {
-         request.respond("Hello World");
-    }`
+    function run(request) {
+        request.respond("Hello World");
+    }
 1. asdfs
