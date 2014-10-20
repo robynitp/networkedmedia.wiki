@@ -1,6 +1,10 @@
-Comm Lab Networked Media
+# Comm Lab Networked Media Syllabus
+Fall 2014, Oct. 20 - Dec. 1
 
-# Syllabus
+Monday 3:20 - 5:50pm
+
+Instructor: Robyn Overstreet, robynover at gmail
+
 ## Grades
 Grades will be determined according to the following breakdown:
 
