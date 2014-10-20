@@ -49,7 +49,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Details:** [[Week 1 Notes]]
 
-**Assignments**
+**Assignment**
 
 1. Add the URL to your class blog to the google doc ( link to document will be distributed via email and in class )
 1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
@@ -57,7 +57,7 @@ Class will culminate final projects. You are expected to push your abilities to 
      * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
 1. Make some hypertext art! Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work.
 
-    *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects)
+    *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects).
 
 ### Week 2: Beginning Javascript
 * Programming in JavaScript 
@@ -65,7 +65,8 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
+1. Read and write a short blog response to [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
+1. Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
 
 ### Week 3: HTML meets Javascript -- the DOM
 * HTML and CSS continued
@@ -83,10 +84,11 @@ Create an HTML/CSS page that can be manipulated with Javascript. Make it interac
 **Assignment**
 
 1. Publish some JSON data online that your classmates can access. It can be anything: a list of your favorite movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to check. Link your JSON document from your blog.
-1. Create a page(s) that 
+1. Create a page (or pages) that 
      1. uses JSON data from an outside source, like NYC Open Data, OpenWeatherMap, or Instagram.
      1. gets input from the user through a form
-   For example, a page that asks the user what city they are in, then shows them the weather in that city.
+  
+    For example, a page might ask the user what city they are in, then show them the weather in that city.
 
 ### Week 5: Server-side JavaScript
 * Writing basic HTTP servers with Servi and Node.js
