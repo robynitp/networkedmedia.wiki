@@ -49,9 +49,7 @@ The DOM
 As you can see, HTML tags are **nested**: everything is inside html tag,
 the title is inside the head, and most everything else inside body.
 
-![nestingdolls\_lg][]
-
- 
+![nesting dolls](http://robynoverstreet.com/wp-content/uploads/2013/10/nestingdolls_lg.jpg)
 
 The hierarchical, nested structure of HTML is sometimes referred to as
 the Document Object Model, or **DOM**.The document is represented as a
