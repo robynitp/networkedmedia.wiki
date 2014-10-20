@@ -38,3 +38,45 @@ There are a few main tags that every web page must have. They are \<html\>,\<hea
 Those few lines are the basics you’ll need to begin any web page. The first tag is the doctype, a special tag which tells the browser which version of HTML to use. In versions before HTML5, the doctype included a long URL that linked to the specification. In HTML5, all you need is:
 
 	<!DOCTYPE HTML>
+
+The DOM
+-------
+
+As you can see, HTML tags are **nested**: everything is inside html tag,
+the title is inside the head, and most everything else inside body.
+
+![nestingdolls\_lg][]
+
+ 
+
+The hierarchical, nested structure of HTML is sometimes referred to as
+the Document Object Model, or **DOM**.The document is represented as a
+tree structure, with parents and children — think of a family tree.
+Being able to access elements of the tree comes into play when we want
+to manipulate the HTML with CSS and especially with Javascript.
+
+Some useful tags
+----------------
+
+#### &lt;title&gt;
+
+The title tag goes inside the head tag and is used to name the window in the browser. You don’t see the title in the page itself (that’s why it’s in &lt;head&gt; and not &lt;body&gt;).
+
+#### &lt;h1&gt;,&lt;h2&gt;,&lt;h3&gt; etc
+
+These are header tags. h1 is the largest, then h2, etc. If you think in terms of an outline, h1 is for the top level item/s, then the next level down would use h2 tags, and so on, down to h6.
+
+#### &lt;p&gt; and &lt;br/&gt;
+
+The &lt;p&gt; tag wraps paragraphs. In general, most of the text of your page will be within p tags. The &lt;p&gt; tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is &lt;br/&gt; , or break. You’ll notice that &lt;br/&gt; has a slash at the end of it. That’s because it doesn’t wrap anything within it; it’s just a break in the text. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
+
+    &lt;p&gt;Here is my paragraph. I'd like to end this line&lt;br/&gt;and move on to the next line.&lt;/p&gt;
+
+Notice that in the html code, this is all one line. But in the browser, you’ll see the line break where you put the &lt;br/&gt; tag. Similarly, if you have line breaks in your code, they won’t show up unless you use the break tag.
+
+    <p>Here is my paragraph. 
+    I'd like to end 
+    this line<br/>and move on to 
+    the next line.</p>
+
+The piece of code above will display in the browser exactly the same way the code before it does. Line breaks in your text don’t matter.
