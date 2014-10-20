@@ -11,7 +11,7 @@ One nice thing about node is that, since it's Javascript, the programming langua
 ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](https://github.com/antiboredom/servi.js/wiki) to wrap some of the common tasks for building web servers in Node.js. Anything you can do in Servi, you can do in regular Node; Servi just saves you some steps. 
 
 ## Using Servi
-Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from Servi and upload it to your server via FTP. 
+Just as Servi.js saves you some steps in Node.js, the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi.js, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from the Servi IDE and upload it to your server via FTP. 
 
 #### Hello World
 1. Download Servi https://github.com/antiboredom/servi.js/releases
