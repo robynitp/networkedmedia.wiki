@@ -12,3 +12,9 @@ ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](
 Servi.js saves you some steps in Node.js and the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from Servi and upload it to your server via FTP. 
 
 1. Download Servi https://github.com/antiboredom/servi.js/releases
+1. Open Servi and type in the new Untitled document:
+
+    function run(request) {
+         request.respond("Hello World");
+    }
+1. asdfs
