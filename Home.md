@@ -58,6 +58,7 @@ Introduction
 1. Write a short response to the reading on your blog.
      * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
 1. Make some hypertext art! Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work.
+
     *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects)
 
 ### Week 2
