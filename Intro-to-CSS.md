@@ -293,3 +293,79 @@ Some other options include controlling the line spacing with the
         line-height: 2em;
         letter-spacing: .2em;
       }
+
+The Box Model
+-------------
+
+We’ve already looked at borders, but there are also margins and padding
+to think about. All three of these affect the way an element flows
+around other elements in the page. Margins are the spaces **outside** of
+an element, while padding is the space **within** an element. The layout
+around an element is called the **box model** because the area that an
+element occupies can be thought of as a box.
+
+[![boxModel][]][boxModel]
+
+More about the box model here:
+<http://www.w3schools.com/css/css_boxmodel.asp>
+
+### Margins and Padding
+
+Margins and padding can be set so that all sides are the same or so that
+each side has different values. The syntax you use in CSS will depend on
+how many of the sides need to be different.
+
+If the padding around the inside of the entire box is 10px, you only
+need to specify one value. Like this:
+
+      #content{
+        padding: 10px;
+      }
+
+On the other hand, if you want the padding on each side to be different,
+you need to specify four values. Start with the top value and go
+clockwise:
+
+      #content{
+        padding: 5px 0 10px 1px;
+      }
+
+In the example above, the padding on top is 5px, the right is 0, bottom
+is 10px, and left is 1px. Remember, it’s clockwise starting at 12
+o’clock.
+
+Often you won’t need four separate values, you’ll want the top and
+bottom to be one value and the left and right to be another. There’s a
+shortcut for that. Use two values, starting with the top/bottom values:
+
+      #content{
+        padding: 5px 10px;
+      }
+
+Here, the top and bottom padding values are 5px, and the left and right
+are 10px.
+
+It’s also possible to set the value for just one side at a time, like
+this:
+
+      #main{
+        margin-left: 20px;
+      }
+
+Inline vs. Block Elements
+-------------------------
+
+In HTML, a block element is one that takes up space for itself in the
+flow of the page by creating line breaks before and after itself. Inline
+elements, on the other hand, do not force line breaks and do not break
+out of the flow of the page. In CSS, an element can be set as an inline
+or a block element using the *display* property. This means you can
+change block elements to inline and vice versa.That can come in really
+handy when you want to do something like make an HTML list display as a
+horizontal navigation bar.
+
+      #nav li{
+        display: inline;
+      }
+
+  [boxModel]: http://itp.robynoverstreet.com/wp-content/uploads/2014/06/boxModel.png
