@@ -229,3 +229,67 @@ contents of the element make it larger than your specifications, those
 properties will be ignored. If you’d like the element to keep the width
 and height regardless of how much content it includes, you can set the
 *overflow* property to *hidden*.
+
+Working with Fonts
+------------------
+
+The display of fonts in CSS depends on the fonts available on the user’s
+browser. Hence, there are a limited number of fonts that are considered
+“web-safe” — in other words, very likely to exist on any user’s system.
+The value of the font-family property is usually expressed as a list,
+from the most preferred font to a font to use if no other fonts are
+found. Usually the last value is either “serif” or “sans-serif” to
+indicate that if none of the specific fonts are available, use the
+browser’s default serif or sans serif font.
+
+Example of the font-family property:
+
+      p{
+        font-family: Verdana, Arial, Helvetica, sans-serif;
+      }
+
+### Font size
+
+Font size can be set in *pixels*, *points*, or *em*. An *em* stands for
+the height of a capital “M” in a specific font face and size. As
+mentioned before, it’s often a good idea to use em because the sizes of
+fonts vary a good bit between browsers and you want the fonts sized
+relative to each other.
+
+Font sizes are inherited, meaning that if there’s a font size set on a
+parent element, its child element will either be the same size or will
+size based on the parent. In other words, if the body tag is set to a
+font size of 14pt, then the heading tags will scale up in relation to
+that value. If you use an em value on a child element, it will scale in
+relation to whatever styles are set on its parent.
+
+      body{
+         font-family: Verdana, Arial, Helvetica, sans-serif;
+         font-size: 14pt;
+      }
+      p{
+         font-size: .9em;
+      }
+
+Text Formatting
+---------------
+
+CSS offers very fine-tuned control over how text is styled. First the
+basics: bold, italics, and alignment. Here’s an example of the
+properties that control those three:
+
+      p{
+        font-weight: bold;
+        font-style: italic;
+        text-align: right;
+      }
+
+Some other options include controlling the line spacing with the
+*line-height* property and the distance between letters with
+*letter-spacing*.
+
+      p{
+        font-size: 14px;
+        line-height: 2em;
+        letter-spacing: .2em;
+      }
