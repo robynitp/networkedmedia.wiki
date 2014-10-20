@@ -2,8 +2,26 @@
 
 [[Web Servers with Servi]]
 
-Read up on HTML and CSS:  
+### HTML and CSS  
 
 [[Intro to HTML]]
 
 [[Intro to CSS]] and (optionally) for more advanced CSS, see [CSS Layout](http://itp.robynoverstreet.com/css-layout/)
+
+**Reference:**
+
+* Mozilla HTML developer guide: [https://developer.mozilla.org/en-US/docs/Web/Guide/HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML)
+* All the tags: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+* All the attributes for the tags: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+* CSS: [https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+**Further Help**
+
+For more step-by-step video instructions, we have access to Lynda.com training courses via the NYU Library. 
+Request a Lynda.com account at http://nyu.libguides.com/digitalstudio/appointments (It’s in the "Make an Appointment" form, but you don’t actually make an appointment.) On the form, check "Instructional Video Modules". It may take a day or two to get approved.
+
+See the following courses:
+
+* http://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html
+* http://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Fundamentals/80436-2.html
+
