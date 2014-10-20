@@ -1,4 +1,4 @@
-**[[Syllabus | Home]]**
+**[[Syllabus]]**
 
 **[Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule)**
 
