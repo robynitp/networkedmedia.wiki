@@ -62,7 +62,9 @@ Introduction
     *What's hypertext art?* Some Net.art history and inspiration at [Rhizome](http://rhizome.org/artbase/collections/2/). More examples of web-based art at [Dia](http://www.diaart.org/artist_web_projects)
 
 ### Week 2
-Programming in JavaScript JavaScript Basics with p5.js
+Programming in JavaScript 
+
+JavaScript Basics with p5.js
 
 ### Week 3
 HTML and CSS continued
