@@ -1,6 +1,6 @@
 HTML is a markup language. It’s not a programming language because it doesn’t understand logic; it simply contains information about the structure and display of a document. HTML is a type of XML, or Extensible Markup Language, which is just a more general markup language.
 
-### Intro to Tags
+### Tags
 
 HTML is made up of tags. Tags give information about the content and display of text. Tags are simply little pieces of text starting with the less-than sign (\<) and ending with the greater-than sign (\>).
 
