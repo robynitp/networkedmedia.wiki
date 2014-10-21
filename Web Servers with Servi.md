@@ -64,3 +64,6 @@ Now we need to get the project from the Servi IDE out to the real web. Here's ho
     `node server-exported.js`
 
 1. Now type your server's IP address into a browser window to see if your server is serving files. You may need to add the port number 3000 after the IP address. For example, 123.45.12.12:3000 
+
+#### Keep it running.
+The default behavior of node is to kill the script when you log out of ssh or quit Terminal. That's fine for short-term use, but to keep your web site up and persistent, install [Forever](https://github.com/nodejitsu/forever). Here's how: http://www.hacksparrow.com/keep-node-js-script-running-after-logging-out-from-shell.html
