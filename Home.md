@@ -1,6 +1,4 @@
 # Comm Lab Networked Media Syllabus
-[Weekly Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule) 
-
 Fall 2014
 
 Monday 3:20 - 5:50pm, Oct. 27 - Dec. 8 (7 weeks)
@@ -8,6 +6,8 @@ Monday 3:20 - 5:50pm, Oct. 27 - Dec. 8 (7 weeks)
 Instructor: Robyn Overstreet, robynover at gmail
 
 Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
+
+Jump to [Weekly Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule)
 
 ## Grades
 Grades will be determined according to the following breakdown:
