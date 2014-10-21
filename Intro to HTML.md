@@ -33,9 +33,9 @@ There are a few main tags that every web page must have. They are \<html\>,\<hea
 	 </body>
 	</html>
 
-Those few lines are the basics you’ll need to begin any web page. The first tag is the doctype, a special tag which tells the browser which version of HTML to use. In versions before HTML5, the doctype included a long URL that linked to the specification. In HTML5, all you need is:
+Those few lines are the basics you’ll need to begin any web page. The first tag is the doctype, a special tag which tells the browser which version of HTML to use. 
 
-	<!DOCTYPE HTML>
+The `<head>` section contains information about the page and does not show up in the page itself. It might include links to outside files that are used in the page, such as CSS and Javascript files. In this example, we just have the `<title>` tag -- more info on that below.
 
 The DOM
 -------
