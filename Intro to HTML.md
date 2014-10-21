@@ -184,3 +184,11 @@ the columns.
 In the browser, you'll see this:
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week1/html_table.png)
+
+---
+
+### HTML Reference
+
+* Mozilla HTML developer guide: [https://developer.mozilla.org/en-US/docs/Web/Guide/HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML)
+* All the tags: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+* All the attributes: [https://developer.mozilla.org/en-US/docs/Web/HTML/Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
