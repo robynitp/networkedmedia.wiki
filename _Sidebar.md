@@ -2,6 +2,8 @@
 
 **[Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule)**
 
+**[Resources](https://github.com/robynitp/networkedmedia/wiki#resources)**
+
 *Week 1*
 * [[Week 1 Notes]]
 * [[Digital Ocean Set up]]
