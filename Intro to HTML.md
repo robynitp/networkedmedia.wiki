@@ -78,13 +78,6 @@ Notice that in the html code, this is all one line. But in the browser, you’ll
 
 The piece of code above will display in the browser exactly the same way the code before it does. Line breaks in your text don’t matter.
 
---- 
-### A little theory
-
-Ideally, HTML tags should tell you something about what the different parts of the document are for. If some text is in an H1 tag, it should not be because it just needs to be a certain size, but that it is the main subject — the first header– of the page. To control the look of text, the best practice is to use CSS (Cascading Style Sheets) instead of relying on the HTML for the display. The idea is to separate the content and the visual display, so that an HTML page tells you about the structure of the document but can be displayed in a variety of ways. This concept is sometimes referred to as the **Semantic Web**.
-
---- 
-
 #### Links `<a>`
 
 The link tag, or `<a>` tag, is in some ways the most important tag This is what it looks like:
