@@ -48,7 +48,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 ## Weekly Schedule
 ### Week 1: Client and Server
- 
+
 * What is "networked media"?
 * Client-Server and HTTP
 * Introduction to HTML and CSS
