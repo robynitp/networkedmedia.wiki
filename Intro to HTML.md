@@ -37,19 +37,20 @@ Those few lines are the basics you’ll need to begin any web page. The first ta
 
 The `<head>` section contains information about the page and does not show up in the page itself. It might include links to outside files that are used in the page, such as CSS and Javascript files. In this example, we just have the `<title>` tag -- more info on that below.
 
+The `<body>` section holds everything that is visible in the browser window.
+
 The DOM
 -------
 
-As you can see, HTML tags are **nested**: everything is inside html tag,
-the title is inside the head, and most everything else inside body.
+HTML tags are **nested**. In the example above, everything is inside `<html>` tag, the title is inside the '<head>`, and most everything else inside '<body>'.
 
 ![nesting dolls](http://robynoverstreet.com/wp-content/uploads/2013/10/nestingdolls_lg.jpg)
 
 The hierarchical, nested structure of HTML is sometimes referred to as
-the Document Object Model, or **DOM**.The document is represented as a
+the Document Object Model, or **DOM**. The document is represented as a
 tree structure, with parents and children — think of a family tree.
 Being able to access elements of the tree comes into play when we want
-to manipulate the HTML with CSS and especially with Javascript.
+to manipulate the HTML with CSS and Javascript.
 
 Some useful tags
 ----------------
