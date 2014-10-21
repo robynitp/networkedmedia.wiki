@@ -110,5 +110,40 @@ TBA
 1. Prepare for project presentation.
 1. Document your final project on your blog. Start with the idea, include some demonstration documentation (pictures/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
 
-
 ### Week 7: Presentations
+
+
+##Resources
+
+###p5.js
+* [p5.js reference](http://p5js.org/reference)
+* [p5.js forum](http://forum.processing.org/two/)
+* [p5.js on GitHub](https://github.com/lmccart/p5.js)
+* [p5.js CDN](http://cdnjs.com/libraries/p5.js)
+
+###Servi.js
+* [servi.js documentation](https://github.com/antiboredom/servi.js/wiki)
+
+###JS Learning / Intro
+* [CodeAcademy: JavaScript](http://www.codecademy.com/tracks/javascript)
+* [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
+* [JavaScript the right way](http://www.jstherightway.org/)
+* [Code School](https://www.codeschool.com/paths/javascript)
+* [JavaScript garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [A re-introduction to JS by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+* [JavaScript 101 from JQuery](https://learn.jquery.com/javascript-101/)
+* [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596000486.do)
+* [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke
+* [Beginning JavaScript](http://www.amazon.com/Beginning-JavaScript-Paul-Wilton/dp/0470525932), Paul Wilton and Jeremy McPeak
+* [HTML & CSS book](http://www.htmlandcssbook.com/)
+* [JavaScript book](http://www.javascriptbook.com/)
+
+###Tools
+* [Github student developer pack](https://education.github.com/pack) - includes Digital Ocean $100 credit and more!
+* Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
+* Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
+* Sharing code snippets (useful for asking questions): [gist.github.com](http://gist.github.com)
+
+###Lynda.com
+Video courses in HTML, CSS, Javascript
+http://www.nyu.edu/lynda
