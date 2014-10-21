@@ -133,10 +133,11 @@ TBA
 * [JavaScript garden](http://bonsaiden.github.io/JavaScript-Garden/)
 * [A re-introduction to JS by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 * [JavaScript 101 from JQuery](https://learn.jquery.com/javascript-101/)
-* [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596000486.do)
-* [Eloquent JavaScript](http://eloquentjavascript.net/contents.html), Marijn Haverbeke
-* [Beginning JavaScript](http://www.amazon.com/Beginning-JavaScript-Paul-Wilton/dp/0470525932), Paul Wilton and Jeremy McPeak
-* [HTML and CSS Visual Quickstart Guide](http://www.amazon.com/HTML-CSS-Visual-QuickStart-Edition/dp/0321928830) book by Elizabeth Castro
+* _book_ [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596000486.do)
+* _book_ [HTML and CSS Visual Quickstart Guide](http://www.amazon.com/HTML-CSS-Visual-QuickStart-Edition/dp/0321928830), Elizabeth Castro
+* _e-book_ [Eloquent JavaScript](http://eloquentjavascript.net), Marijn Haverbeke
+* _book_ [Beginning JavaScript](http://www.amazon.com/Beginning-JavaScript-Paul-Wilton/dp/0470525932), Paul Wilton and Jeremy McPeak
+
 
 ###Tools
 * [Github student developer pack](https://education.github.com/pack) - includes Digital Ocean $100 credit and more!
