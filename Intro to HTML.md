@@ -98,6 +98,16 @@ The link tag, or `<a>` tag, is in some ways the most important tag This is what 
 
 The a tag requires an attribute of `href`, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
 
+---
+
+###Attributes
+
+Attributes provide extra information necessary to a tag to work properly (such as the `src`attribute on the `<img>` tag or the `href` attribute on the `<a>` tag) or just provide some optional information. An attribute generally consists of an attribute name and an attribute value (usually surrounded by quotes), with an = sign between them.
+
+You can see all the attributes and the tags they are associated with in the [MDN attribute reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes).
+
+---
+
 #### Images `<img>`
 
 The image tag is another tag that doesn’t open and close. It’s also a
@@ -107,7 +117,7 @@ tag that requires an attribute.
     <img src="opal.jpg" />
 ```
 
-In this case, the attribute you need is ‘src’, which is short for
+In this case, the attribute you need is `src`, which is short for
 *source*. In other words, the source of the image: tell the tag which
 image you want to display.
 
