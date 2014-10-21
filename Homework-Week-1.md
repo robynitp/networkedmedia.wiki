@@ -1,6 +1,12 @@
-_Edit this page to add the URL of your homework assignment next to your name._
+_Edit this page to add link/s to your homework assignment next to your name._
 
 ---
+**Assignment Recap**
+* Respond to [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) on your blog
+* Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work. 
+
+---
+
 Ainsley O'Connell 
 
 Brett Stiller 
