@@ -22,6 +22,7 @@ This paragraph has some **bold information** in it.
 
 There are a few main tags that every web page must have. They are `<html>`, `<head>`, `<title>`, and `<body>`. So the very simplest web page looks like this:
 
+```html
 	<!DOCTYPE HTML>
 	<html>
 	 <head>
@@ -32,6 +33,7 @@ There are a few main tags that every web page must have. They are `<html>`, `<he
 	  <p>Some information here.</p>
 	 </body>
 	</html>
+```
 
 Those few lines are the basics you’ll need to begin any web page. The first tag is the doctype, a special tag which tells the browser which version of HTML to use. 
 
@@ -67,14 +69,18 @@ These are header tags. `<h1>` is the largest, then `<h2>`, etc. If you think in 
 
 The `<p>` tag wraps paragraphs. In general, most of the text of your page will be within `<p>` tags. The `<p>` tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is `<br/>` , or break. You’ll notice that `<br/>` has a slash at the end of it. That’s because it doesn’t wrap anything inside it. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
 
+```html
     <p>Here is my paragraph. I'd like to end this line<br/>and move on to the next line.</p>
+```
 
 Notice that in the html code, this is all one line. But in the browser, you’ll see the line break where you put the `<br/>` tag. Similarly, if you have line breaks in your code, they won’t show up unless you use the break tag.
 
+```html
     <p>Here is my paragraph. 
     I'd like to end 
     this line<br/>and move on to 
     the next line.</p>
+```
 
 The piece of code above will display in the browser exactly the same way the code before it does. Line breaks in your text don’t matter.
 
@@ -93,7 +99,9 @@ The a tag requires an attribute of `href`, which is short for hyperlink referenc
 The image tag is another tag that doesn’t open and close. It’s also a
 tag that requires an attribute.
 
+```html
     <img src="opal.jpg" />
+```
 
 In this case, the attribute you need is ‘src’, which is short for
 *source*. In other words, the source of the image: tell the tag which
@@ -105,12 +113,14 @@ image you want to display.
 There are lots of reasons to use lists in HTML. They are often used to
 display navigation menus, for example:
 
+```html
     <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="news.html">Breaking News</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="contact.html">Contact Us</a></li>
     </ul>
+```
 
 The `<ul>` tag, or unordered list tag, encloses each of the list items,
 which are wrapped in `<li>` tags. In the example above, each list item
@@ -118,6 +128,7 @@ consists of a link, so you have `<a>` tags too.
 
 When you need a numbered list, use the `<ol>`, or ordered list, tag:
 
+```html
     <h1>Top 5 complaints</h1>
     <ol>
         <li>It's too loud.</li>
@@ -126,6 +137,7 @@ When you need a numbered list, use the `<ol>`, or ordered list, tag:
         <li>I hate the phone.</li>
         <li>Facebook stole my identity</li>
     </ol>
+```
 
 #### Tables `<table>`,`<tr>`,`<td>`,`<th>`
 
@@ -146,12 +158,14 @@ per se, as there are in Excel. However, there is the table header, or,
 `<th>` tag, which you can use in the first row of your table to label
 the columns.
 
+```html
     <table>
         <tr><th>Name</th><th>Number</th></tr>
         <tr><td>Jose</td><td>154</td></tr>
         <tr><td>Gladiola</td><td>231</td></tr>
         <tr><td>Francois</td><td>98</td></tr>
     </table>
+```
 
 In the browser, you'll see this:
 
