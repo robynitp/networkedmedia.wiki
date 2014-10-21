@@ -6,7 +6,7 @@ HTML is made up of tags. Tags give information about the content and display of 
 
 	<p>This is the tag for a paragraph</p>
 
-Of course, the greater than and less than signs are just text too, which means that an HTML page is essentially a text document. Look at an HTML page in a web browser, though, and it will interpret all those tags as instructions and display everything else. On the other hand, if you open a web page in a text editor like Notepad or BBEdit, you’ll see the tags themselves.
+Of course, the greater than and less than signs are just text too, which means that an HTML page is essentially a text document. Look at an HTML page in a web browser, though, and it will interpret all those tags as instructions and it won't display them. On the other hand, if you open a web page in a text editor, you’ll see the tags themselves.
 
 With a few exceptions, all HTML tags must have an opening tag and a closing tag. If you want to make text bold for instance, you’ll use the “strong” tag, \<strong\>, then type the text you want to make bold. When you are ready to go back to non-bold text, you’ll close the strong tag like this: `</strong>` and continue with your text.
 
@@ -20,7 +20,7 @@ This paragraph has some **bold** information in it.
 
 ### The Skeletal System
 
-There are a few main tags that every web page must have. They are \<html\>,\<head\>,\<title\>, and \<body\>. So the very simplest web page looks like this in text view:
+There are a few main tags that every web page must have. They are \<html\>,\<head\>,\<title\>, and \<body\>. So the very simplest web page looks like this:
 
 	<!DOCTYPE HTML>
 	<html>
