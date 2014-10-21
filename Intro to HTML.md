@@ -8,7 +8,7 @@ HTML is made up of tags. Tags give information about the content and display of 
 
 Of course, the greater than and less than signs are just text too, which means that an HTML page is essentially a text document. Look at an HTML page in a web browser, though, and it will interpret all those tags as instructions and it won't display them. On the other hand, if you open a web page in a text editor, you’ll see the tags themselves.
 
-With a few exceptions, all HTML tags must have an opening tag and a closing tag. If you want to make text bold for instance, you’ll use the “strong” tag, \<strong\>, then type the text you want to make bold. When you are ready to go back to non-bold text, you’ll close the strong tag like this: `</strong>` and continue with your text.
+With a few exceptions, all HTML tags must have an opening tag and a closing tag. If you want to make text bold for instance, use the `<strong>` tag, then type the text you want to make bold. When you are ready to go back to non-bold text, close the strong tag like this: `</strong>` and continue with your text.
 
 So, in the text editor view, you’d see:
 
@@ -20,7 +20,7 @@ This paragraph has some **bold** information in it.
 
 ### The Skeletal System
 
-There are a few main tags that every web page must have. They are \<html\>,\<head\>,\<title\>, and \<body\>. So the very simplest web page looks like this:
+There are a few main tags that every web page must have. They are `<html>`, `<head>`, `<title>`, and `<body>`. So the very simplest web page looks like this:
 
 	<!DOCTYPE HTML>
 	<html>
@@ -57,19 +57,19 @@ Some useful tags
 
 #### &lt;title&gt;
 
-The title tag goes inside the head tag and is used to name the window in the browser. You don’t see the title in the page itself (that’s why it’s in &lt;head&gt; and not &lt;body&gt;).
+The title tag goes inside the head tag and is used to name the window in the browser. You don’t see the title in the page itself (that’s why it’s in `<head>` and not `<body>`).
 
 #### &lt;h1&gt;,&lt;h2&gt;,&lt;h3&gt; etc
 
-These are header tags. h1 is the largest, then h2, etc. If you think in terms of an outline, h1 is for the top level item/s, then the next level down would use h2 tags, and so on, down to h6.
+These are header tags. `<h1>` is the largest, then `<h2>`, etc. If you think in terms of an outline, `<h1>` is for the top level items, then the next level down would use `<h2>` tags, and so on, down to `<h6>`.
 
 #### &lt;p&gt; and &lt;br/&gt;
 
-The &lt;p&gt; tag wraps paragraphs. In general, most of the text of your page will be within p tags. The &lt;p&gt; tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is &lt;br/&gt; , or break. You’ll notice that &lt;br/&gt; has a slash at the end of it. That’s because it doesn’t wrap anything within it; it’s just a break in the text. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
+The `<p>` tag wraps paragraphs. In general, most of the text of your page will be within `<p>` tags. The `<p>` tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is `<br/>` , or break. You’ll notice that `<br/>` has a slash at the end of it. That’s because it doesn’t wrap anything within it; it’s just a break in the text. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
 
     <p>Here is my paragraph. I'd like to end this line<br/>and move on to the next line.</p>
 
-Notice that in the html code, this is all one line. But in the browser, you’ll see the line break where you put the &lt;br/&gt; tag. Similarly, if you have line breaks in your code, they won’t show up unless you use the break tag.
+Notice that in the html code, this is all one line. But in the browser, you’ll see the line break where you put the `<br/>` tag. Similarly, if you have line breaks in your code, they won’t show up unless you use the break tag.
 
     <p>Here is my paragraph. 
     I'd like to end 
@@ -86,11 +86,11 @@ Ideally, HTML tags should tell you something about what the different parts of t
 
 #### &lt;a&gt;  The link tag. The most important tag.
 
-The link tag, or &lt;a&gt; tag, is in some ways the most important tag This is what it looks like:
+The link tag, or `<a>` tag, is in some ways the most important tag This is what it looks like:
 
 	You can read more on <a href="mypage.html">my page</a> or just try <a href="http://google.com">googling</a> it.
 
-The a tag requires an attribute of ‘href’, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
+The a tag requires an attribute of `href`, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
 
 ### \<img\>
 
@@ -116,11 +116,11 @@ display navigation menus, for example:
         <li><a href="contact.html">Contact Us</a></li>
     </ul>
 
-The \<ul\> tag, or unordered list tag, encloses each of the list items,
-which are wrapped in \<li\> tags. In the example above, each list item
-consists of a link, so you have \<a\> tags too.
+The `<ul>` tag, or unordered list tag, encloses each of the list items,
+which are wrapped in `<li>` tags. In the example above, each list item
+consists of a link, so you have `<a>` tags too.
 
-When you need a numbered list, use the \<ol\>, or ordered list, tag:
+When you need a numbered list, use the `<ol>`, or ordered list, tag:
 
     <h1>Top 5 complaints</h1>
     <ol>
@@ -139,15 +139,15 @@ the different elements in the table.
 
 The entire table begins and ends with the \<table\> tag.
 
-Next come the rows, the \<tr\> tags. Within each row, there are table
-cells, denoted by \<td\>, or table data, tags. For your table to display
+Next come the rows, the `<tr>` tags. Within each row, there are table
+cells, denoted by `<td>`, or table data, tags. For your table to display
 properly, there should be the same number of cells in every row.
 (There’s an exception to that: look up ‘rowspan’ and ‘colspan’ if you
 want to know.)
 
 Because we write HTML tables one row at a time, there are no columns,
 per se, as there are in Excel. However, there is the table header, or,
-\<th\> tag, which you can use in the first row of your table to label
+`<th>` tag, which you can use in the first row of your table to label
 the columns.
 
     <table>
