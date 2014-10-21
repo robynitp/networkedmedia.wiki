@@ -1,5 +1,6 @@
-_Edit this page to add the URL of your homework assignment next to your name_
+_Edit this page to add the URL of your homework assignment next to your name._
 
+---
 Ainsley O'Connell 
 
 Brett Stiller 
