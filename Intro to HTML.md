@@ -35,7 +35,7 @@ There are a few main tags that every web page must have. They are \<html\>,\<hea
 
 Those few lines are the basics you’ll need to begin any web page. The first tag is the doctype, a special tag which tells the browser which version of HTML to use. 
 
-The `<head>` section contains information about the page and does not show up in the page itself. It might include links to outside files that are used in the page, such as CSS and Javascript files. In this example, we just have the `<title>` tag -- more info on that below.
+The `<head>` section contains information about the page and does not show up in the page itself. It can contain links to outside files that are used in the page, such as CSS and Javascript files. In this example, we just have the `<title>` tag -- more info on that below.
 
 The `<body>` section holds everything that is visible in the browser window.
 
