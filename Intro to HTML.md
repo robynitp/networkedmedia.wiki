@@ -16,7 +16,7 @@ So, in the text editor view, you’d see:
 
 But in the browser, you’ll see:
 
-This paragraph has some **bold** information in it.
+This paragraph has some **bold information** in it.
 
 ### The Skeletal System
 
@@ -55,17 +55,17 @@ to manipulate the HTML with CSS and Javascript.
 Some useful tags
 ----------------
 
-#### &lt;title&gt;
+#### Title `<title>`
 
 The title tag goes inside the head tag and is used to name the window in the browser. You don’t see the title in the page itself (that’s why it’s in `<head>` and not `<body>`).
 
-#### &lt;h1&gt;,&lt;h2&gt;,&lt;h3&gt; etc
+#### Headers `<h1>`, `<h2>`, etc
 
 These are header tags. `<h1>` is the largest, then `<h2>`, etc. If you think in terms of an outline, `<h1>` is for the top level items, then the next level down would use `<h2>` tags, and so on, down to `<h6>`.
 
-#### &lt;p&gt; and &lt;br/&gt;
+#### Paragraphs and Line Breaks `<p>` and `<br/>`
 
-The `<p>` tag wraps paragraphs. In general, most of the text of your page will be within `<p>` tags. The `<p>` tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is `<br/>` , or break. You’ll notice that `<br/>` has a slash at the end of it. That’s because it doesn’t wrap anything within it; it’s just a break in the text. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
+The `<p>` tag wraps paragraphs. In general, most of the text of your page will be within `<p>` tags. The `<p>` tag makes a visible space between one paragraph and the next. Sometimes you may not want to start a whole new paragraph, and just insert a line break. The tag for that is `<br/>` , or break. You’ll notice that `<br/>` has a slash at the end of it. That’s because it doesn’t wrap anything inside it. So instead of having an opening and closing tag like most tags do, it’s all squished into one.
 
     <p>Here is my paragraph. I'd like to end this line<br/>and move on to the next line.</p>
 
@@ -78,13 +78,13 @@ Notice that in the html code, this is all one line. But in the browser, you’ll
 
 The piece of code above will display in the browser exactly the same way the code before it does. Line breaks in your text don’t matter.
 
+--- 
 ### A little theory
 
 Ideally, HTML tags should tell you something about what the different parts of the document are for. If some text is in an H1 tag, it should not be because it just needs to be a certain size, but that it is the main subject — the first header– of the page. To control the look of text, the best practice is to use CSS (Cascading Style Sheets) instead of relying on the HTML for the display. The idea is to separate the content and the visual display, so that an HTML page tells you about the structure of the document but can be displayed in a variety of ways. This concept is sometimes referred to as the **Semantic Web**.
+--- 
 
-### More tags
-
-#### &lt;a&gt;  The link tag. The most important tag.
+#### Links `<a>`
 
 The link tag, or `<a>` tag, is in some ways the most important tag This is what it looks like:
 
@@ -92,7 +92,7 @@ The link tag, or `<a>` tag, is in some ways the most important tag This is what 
 
 The a tag requires an attribute of `href`, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
 
-### \<img\>
+### Images `<img>`
 
 The image tag is another tag that doesn’t open and close. It’s also a
 tag that requires an attribute.
@@ -104,7 +104,7 @@ In this case, the attribute you need is ‘src’, which is short for
 image you want to display.
 
 
-### lists \<ul\>, \<ol\>, \<li\>
+### Lists `<ul>`, `<ol>`, `<li>`
 
 There are lots of reasons to use lists in HTML. They are often used to
 display navigation menus, for example:
@@ -131,13 +131,13 @@ When you need a numbered list, use the `<ol>`, or ordered list, tag:
         <li>Facebook stole my identity</li>
     </ol>
 
-### tables \<table\>,\<tr\>,\<td\>,\<th\>
+### Tables `<table>`,`<tr>`,`<td>`,`<th>`
 
 Tables are used to diplay data in a grid. Think, spreadsheet. Whereas
 Excel and Word show you the grid literally, in HTML, you put tags around
 the different elements in the table.
 
-The entire table begins and ends with the \<table\> tag.
+The entire table begins and ends with the `<table>` tag.
 
 Next come the rows, the `<tr>` tags. Within each row, there are table
 cells, denoted by `<td>`, or table data, tags. For your table to display
