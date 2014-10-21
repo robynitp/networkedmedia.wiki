@@ -82,6 +82,7 @@ The piece of code above will display in the browser exactly the same way the cod
 ### A little theory
 
 Ideally, HTML tags should tell you something about what the different parts of the document are for. If some text is in an H1 tag, it should not be because it just needs to be a certain size, but that it is the main subject — the first header– of the page. To control the look of text, the best practice is to use CSS (Cascading Style Sheets) instead of relying on the HTML for the display. The idea is to separate the content and the visual display, so that an HTML page tells you about the structure of the document but can be displayed in a variety of ways. This concept is sometimes referred to as the **Semantic Web**.
+
 --- 
 
 #### Links `<a>`
