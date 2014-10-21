@@ -86,7 +86,7 @@ The link tag, or `<a>` tag, is in some ways the most important tag This is what 
 
 The a tag requires an attribute of `href`, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
 
-### Images `<img>`
+#### Images `<img>`
 
 The image tag is another tag that doesn’t open and close. It’s also a
 tag that requires an attribute.
@@ -98,7 +98,7 @@ In this case, the attribute you need is ‘src’, which is short for
 image you want to display.
 
 
-### Lists `<ul>`, `<ol>`, `<li>`
+#### Lists `<ul>`, `<ol>`, `<li>`
 
 There are lots of reasons to use lists in HTML. They are often used to
 display navigation menus, for example:
@@ -125,7 +125,7 @@ When you need a numbered list, use the `<ol>`, or ordered list, tag:
         <li>Facebook stole my identity</li>
     </ol>
 
-### Tables `<table>`,`<tr>`,`<td>`,`<th>`
+#### Tables `<table>`,`<tr>`,`<td>`,`<th>`
 
 Tables are used to diplay data in a grid. Think, spreadsheet. Whereas
 Excel and Word show you the grid literally, in HTML, you put tags around
