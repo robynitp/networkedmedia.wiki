@@ -10,5 +10,5 @@
 * [[Web Servers with Servi]]
 * [[Intro to HTML]]
 * [[Intro to CSS]]
-* __[[Add your homework here | Homework Week 1]]__
+* __[[Submit your homework here | Homework Week 1]]__
 
