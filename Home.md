@@ -124,7 +124,8 @@ TBA
 ###Servi.js
 * [servi.js documentation](https://github.com/antiboredom/servi.js/wiki)
 
-###JS Learning / Intro
+###Tutorials, Books, Online Courses
+* [Lynda.com](http://www.nyu.edu/lynda) Video courses in HTML, CSS, Javascript -- for access, log in through NYU at http://www.nyu.edu/lynda
 * [CodeAcademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 * [JavaScript the right way](http://www.jstherightway.org/)
@@ -142,7 +143,3 @@ TBA
 * Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
 * Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
 * Sharing code snippets (useful for asking questions): [gist.github.com](http://gist.github.com)
-
-###Lynda.com
-Video courses in HTML, CSS, Javascript
-http://www.nyu.edu/lynda
