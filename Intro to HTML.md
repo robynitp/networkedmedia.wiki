@@ -42,7 +42,7 @@ The `<body>` section holds everything that is visible in the browser window.
 The DOM
 -------
 
-HTML tags are **nested**. In the example above, everything is inside `<html>` tag, the title is inside the '<head>`, and most everything else inside '<body>'.
+HTML tags are **nested**. In the example above, everything is inside `<html>` tag, the title is inside the `<head>`, and most everything else inside `<body>`.
 
 ![nesting dolls](http://robynoverstreet.com/wp-content/uploads/2013/10/nestingdolls_lg.jpg)
 
