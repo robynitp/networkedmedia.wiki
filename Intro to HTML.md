@@ -82,9 +82,9 @@ The piece of code above will display in the browser exactly the same way the cod
 
 The link tag, or `<a>` tag, is in some ways the most important tag This is what it looks like:
 
-	```html
+```html
     You can read more on <a href="mypage.html">my page</a> or just try <a href="http://google.com">googling</a> it.
-    ```
+```
 
 The a tag requires an attribute of `href`, which is short for hyperlink reference — this is where you put the URL of the link. You can link to a page on your own site by using the name of the page, as in the first line above. (Of course, if it’s in a different directory than the page you’re linking from, you’ll need to put the name of the directory too: 'articles/brown.html'.) You can also use a full URL, starting with 'http', like the link to google in the the example above.
 
