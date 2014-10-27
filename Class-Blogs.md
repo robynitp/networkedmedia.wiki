@@ -6,7 +6,7 @@
 
 1. Brett Stiller 
 
-1. Catherine Rehwinkel 
+1. Catherine Rehwinkel http://www.catherinerehwinkel.com/itp-nyu/
 
 1. Craig Pickard 
 
