@@ -1,0 +1,29 @@
+Please add the URL to your blog for this class after your name. If your name is not here, just add it.
+
+1. Ainsley O'Connell 
+
+1. Brett Stiller 
+
+1. Catherine Rehwinkel 
+
+1. Craig Pickard 
+
+1. In Young Song 
+
+1. Jonah Blumstein 
+
+1. Julia Irwin 
+
+1. Louis Minsky 
+
+1. Magdalena Kovarik 
+
+1. Maria Fang 
+
+1. Matt Romein 
+
+1. Melissa Felderman 
+
+1. Sergio Mora 
+
+1. William Field 
