@@ -4,6 +4,8 @@
 
 **[Resources](https://github.com/robynitp/networkedmedia/wiki#resources)**
 
+**[[Class Blogs]]**
+
 *Week 1*
 * [[Week 1 Notes]]
 * [[Digital Ocean Set up]]
