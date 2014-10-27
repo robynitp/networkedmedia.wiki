@@ -59,7 +59,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-1. Add the URL to your class blog to the google doc ( link to document will be distributed via email and in class )
+1. Add the URL to your blog for this class to the [[Class Blogs]] page in this wiki.
 1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
 1. Write a short response to the reading on your blog.
      * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
