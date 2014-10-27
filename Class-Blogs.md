@@ -1,4 +1,4 @@
-Please add the URL to your blog for this class after your name. If your name is not here, just add it.
+*Please add the URL to your blog for this class after your name. If your name is not here, just add it.*
 
 1. Ainsley O'Connell 
 
