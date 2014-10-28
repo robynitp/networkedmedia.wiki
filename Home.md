@@ -72,6 +72,8 @@ Class will culminate final projects. You are expected to push your abilities to 
 * Programming in JavaScript 
 * JavaScript Basics with p5.js
 
+**Details:** [[Week 2 Notes]]
+
 **Assignment**
 
 1. Read and write a short blog response to [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
