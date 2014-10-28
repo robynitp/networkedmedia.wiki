@@ -1,17 +1,17 @@
 We're going to be working on two levels here: the client side (HTML) and the server side (Servi.js). In order to publish your HTML pages, you'll need to to set up a file server with Servi. You can still build and test your web pages in your local browser as you go, though, so don't let getting stuck in one area stop you from moving forward in the other.
 
 ### Setting up your Server
-[[Digital Ocean set-up]]
+1. [[Digital Ocean set-up]]
 
-[[Web Servers with Servi]]
+1. [[Web Servers with Servi]]
 
-If you don't have a text editor already, download [Sublime](http://www.sublimetext.com/) OR [TextWrangler](http://www.barebones.com/products/textwrangler/), OR a text editor of your choice.
 
 ### HTML and CSS  
+1. If you don't have a text editor already, download [Sublime](http://www.sublimetext.com/) OR [TextWrangler](http://www.barebones.com/products/textwrangler/), OR a text editor of your choice.
 
-[[Intro to HTML]]
+1. [[Intro to HTML]]
 
-[[Intro to CSS]] and (optionally) for more advanced CSS, see [CSS Layout](http://itp.robynoverstreet.com/css-layout/)
+1. [[Intro to CSS]] and (optionally) for more advanced CSS, see [CSS Layout](http://itp.robynoverstreet.com/css-layout/)
 
 **Reference:**
 
