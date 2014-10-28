@@ -14,3 +14,5 @@
 * [[Intro to CSS]]
 * __[[Submit your homework here | Homework Week 1]]__
 
+*Week 2*
+* [[Week 2 Notes]]
