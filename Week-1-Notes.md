@@ -13,6 +13,8 @@ We're going to be working on two levels here: the client side (HTML) and the ser
 
 1. [[Intro to CSS]] and (optionally) for more advanced CSS, see [CSS Layout](http://itp.robynoverstreet.com/css-layout/)
 
+1. Upload your HTML and any supporting files (images, CSS, etc.) to the `public` folder you created on the Digital Ocean server.
+
 **Reference:**
 
 * Mozilla HTML developer guide: [https://developer.mozilla.org/en-US/docs/Web/Guide/HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML)
