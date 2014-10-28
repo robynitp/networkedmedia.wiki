@@ -1,4 +1,6 @@
-### Getting Started
+We're going to be working on two levels here: the client side (HTML) and the server side (Servi.js). In order to publish your HTML pages, you'll need to to set up a file server with Servi. You can still build and test your web pages in your local browser as you go, though, so don't let getting stuck in one area stop you from moving forward in the other.
+
+### Setting up your Server
 [[Digital Ocean set-up]]
 
 [[Web Servers with Servi]]
