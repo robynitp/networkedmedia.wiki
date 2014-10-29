@@ -14,7 +14,7 @@
 
 1. Jonah Blumstein 
 
-1. Julia Irwin 
+1. Julia Irwin http://www.juliasbetablog.com/category/networked-media/
 
 1. Louis Minsky 
 
