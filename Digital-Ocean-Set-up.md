@@ -46,4 +46,4 @@ We've connected to our server via the command line. Now we'll use a handy tool t
 1. Once connected, you'll see, by default, the contents of the "root" folder on your server. There is nothing in the folder yet. To upload files here, drag them into this window.
    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_connected.png)
 
-For next time, you can store the login details in Cyberduck as a bookmark. See the [Cyberduck help docs](https://trac.cyberduck.io/wiki/help/en) for more info on using Cyberduck.
+For future logins, you can store the login details in Cyberduck as a [bookmark](https://trac.cyberduck.io/wiki/help/en/howto/bookmarks). See the [Cyberduck help docs](https://trac.cyberduck.io/wiki/help/en) for more info on using Cyberduck.
