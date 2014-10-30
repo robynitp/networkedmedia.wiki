@@ -28,3 +28,5 @@ Melissa Felderman
 Sergio Mora 
 
 William Field
+
+Julia Irwin http://www.juliasbetablog.com/networked-media/notes-on-as-we-may-think/
