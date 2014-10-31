@@ -15,7 +15,7 @@ Craig Pickard
 
 In Young Song 
 
-Louis Minsky 
+Louis Minsky [First Site](http://www.louisminsky.com/?q=blog/networked-media/homework-1-basic-site)
 
 Magdalena Kovarik 
 
@@ -27,6 +27,6 @@ Melissa Felderman
 
 Sergio Mora 
 
-William Field
+William Field 
 
 Julia Irwin http://www.juliasbetablog.com/networked-media/notes-on-as-we-may-think/
