@@ -9,7 +9,8 @@ _Edit this page to add link/s to your homework assignment next to your name._
 
 Ainsley O'Connell 
 
-Brett Stiller [Baby's First Website] (http://brettstiller.xyz/?p=352) [Response to Vannevar Bush] (http://brettstiller.xyz/?p=361)</p>
+Brett Stiller [Baby's First Website] (http://brettstiller.xyz/?p=352) 
+              [Response to Vannevar Bush] (http://brettstiller.xyz/?p=361)
 
 Craig Pickard 
 
