@@ -27,6 +27,6 @@ Melissa Felderman
 
 Sergio Mora 
 
-William Field [The internet is made of cats](http://104.131.30.11:3000/)
+William Field [The internet is made of cats.](http://www.willjfield.com/?p=263) [Direct Link](http://104.131.30.11:3000/)
 
 Julia Irwin http://www.juliasbetablog.com/networked-media/notes-on-as-we-may-think/
