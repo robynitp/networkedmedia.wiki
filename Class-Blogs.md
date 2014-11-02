@@ -2,8 +2,6 @@
 
 *If you'd prefer to be contacted via an email other than your NYU email, please add it here also, or send it to me at robynover-at-gmail.*
 
-1. Ainsley O'Connell 
-
 1. Brett Stiller http://brettstiller.xyz
 
 1. Catherine Rehwinkel http://www.catherinerehwinkel.com/itp-nyu/
