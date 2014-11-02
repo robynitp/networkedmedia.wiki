@@ -3,7 +3,7 @@ Start with [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-
 
 Set up a basic HTML page with Javascript, see examples in the repo: https://github.com/robynitp/networkedmedia/tree/master/3-js
 
-### Console and Dev Tools
+#### Console and Dev Tools
 Most modern browsers have Developer Tools which give you access to the Javascript console, where you can debug your Javascript code. We'll demo with Chrome Developer Tools, but similar tools exist in Safari, Firefox, and others.
 
 To open developer tools from the menu bar in Chrome, go to View > Developer > Developer Tools (notice there is also a keyboard shortcut to do this).
@@ -19,7 +19,7 @@ Choose "Console" from the tabs along the top of the Developer Tools panel, and y
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week2/console_detail.png)
 
 
-### p5
+### p5.js
 
 1. [Download p5.js](http://p5js.org/download/)
 1. Read [Getting started with p5.js](http://p5js.org/get-started/)
