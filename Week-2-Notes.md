@@ -7,5 +7,5 @@ Start with [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-
 1. Read [Getting started with p5.js](http://p5js.org/get-started/)
 
 _For reference:_
-* [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
-* [HTML5Canvas without p5.js](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
+* Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
+* The HTML5 Canvas element: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
