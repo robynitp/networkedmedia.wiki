@@ -12,3 +12,4 @@ _For reference:_
 
 ### Using Developer Tools
 http://discover-devtools.codeschool.com/
+Chapter 1 - HTML and CSS changes
