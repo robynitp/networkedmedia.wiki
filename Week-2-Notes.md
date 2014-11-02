@@ -3,7 +3,7 @@ Start with [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-
 
 Set up a basic HTML page with Javascript, see examples in the repo: https://github.com/robynitp/networkedmedia/tree/master/3-js
 
-#### Console and Dev Tools
+#### Dev Tools and Console
 Most modern browsers have Developer Tools which give you access to the Javascript console, where you can debug your Javascript code. We'll demo with Chrome Developer Tools, but similar tools exist in Safari, Firefox, and others.
 
 To open developer tools from the menu bar in Chrome, go to View > Developer > Developer Tools (notice there is also a keyboard shortcut to do this).
@@ -18,7 +18,7 @@ Choose "Console" from the tabs along the top of the Developer Tools panel, and y
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week2/console_detail.png)
 
-Now take the code from [this example html file](https://github.com/robynitp/networkedmedia/blob/master/3-js/4console/console.html), and open it in two places: (1) in a text editor like Sublime and (2) in Chrome with the console window visible. In the console, you'll see some output. In the text editor, look for lines of Javascript where `console.log()` is called to find the places that produced the console output. 
+Create a new HTML file using the code from [this example file](https://github.com/robynitp/networkedmedia/blob/master/3-js/4console/console.html), and open it in two places: (1) in a text editor like Sublime and (2) in Chrome with the Dev Tools console panel visible. In the console, you'll see some output. In the text editor, look for lines of Javascript where `console.log()` is called to find the places that produced the console output. 
 
 ### p5.js
 
