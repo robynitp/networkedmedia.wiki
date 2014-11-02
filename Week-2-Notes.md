@@ -18,6 +18,7 @@ Choose "Console" from the tabs along the top of the Developer Tools panel, and y
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week2/console_detail.png)
 
+Now take the code from [this example html file](https://github.com/robynitp/networkedmedia/blob/master/3-js/4console/console.html), and open it in two places: (1) in a text editor like Sublime and (2) in Chrome with the console window visible. In the console, you'll see some output. In the text editor, look for lines of Javascript where `console.log()` is called to find the places that produced the console output. 
 
 ### p5.js
 
