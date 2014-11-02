@@ -13,4 +13,8 @@ _For reference:_
 ### Using Developer Tools
 http://discover-devtools.codeschool.com/
 
-<!--Chapter 1 - HTML and CSS changes-->
+<!--
+* Chapter 1 - HTML and CSS changes
+* Chapter 2 - sources panel, making changes to CSS file and saving it back out
+* Chapter 3 - console
+-->
