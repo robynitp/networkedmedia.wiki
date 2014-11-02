@@ -63,9 +63,9 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
 1. Write a short response to the reading on your blog.
      * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
-1. Make some hypertext art! Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work. 
+1. Make some hypertext art. Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work. 
 
-    *What's hypertext art?* Check out some [networked art inspiration](https://github.com/lmccart/itp-networked-media/wiki/Networked-inspiration)
+    *What's hypertext art?* Check out this [networked art inspiration](https://github.com/lmccart/itp-networked-media/wiki/Networked-inspiration)
 1. Link to your assignment blog post(s) to on the [[Homework Week 1]] page.
 
 ### Week 2: Beginning Javascript
