@@ -1,7 +1,7 @@
 ## Javascript
 Start with [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) 
 
-Set up a basic HTML page with Javascript; see examples in the repo: https://github.com/robynitp/networkedmedia/tree/master/3-js
+Set up an HTML page with Javascript; see examples in the repo: https://github.com/robynitp/networkedmedia/tree/master/3-js
 
 #### Dev Tools and Console
 Most modern browsers have Developer Tools which give you access to the Javascript console, where you can debug your Javascript code. We'll demo with Chrome Developer Tools, but similar tools exist in Safari, Firefox, and others.
