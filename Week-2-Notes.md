@@ -22,7 +22,7 @@ Create a new HTML file using the code from [this example file](https://github.co
 
 **Further Practice**
 
-Now that you have a few examples of how to produce output with Javascript -- in the browser window using `getElementById` and `innerHTML` and in the console with Dev Tools -- play around and see what you can create.
+Now that you have a few examples of how to produce output with Javascript -- in the browser window using `getElementById` and `innerHTML`, and in the console with Dev Tools -- play around and see what you can create.
 
 For additional exercises and guidance with Javascript fundamentals, try the [Codecademy Javascript interactive tutorials](http://www.codecademy.com/en/tracks/javascript).
 
