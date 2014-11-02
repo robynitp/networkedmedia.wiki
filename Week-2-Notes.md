@@ -39,8 +39,10 @@ Follow the steps in [Getting started with p5.js](http://p5js.org/get-started/)
 
 For reference, see the example p5 projects in this repo:
 
-* https://github.com/robynitp/networkedmedia/tree/master/4-p5js/empty_example Skeleton files; useful as a template when starting a new project. 
-* https://github.com/robynitp/networkedmedia/tree/master/4-p5js/simple_example Creates a few simple shapes.
+* Skeleton files; useful as a template when starting a new project:
+     https://github.com/robynitp/networkedmedia/tree/master/4-p5js/empty_example  
+* Creates a few simple shapes:
+     https://github.com/robynitp/networkedmedia/tree/master/4-p5js/simple_example 
 
 _FYI:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
