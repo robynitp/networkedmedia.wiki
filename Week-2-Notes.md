@@ -22,7 +22,11 @@ Create a new HTML file using the code from [this example file](https://github.co
 
 **Further Practice**
 
-If you want additional exercises and guidance in working with Javascript functionality, try the [Codecademy Javascript interactive tutorials](http://www.codecademy.com/en/tracks/javascript).
+Now that you have a few examples of how to produce output with Javascript -- in the browser window using `getElementById` and `innerHTML` and in the console with Dev Tools -- play around and see what you can create.
+
+For additional exercises and guidance with Javascript fundamentals, try the [Codecademy Javascript interactive tutorials](http://www.codecademy.com/en/tracks/javascript).
+
+There are many more things you can do with Developer Tools. They are really handy for working with CSS, for instance. Google has a [free code school module on using Chrome Dev Tools](http://discover-devtools.codeschool.com/). It gets more in depth than we'll need for this class, but check out Chapter 1 for a demo of using Dev Tools for HTML and CSS. Chapters 2 and 3 are helpful too if you want to go further.
 
 
 ### p5.js
@@ -34,12 +38,3 @@ _For reference:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
 * The HTML5 Canvas element: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 
-
-
-<!--
-### Using Developer Tools
-http://discover-devtools.codeschool.com/
-* Chapter 1 - HTML and CSS changes
-* Chapter 2 - sources panel, making changes to CSS file and saving it back out (optional)
-* Chapter 3 - console (~ advanced)
--->
