@@ -30,9 +30,12 @@ There are many more things you can do with Developer Tools. They are really hand
 
 
 ### p5.js
+[p5.js](http://p5js.org/) is a Javascript library that lets you use the functionality of Processing in a Javascript context. Much of what you already know how to do in Processing, you'll be able to do seamlessly in p5.js. Developed at ITP by Lauren McCarthy and others, p5.js shares Processing's philosophy of making programming accessible to students, artists, and makers.
 
-1. [Download p5.js](http://p5js.org/download/)
-1. Read [Getting started with p5.js](http://p5js.org/get-started/)
+In order to use p5 in your project, you just need to include the p5.js javascript file in your HMTL, the same way you would any other Javascript file. (That's what the term "Javascript library" means, by the way -- a script written by someone else that you bring into your project and use.)
+
+#### Set up p5.js
+Follow the steps in [Getting started with p5.js](http://p5js.org/get-started/)
 
 _For reference:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
