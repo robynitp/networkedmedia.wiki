@@ -37,7 +37,12 @@ In order to use p5 in your project, you just need to include the p5.js javascrip
 #### Set up p5.js
 Follow the steps in [Getting started with p5.js](http://p5js.org/get-started/)
 
-_For reference:_
+For reference, see the example p5 projects in this repo:
+
+* https://github.com/robynitp/networkedmedia/tree/master/4-p5js/empty_example Skeleton files; useful as a template when starting a new project. 
+* https://github.com/robynitp/networkedmedia/tree/master/4-p5js/simple_example Creates a few simple shapes.
+
+_FYI:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
 * The HTML5 Canvas element: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 
