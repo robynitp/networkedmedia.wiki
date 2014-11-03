@@ -8,7 +8,7 @@
 
 1. Craig Pickard 
 
-1. In Young Song 
+1. Lisa InYoung Song http://www.lisaisong.com
 
 1. Jonah Blumstein 
 
