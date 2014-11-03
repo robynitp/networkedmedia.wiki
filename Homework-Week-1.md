@@ -11,7 +11,7 @@ Ainsley O'Connell
 
 Brett Stiller [Baby's First Website] (http://brettstiller.xyz/?p=352) & [Response to Vannevar Bush] (http://brettstiller.xyz/?p=361)
 
-Craig Pickard 
+Craig Pickard [You got server'd] (http://104.131.167.46:3000/) 
 
 In Young Song 
 
