@@ -19,7 +19,7 @@ Louis Minsky [First Site](http://www.louisminsky.com/?q=blog/networked-media/hom
 
 Magdalena Kovarik 
 
-Maria Fang 
+Maria Fang [NEED CAT MEMES] (http://www.mariafangitp.com/2014/11/networked-media-w1-need-cat-memes/)
 
 Matt Romein [I came in like a ________ ____] (http://www.itp-mromein.com/?p=156)
 
