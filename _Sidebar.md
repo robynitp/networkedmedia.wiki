@@ -16,3 +16,5 @@
 
 *Week 2*
 * [[Week 2 Notes]]
+* [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) 
+* [Getting started with p5.js](http://p5js.org/get-started/)
