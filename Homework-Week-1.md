@@ -13,7 +13,7 @@ Catherine Rehwinkel
 
 Craig Pickard [You got server'd - Chrome recommended] (http://104.131.167.46:3000/) 
 
-Lisa InYoung Song (http://lisaisong.com/networked-media)
+Lisa InYoung Song http://lisaisong.com/networked-media
 
 Louis Minsky [First Site](http://www.louisminsky.com/?q=blog/networked-media/homework-1-basic-site) & [Article Response](http://www.louisminsky.com/?q=blog/networked-media/homework-1-article-response)
 
