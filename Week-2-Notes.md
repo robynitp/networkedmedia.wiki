@@ -18,6 +18,8 @@ Choose "Console" from the tabs along the top of the Developer Tools panel, and y
 
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week2/console_detail.png)
 
+**Hello Console**
+
 Create a new HTML file using the code from [this example file](https://github.com/robynitp/networkedmedia/blob/master/3-js/4console/console.html), and open it in two places: (1) in a text editor like Sublime and (2) in Chrome with the Console panel visible. In the console, you'll see some output. In the text editor, look for lines of Javascript where `console.log()` is called to find the places that produced the console output. 
 
 **Further Practice**
@@ -57,4 +59,3 @@ P5.js takes advantage of the HTML5 element `<canvas>` to render to the browser t
 _FYI:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
 * The HTML5 Canvas element without p5: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
-
