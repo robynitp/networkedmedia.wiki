@@ -9,7 +9,7 @@ _Edit this page to add link/s to your homework assignment next to your name._
 
 Brett Stiller [Baby's First Website] (http://brettstiller.xyz/?p=352) & [Response to Vannevar Bush] (http://brettstiller.xyz/?p=361)
 
-Catherine Rehwinkel [server/forever not working correctly] http://104.236.52.219:3000/haptech.html & response to Bush] https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/3/response-to-as-we-may-think
+Catherine Rehwinkel http://104.236.52.219:3000/haptechtest.html &  https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/3/response-to-as-we-may-think
 
 Craig Pickard [You got server'd - Chrome recommended] (http://104.131.167.46:3000/) 
 
