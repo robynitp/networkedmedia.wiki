@@ -15,7 +15,7 @@ Craig Pickard [You got server'd - Chrome recommended] (http://104.131.167.46:300
 
 In Young Song 
 
-Louis Minsky [First Site](http://www.louisminsky.com/?q=blog/networked-media/homework-1-basic-site)
+Louis Minsky [First Site](http://www.louisminsky.com/?q=blog/networked-media/homework-1-basic-site) & [Article Response](http://www.louisminsky.com/?q=blog/networked-media/homework-1-article-response)
 
 Magdalena Kovarik 
 
