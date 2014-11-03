@@ -14,7 +14,7 @@
 
 1. Julia Irwin http://www.juliasbetablog.com/category/networked-media/
 
-1. Louis Minsky 
+1. Louis Minsky http://www.louisminsky.com/?q=blog/networked-media/
 
 1. Magdalena Kovarik 
 
