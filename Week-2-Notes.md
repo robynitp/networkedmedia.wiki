@@ -35,7 +35,13 @@ There are many more things you can do with Developer Tools. They are really hand
 In order to use p5 in your project, you just need to include the p5.js javascript file in your HMTL, the same way you would any other Javascript file. (That's what the term "Javascript library" means, by the way -- a script written by someone else that you bring into your project and use.)
 
 #### Set up p5.js
-Follow the steps in [Getting started with p5.js](http://p5js.org/get-started/)
+Follow the steps in [Getting started with p5.js](http://p5js.org/get-started/).
+
+Your p5 project will have 3 files:
+
+1. *p5.js* -- the p5 library file you downloaded from http://p5js.org/download/ 
+2. *sketch.js* -- your custom javascript file (call it whatever you like)
+3. *index.html* -- HTML file that references your 2 javascript files (doesn't have to be named "index")
 
 For reference, see the example p5 projects in this repo:
 
