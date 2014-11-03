@@ -25,7 +25,7 @@ Matt Romein [I came in like a ________ ____] (http://www.itp-mromein.com/?p=156)
 
 Melissa Felderman [Welcome to the Internet] (http://104.131.162.220:3000/)
 
-Sergio Mora 
+Sergio Mora [Response to Bush](http://itp.smorad.com/2014/11/reading-as-we-may-think/) & [Hypertext art](http://itp.smorad.com/2014/11/hypertext-art/)
 
 William Field [The internet is made of cats.](http://www.willjfield.com/?p=263) [Direct Link](http://104.131.30.11:3000/) [Response to Bush](http://www.willjfield.com/?p=285)
 
