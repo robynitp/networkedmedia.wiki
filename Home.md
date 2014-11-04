@@ -72,7 +72,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 * Programming in JavaScript 
 * JavaScript Basics with p5.js
 
-**Details:** [[Week 2 Notes]]
+**Details:** [[Week 2 Notes]] -- read and follow the steps
 
 **Assignment**
 
