@@ -1,4 +1,4 @@
-## Javascript
+## Javascript & P5.js
 In class this week, we talked about the fundamentals of Javascript -- where to put your code, how to run it, and how to debug it in the console with developer tools. We looked at how to access an HTML element -- also known as a *DOM* element -- with Javascript and manipulate it with code. I also introduced P5.org, a javascript library that lets you work with Javascript in much the same way you work with Processing. 
 
 During this week and next week, we'll be working both in "plain" javascript and with the p5.js library. For this week, the production part of the assignment is to build something with p5.js, but the tutorial part of the assignment involves learning about Javascript in general. Don't worry too much about the DOM aspects (the `document.getElementById()` code that I demo'ed in class) this week; we'll re-visit it next time.
