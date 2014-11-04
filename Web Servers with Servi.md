@@ -76,7 +76,7 @@ use:
 
     forever start server-exported.js
 
-**Translation:** Use the program `forever` --> call the `start` command --> start the script called `server-exported`
+**Translation:** Use the program `forever` --> call the `start` command --> start the script called `server-exported.js`
 
 When you need to stop a script, use `stop` instead of `start`. If you're not sure if forever is running any scripts, you can ask for a list of currently running scripts:
 
