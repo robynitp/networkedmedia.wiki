@@ -69,4 +69,4 @@ _FYI:_
 * The HTML5 Canvas element without p5: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 
 ##### Next steps
-See the [p5.js Reference](http://p5js.org/reference/) for a list of methods available. You'll notice the similarities to Processing; many of the drawing methods -- like `rect()`, `line()`, `ellipse()`, etc -- are exactly the same. The [mouse and keyboard methods](http://p5js.org/reference/#group-Input) are also very similar, and are a good place to start.
+See the [p5.js Reference](http://p5js.org/reference/) for a list of methods available. You'll notice the similarities to Processing; many of the drawing methods -- like `rect()`, `line()`, `ellipse()`, etc -- are exactly the same. The [mouse and keyboard methods](http://p5js.org/reference/#group-Input) are also very similar, and are a good place to start. Take a look at the many [examples and demos](http://p5js.org/learn/#examples) for more ideas.
