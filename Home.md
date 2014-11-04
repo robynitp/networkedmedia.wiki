@@ -133,7 +133,8 @@ TBA
 * [p5.js CDN](http://cdnjs.com/libraries/p5.js)
 
 ###Servi.js
-* [servi.js documentation](https://github.com/antiboredom/servi.js/wiki)
+* [Servi.js documentation](https://github.com/antiboredom/servi.js/wiki)
+* [Servi-IDE examples](https://github.com/antiboredom/servi-ide/tree/master/examples)
 
 ###Tutorials, Books, Online Courses
 * [Lynda.com](http://www.nyu.edu/lynda) Video courses in HTML, CSS, Javascript -- for access, log in through NYU at http://www.nyu.edu/lynda
