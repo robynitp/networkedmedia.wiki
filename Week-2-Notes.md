@@ -37,6 +37,7 @@ Now that you have a few examples of how to produce output with Javascript -- in 
 
 (_optional_) There are many more things you can do with Developer Tools. They are really handy for working with CSS, for instance. Google has a [free code school module on using Chrome Dev Tools](http://discover-devtools.codeschool.com/). It gets more in depth than we'll need for this class, but check out Chapter 1 for a demo of using Dev Tools for HTML and CSS. Chapters 2 and 3 are helpful too if you want to go further.
 
+---
 
 ## p5.js
 [p5.js](http://p5js.org/) is a Javascript library that lets you use the functionality of Processing in a Javascript context. Much of what you already know how to do in Processing, you'll be able to do seamlessly in p5.js. Developed at ITP by Lauren McCarthy and others, p5.js shares Processing's philosophy of making programming accessible to students, artists, and makers.
