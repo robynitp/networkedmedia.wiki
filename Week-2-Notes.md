@@ -67,3 +67,6 @@ P5.js takes advantage of the HTML5 element `<canvas>` to render to the browser t
 _FYI:_
 * Differences between p5.js and Processing: [Processing - p5.js transition](https://github.com/lmccart/p5.js/wiki/Processing-transition)
 * The HTML5 Canvas element without p5: [HTML5 Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
+
+##### Next steps
+See the [p5.js Reference](http://p5js.org/reference/) for a list of methods available. You'll notice the similarities to Processing; many of the drawing methods -- like `rect()`, `line()`, `ellipse()`, etc -- are exactly the same. The [mouse and keyboard methods](http://p5js.org/reference/#group-Input) are also very similar, and are a good place to start.
