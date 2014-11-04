@@ -1,10 +1,11 @@
-## Javascript & P5.js
+# Javascript & P5.js
 In class this week, we talked about the fundamentals of Javascript -- where to put your code, how to run it, and how to debug it in the console with developer tools. We looked at how to access an HTML element -- also known as a *DOM* element -- with Javascript and manipulate it with code. I also introduced P5.org, a javascript library that lets you work with Javascript in much the same way you work with Processing. 
 
 During this week and next week, we'll be working both in "plain" javascript and with the p5.js library. For this week, the production part of the assignment is to build something with p5.js, but the tutorial part of the assignment involves learning about Javascript in general. Don't worry too much about the DOM aspects (the `document.getElementById()` code that I demo'ed in class) this week; we'll re-visit it next time.
 
 ---
 
+## Plain ol' Javascript
 Start with [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) 
 
 Set up an HTML page with Javascript; see examples in the repo: https://github.com/robynitp/networkedmedia/tree/master/3-js
@@ -37,7 +38,7 @@ For additional exercises and guidance with Javascript fundamentals, try the [Cod
 There are many more things you can do with Developer Tools. They are really handy for working with CSS, for instance. Google has a [free code school module on using Chrome Dev Tools](http://discover-devtools.codeschool.com/). It gets more in depth than we'll need for this class, but check out Chapter 1 for a demo of using Dev Tools for HTML and CSS. Chapters 2 and 3 are helpful too if you want to go further.
 
 
-### p5.js
+## P5.js
 [p5.js](http://p5js.org/) is a Javascript library that lets you use the functionality of Processing in a Javascript context. Much of what you already know how to do in Processing, you'll be able to do seamlessly in p5.js. Developed at ITP by Lauren McCarthy and others, p5.js shares Processing's philosophy of making programming accessible to students, artists, and makers.
 
 In order to use p5 in your project, you just need to include the p5.js javascript file in your HMTL, the same way you would any other Javascript file. (That's what the term "Javascript library" means, by the way -- a script written by someone else that you bring into your project and use.)
