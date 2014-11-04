@@ -26,7 +26,7 @@ Create a new HTML file using the code from [this example file](https://github.co
 
 Now that you have a few examples of how to produce output with Javascript -- in the browser window using `getElementById` and `innerHTML`, and in the console with Dev Tools -- play around and see what you can create.
 
-For additional exercises and guidance with Javascript fundamentals, try the [Codecademy Javascript interactive tutorials](http://www.codecademy.com/en/tracks/javascript). Or check out [this intro to Javascript](http://learn.jquery.com/javascript-101/).
+For additional exercises and guidance with Javascript fundamentals, try the [Codecademy Javascript interactive tutorials](http://www.codecademy.com/en/tracks/javascript). Or check out [this Javascript 101 Guide](http://learn.jquery.com/javascript-101/).
 
 There are many more things you can do with Developer Tools. They are really handy for working with CSS, for instance. Google has a [free code school module on using Chrome Dev Tools](http://discover-devtools.codeschool.com/). It gets more in depth than we'll need for this class, but check out Chapter 1 for a demo of using Dev Tools for HTML and CSS. Chapters 2 and 3 are helpful too if you want to go further.
 
