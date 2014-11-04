@@ -77,7 +77,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 **Assignment**
 
 1. Read and write a short blog response to [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
-1. Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. Put it online with a simple HTTP server using Servi and link to it from your blog
+1. Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. You might start with a Processing sketch you've made in ICM and convert it to run in p5.js. Put your p5 project online and link to it from your blog
 
 ### Week 3: HTML meets Javascript: the DOM
 * HTML and CSS continued
