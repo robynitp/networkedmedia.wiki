@@ -67,3 +67,18 @@ Now we need to get the project from the Servi IDE out to the real web. Here's ho
 
 #### Keep it running
 The default behavior of Node is to kill the script when you log out of ssh or quit Terminal. That's fine for short-term use, but to keep your web site up and persistent, install [Forever](https://github.com/nodejitsu/forever). Here's how: http://www.hacksparrow.com/keep-node-js-script-running-after-logging-out-from-shell.html
+
+Once you have forever installed, you'll run your script using `forever` instead of `node`. Forever runs the node script for you. So, instead of: 
+
+    node server-exported.js
+
+use:
+
+    forever start server-exported.js
+
+**Translation:** Use the program `forever` --> call the `start` command --> start the script called `server-exported`
+
+When you need to stop a script, use `stop` instead of `start`. If you're not sure if forever is running any scripts, you can ask for a list of currently running scripts:
+
+    forever list
+
