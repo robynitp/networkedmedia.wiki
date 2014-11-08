@@ -82,3 +82,5 @@ When you need to stop a script, use `stop` instead of `start`. If you're not sur
 
     forever list
 
+#### Organizing your files
+Now that you're ready to put some projects online, check out this [guide to organizing your files on the server](https://github.com/lmccart/itp-networked-media/wiki/Server-file-organization)
