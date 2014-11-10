@@ -20,7 +20,7 @@ Jonah Blumstein
 
 Julia Irwin
 
-Louis Minsky
+Louis Minsky [Bouncing Ball](http://itp.minsky.co)
 
 Magdalena Kovarik
 
