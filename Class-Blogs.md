@@ -18,7 +18,7 @@
 
 1. Magdalena Kovarik 
 
-1. Maria Fang 
+1. Maria Fang http://www.mariafangitp.com/category/networked-media/
 
 1. Matt Romein http://www.itp-mromein.com
 
