@@ -18,7 +18,7 @@ Lisa InYoung Song [Reading Response] (http://lisaisong.com/networked-media) &  [
 
 Jonah Blumstein
 
-Julia Irwin
+Julia Irwin [p5 sketch] (http://www.juliasbetablog.com/networked-media/p5-sketch-was-it-funny/)
 
 Louis Minsky [Bouncing Ball](http://itp.minsky.co) & [Reading Response](http://www.louisminsky.com/?q=blog/networked-media/homework-2-article-response)
 
