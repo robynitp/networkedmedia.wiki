@@ -32,4 +32,4 @@ Melissa Felderman
 
 Sergio Mora [Defend the web](http://104.236.48.182:3002/netmedia02/) & [Response](http://itp.smorad.com/2014/11/reading-long-live-the-web/)
 
-Will Field [Croquet Board](http://www.willjfield.com/?p=293)
+Will Field [Croquet Board](http://www.willjfield.com/?p=293) & [Response] (http://www.willjfield.com/?p=304)
