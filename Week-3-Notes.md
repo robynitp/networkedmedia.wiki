@@ -3,6 +3,7 @@
 * [Beyond the Canvas: p5 dom library](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas)
 
 **jsfiddle**
+
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
 - Accessing the DOM: http://jsfiddle.net/rover/9d4t2vc7/ 
 - Dynamically create dom elements:  http://jsfiddle.net/rover/5pw0bumx/
