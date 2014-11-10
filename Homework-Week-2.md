@@ -14,7 +14,7 @@ Catherine Rehwinkel
 
 Craig Pickard [Reading Response] (http://www.craigwentdigital.com/2014/11/networked-media-my-thoughts-on-long-live-the-web-by-tim-berners-lee/) & [p5.js] (http://104.131.167.46:3002)
 
-Lisa In Young Song
+Lisa InYoung Song [Reading Response] http://lisaisong.com/networked-media &  [p5.js] (http://104.236.43.59:3000/p5Test/)
 
 Jonah Blumstein
 
