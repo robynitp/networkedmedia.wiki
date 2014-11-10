@@ -24,7 +24,7 @@ Louis Minsky
 
 Magdalena Kovarik
 
-Maria Fang [Trying out P5] (http://www.mariafangitp.com/2014/11/trying-out-p5-js/)
+Maria Fang [Trying out P5] (http://www.mariafangitp.com/2014/11/trying-out-p5-js/) & [Response] (http://www.mariafangitp.com/2014/11/response-future-of-the-web/)
 
 Matt Romein [p5 + Reading Response] (http://www.itp-mromein.com/?p=170)
 
