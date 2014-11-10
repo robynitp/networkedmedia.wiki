@@ -20,7 +20,7 @@ Jonah Blumstein
 
 Julia Irwin
 
-Louis Minsky [Bouncing Ball](http://itp.minsky.co)
+Louis Minsky [Bouncing Ball](http://itp.minsky.co) & [Reading Response](http://www.louisminsky.com/?q=blog/networked-media/homework-2-article-response)
 
 Magdalena Kovarik
 
