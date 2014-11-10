@@ -12,7 +12,7 @@ Brett Stiller
 
 Catherine Rehwinkel
 
-Craig Pickard
+Craig Pickard [Reading Response] (http://www.craigwentdigital.com/2014/11/networked-media-my-thoughts-on-long-live-the-web-by-tim-berners-lee/) & [p5.js] ()
 
 Lisa In Young Song
 
