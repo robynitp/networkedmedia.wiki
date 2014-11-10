@@ -69,6 +69,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Link to your assignment blog post(s) to on the [[Homework Week 1]] page.
 
 ### Week 2: Beginning Javascript
+* HTML and CSS continued
 * Programming in JavaScript 
 * JavaScript Basics with p5.js
 
@@ -80,8 +81,8 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. You might start with a Processing sketch you've made in ICM and convert it to run in p5.js. Put your p5 project online and link to it from your blog
 
 ### Week 3: HTML meets Javascript: the DOM
-* HTML and CSS continued
 * Manipulating the Document Object Model with Javascript
+* The P5 DOM library
 * JavaScript Events
 
 **Assignment**
