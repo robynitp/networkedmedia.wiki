@@ -2,7 +2,7 @@
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
 * [Beyond the Canvas: p5 dom library](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas)
 
-**Examples in jsfiddle**
+**Examples on jsfiddle.net**
 
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
 - Accessing the DOM: http://jsfiddle.net/rover/9d4t2vc7/ 
