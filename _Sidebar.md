@@ -19,3 +19,7 @@
 * [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) 
 * [Getting started with p5.js](http://p5js.org/get-started/)
 * __[[Submit week 2 homework | Homework Week 2]]__
+
+*Week 3*
+* [[Week 3 Notes]]
+* __[[Submit week 3 homework | Homework Week 3]]__
