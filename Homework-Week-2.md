@@ -30,6 +30,6 @@ Matt Romein [p5 + Reading Response] (http://www.itp-mromein.com/?p=170)
 
 Melissa Felderman
 
-Sergio Mora [Save the web](http://104.236.48.182:3002/netmedia02/) & [Response](http://itp.smorad.com/2014/11/reading-long-live-the-web/)
+Sergio Mora [Defend the web](http://104.236.48.182:3002/netmedia02/) & [Response](http://itp.smorad.com/2014/11/reading-long-live-the-web/)
 
 Will Field [Croquet Board](http://www.willjfield.com/?p=293)
