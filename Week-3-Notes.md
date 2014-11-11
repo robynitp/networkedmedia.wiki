@@ -11,8 +11,8 @@
 **Examples on jsfiddle.net**
 
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
-- Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) | [github repo](https://github.com/robynitp/networkedmedia/blob/master/5-dom/create_dom_dynamic.html)
-- Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/)
+- Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) 
+- Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/) | [github repo](https://github.com/robynitp/networkedmedia/blob/master/5-dom/create_dom_dynamic.html)
 - Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/)
 - Keyboard listener[jsfiddle]( http://jsfiddle.net/rover/3jK9h/) (*uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
 - Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/)
