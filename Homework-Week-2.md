@@ -28,7 +28,7 @@ Maria Fang [Trying out P5] (http://www.mariafangitp.com/2014/11/trying-out-p5-js
 
 Matt Romein [p5 + Reading Response] (http://www.itp-mromein.com/?p=170)
 
-Melissa Felderman
+Melissa Felderman [p5 Animation and Reading Response] (http://www.feldiblog.com/?p=367)
 
 Sergio Mora [Defend the web](http://104.236.48.182:3002/netmedia02/) & [Response](http://itp.smorad.com/2014/11/reading-long-live-the-web/)
 
