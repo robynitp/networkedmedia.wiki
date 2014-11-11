@@ -12,7 +12,7 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - [Button listener]( http://jsfiddle.net/rover/hakz7hw5/)
 - [Add DOM elements with a button]( http://jsfiddle.net/rover/rj9s62yw/)
 
-**p5.dom**
+*p5.dom*
 - [P5 DOM with Canvas](http://jsfiddle.net/rover/0r7ydo1s/)
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
