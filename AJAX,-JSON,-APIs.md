@@ -54,6 +54,6 @@ Then you'd access the data within it just like you would in any other object:
 alert('I am at' + mylocation.name);
 ```
 
-#### Next steps: Ajax in P5
-Please read Lauren McCarthy's document on using Ajax in P5 
+#### Next steps: Ajax in P5, Ajax in jQuery
+Please read Lauren McCarthy's document on using Ajax in P5 and jQuery
 https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
