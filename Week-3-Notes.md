@@ -12,3 +12,9 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - Button listener: http://jsfiddle.net/rover/hakz7hw5/
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, whereas my examples use plain javascript, with no external library.
+
+#####Listeners
+In plain Javascript (not P5), here's a list [Javascript Events](https://developer.mozilla.org/en-US/docs/Web/Events). These are the possible options in the `addEventListener()` function. For example, in this code:
+
+   document.addEventListener('mouseup',doSomething);
+
