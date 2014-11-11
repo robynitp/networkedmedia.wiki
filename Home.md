@@ -89,7 +89,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)
+1. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), by Jer Thorpe. For further context, take a look at some of the art projects that use APIs at Google's [Dev Art](https://devart.withgoogle.com/). Write a blog post that discusses Thorpe's piece _and/or_ one or more DevArt projects _and/or_ other projects you know about that make use of APIs.
 1. Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using event listeners and DOM manipulation. You can create it with or without p5.js and p5.dom.js. You are welcome to incorporate other javascript libraries as well.
 
 ### Week 4: Consuming Data
@@ -98,7 +98,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-1. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), by Jer Thorpe. For further context, take a look at some of the art projects that use APIs at Google's [Dev Art](https://devart.withgoogle.com/). Write a blog post that discusses Thorpe's piece _and/or_ one or more DevArt projects _and/or_ other projects that make use of APIs. 
+1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)  
 1. Publish some JSON data online that your classmates can access. It can be anything: a list of classic movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to validate your JSON. Link your JSON document from your blog.
 1. Create a page (or pages) that 
      1. uses JSON data from an outside source, like NYC Open Data, OpenWeatherMap, or Instagram.
