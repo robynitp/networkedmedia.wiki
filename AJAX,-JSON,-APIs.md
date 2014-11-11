@@ -53,3 +53,6 @@ Then you'd access the data within it just like you would in any other object:
 ```javascript
 alert('I am at' + mylocation.name);
 ```
+
+#### Next steps: Ajax in P5
+https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
