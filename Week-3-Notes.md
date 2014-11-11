@@ -16,5 +16,5 @@ For a walk-through of how to use jsFiddle, see the [official tutorial](http://do
 #####Listeners
 In plain Javascript (not P5), here's a list [Javascript Events](https://developer.mozilla.org/en-US/docs/Web/Events). These are the possible options in the `addEventListener()` function. For example, in this code:
 
-   document.addEventListener('mouseup',doSomething);
+    document.addEventListener('mouseup',doSomething);
 
