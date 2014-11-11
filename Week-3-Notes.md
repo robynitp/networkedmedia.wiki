@@ -19,7 +19,7 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/)
 
 *p5.dom*
-- [P5 DOM with Canvas](http://jsfiddle.net/rover/0r7ydo1s/) (*This is possible in jsfiddle by using the [hosted versions](http://cdnjs.com/libraries/p5.js) of p5.js and p5.dom.js in the "External Resources" area on the right sidebar in jsfiddle*)
+- p5.dom with Canvas [jsfiddle](http://jsfiddle.net/rover/0r7ydo1s/) | [github repo](https://github.com/robynitp/networkedmedia/blob/master/5-dom/p5_dom/14a_canvas_p5_dom/) (*This is possible in jsfiddle by using the [hosted versions](http://cdnjs.com/libraries/p5.js) of p5.js and p5.dom.js in the "External Resources" area on the right sidebar in jsfiddle*)
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
 
