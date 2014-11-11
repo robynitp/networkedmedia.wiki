@@ -10,6 +10,7 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - Mouse listener: http://jsfiddle.net/rover/h89f5c8d/
 - Keyboard listener: http://jsfiddle.net/rover/3jK9h/
 - Button listener: http://jsfiddle.net/rover/hakz7hw5/
+- Add DOM elements with button: http://jsfiddle.net/rover/rj9s62yw/
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, whereas my examples use plain javascript, with no external library.
 
