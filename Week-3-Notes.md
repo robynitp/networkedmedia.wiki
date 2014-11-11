@@ -26,8 +26,9 @@ For a walk-through of how to use jsFiddle, see the [official tutorial](http://do
 ####Listeners
 In plain Javascript (not P5), here's a list [Javascript Events](https://developer.mozilla.org/en-US/docs/Web/Events). These are the possible options in the `addEventListener()` function. For example, in this code:
 
-    document.addEventListener('mouseup',doSomething);
-
+```javascript
+document.addEventListener('mouseup',doSomething);
+```
 Some common events are `keyup`, `click`, `drag`, `focus`, `blur`. 
 
 In p5.js, event listeners are designed to work much like the mouse and keyboard functions you're used to in Processing. There are also Touch events available for mobile applications. Note that these are part of the main p5.js library and not p5.dom.js. See the [list of event functions](http://p5js.org/reference/#group-Input) available in p5.
