@@ -90,7 +90,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 **Assignment**
 
 1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)
-1. Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using CSS and the DOM through JavaScript.
+1. Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using event listeners and DOM manipulation. You can create it with or without p5.js and p5.dom.js. You are welcome to incorporate other javascript libraries as well.
 
 ### Week 4: Consuming Data
 * HTML Forms
