@@ -2,6 +2,7 @@
 **Announcement** _This week's reading response assignment has changed, as of 11/11/14. We'll be reading the Jer Thorpe article this week, which was originally on the syllabus for next week. See [week 3 on the syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-meets-javascript-the-dom) for full details._
 
 ---
+## DOM Manipulation and Events, with and without p5
 
 **Read:** 
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
