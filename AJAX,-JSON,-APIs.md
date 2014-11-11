@@ -1,8 +1,3 @@
-### AJAX
-AJAX (Asynchronous JavaScript And XML) refers not to a single technology, but to a methodology of working with the web.  It is an approach useful for creating web-based applications by setting up ways to communicate with a remote server.  In some ways, then, we are simply continuing with the idea set up in the last unit.
-
-AJAX is useful for web apps because it allows you to retrieve information from the server without reloading your webpage (hence the "Asynchronous" qualifier). Prior to AJAX, accessing a server-side database could only be done when changing URLs. The ability to get and display new data without changing pages has led the web to move away from the pure hyperlink and move towards custom links that use JavaScript to change some of the page, but not all of it.
-
 ### APIs
 API stands for Application Programming Interface. Specifically, we're talking about Web APIs, also known as Web Services. This lets you do something like display your recent tweets on your personal website or allow users to login using their Google accounts. 
 
@@ -11,6 +6,11 @@ APIs allow you to use a particular site's services without leaving your own site
 *   [What is an API? ](http://www.lynda.com/HTML-tutorials/What-API/619/61889-4.html "what is an API") video on Lynda.com (2m 43sec)
 *   [Using APIs](http://gigaom.com/2010/10/29/using-apis-not-quite-as-hard-as-it-looks/ "using APIs")
 *   An example API, Sunlight Foundation. An overview of the info available through their API: [http://training.sunlightfoundation.com/module/unlocking-api/](http://training.sunlightfoundation.com/module/unlocking-api/)
+
+### AJAX
+AJAX (Asynchronous JavaScript And XML) refers not to a single technology, but to a methodology of working with the web.  It is an approach useful for creating web-based applications by setting up ways to communicate with a remote server.  In some ways, then, we are simply continuing with the idea set up in the last unit.
+
+AJAX is useful for web apps because it allows you to retrieve information from the server without reloading your webpage (hence the "Asynchronous" qualifier). Prior to AJAX, accessing a server-side database could only be done when changing URLs. The ability to get and display new data without changing pages has led the web to move away from the pure hyperlink and move towards custom links that use JavaScript to change some of the page, but not all of it.
 
 ### JSON
 [JSON](http://en.wikipedia.org/wiki/JSON), or “Javascript Object Notation” is a text format that was designed to send data in Javascript code. The format has evolved to be used on its own in a variety of different languages and applications. It's still ideal for Javascript, though, because it is literally the piece of code (text) you'd use to create an **object** in Javascript.
