@@ -23,7 +23,7 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
 
-#####Listeners
+####Listeners
 In plain Javascript (not P5), here's a list [Javascript Events](https://developer.mozilla.org/en-US/docs/Web/Events). These are the possible options in the `addEventListener()` function. For example, in this code:
 
     document.addEventListener('mouseup',doSomething);
@@ -36,3 +36,6 @@ The documentation for [MouseClicked()](http://p5js.org/reference/#/p5/mouseClick
 
 #####More examples
 https://github.com/lmccart/itp-networked-media/tree/master/week3
+
+#### Another DOM option: jQuery
+If you find that your project needs a lot of fine-tuned DOM control and you don't need the p5 drawing tools, you might try using the [jQuery library](http://jquery.com) instead of the p5.dom library. (That's not to say you have to use only one -- there may be projects where you make use of both at once.) jQuery makes it easy to access DOM elements using CSS syntax, and add event listeners to them. Start with this [jQuery introduction](http://learn.jquery.com/about-jquery/how-jquery-works/) to get a sense of how it works.
