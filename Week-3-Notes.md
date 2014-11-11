@@ -6,7 +6,7 @@
 
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
 - Accessing the DOM: http://jsfiddle.net/rover/9d4t2vc7/ 
-- Dynamically create dom elements:  http://jsfiddle.net/rover/5pw0bumx/
+- Dynamically create DOM elements:  http://jsfiddle.net/rover/5pw0bumx/
 - Mouse listener: http://jsfiddle.net/rover/h89f5c8d/
 - Keyboard listener: http://jsfiddle.net/rover/3jK9h/ (*Uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
 - Button listener: http://jsfiddle.net/rover/hakz7hw5/
