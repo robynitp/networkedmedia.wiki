@@ -1,5 +1,5 @@
 ---
-**Notice!** _The reading assignment has changed, as of 11/11/14. We'll be reading the Jer Thorpe article this week, which was originally on the syllabus for next week. See [week 3 on the syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-meets-javascript-the-dom) for full details._
+**Notice!** _This week's reading response assignment has changed, as of 11/11/14. We'll be reading the Jer Thorpe article this week, which was originally on the syllabus for next week. See [week 3 on the syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-meets-javascript-the-dom) for full details._
 
 ---
 
