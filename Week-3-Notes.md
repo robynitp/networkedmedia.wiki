@@ -14,7 +14,7 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) | [github](https://github.com/robynitp/networkedmedia/blob/master/5-dom/dom_basics.html)
 - Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/) | [github](https://github.com/robynitp/networkedmedia/blob/master/5-dom/create_dom_dynamic.html)
 - Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/) | [github](https://github.com/robynitp/networkedmedia/blob/master/6-listeners/mouse_listener.html)
-- Keyboard listener[jsfiddle]( http://jsfiddle.net/rover/3jK9h/) | [github](https://github.com/robynitp/networkedmedia/blob/master/6-listeners/keyboard_listener.html) (*Note: uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
+- Keyboard listener [jsfiddle]( http://jsfiddle.net/rover/3jK9h/) | [github](https://github.com/robynitp/networkedmedia/blob/master/6-listeners/keyboard_listener.html) (*Note: uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
 - Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/) | [github](https://github.com/robynitp/networkedmedia/blob/master/6-listeners/button_listener.html)
 - Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/)
 
