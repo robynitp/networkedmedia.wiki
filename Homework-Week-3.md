@@ -7,7 +7,7 @@ _Edit this page to add link/s to your homework assignment next to your name._
 
 1. Create web page/s using the DOM and event listeners, with or without p5 and p5.dom
 
-See the syllabus for full details.
+See the [syllabus, week 3](https://github.com/robynitp/networkedmedia/wiki#week-3-html-meets-javascript-the-dom) for full details.
 
 ---
 
