@@ -2,11 +2,11 @@
 **Announcement** _This week's reading response assignment has changed, as of 11/11/14. We'll be reading the Jer Thorpe article this week, which was originally on the syllabus for next week. See [week 3 on the syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-meets-javascript-the-dom) for full details._
 
 ---
-## DOM Manipulation and Events, with and without p5
+## DOM Manipulation and Event Listeners
 
 **Read:** 
-* [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
-* [Beyond the Canvas: p5 dom library](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas)
+* [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) in generic javascript
+* [Beyond the Canvas](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas) - using the p5.dom library
 
 **Examples on jsfiddle.net**
 
