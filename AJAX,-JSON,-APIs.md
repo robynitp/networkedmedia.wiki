@@ -55,5 +55,5 @@ alert('I am at' + mylocation.name);
 ```
 
 #### Next steps: Ajax in P5
-Please read Lauren McCarthy document on using Ajax in P5 
+Please read Lauren McCarthy's document on using Ajax in P5 
 https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON
