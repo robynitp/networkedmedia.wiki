@@ -11,12 +11,12 @@
 **Examples on jsfiddle.net**
 
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
-- [Accessing the DOM]( http://jsfiddle.net/rover/9d4t2vc7/) 
-- [Dynamically create DOM elements](  http://jsfiddle.net/rover/5pw0bumx/)
-- [Mouse listener]( http://jsfiddle.net/rover/h89f5c8d/)
-- [Keyboard listener]( http://jsfiddle.net/rover/3jK9h/) (*uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
-- [Button listener]( http://jsfiddle.net/rover/hakz7hw5/)
-- [Add DOM elements with a button]( http://jsfiddle.net/rover/rj9s62yw/)
+- Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) [github repo](https://github.com/robynitp/networkedmedia/blob/master/5-dom/create_dom_dynamic.html)
+- Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/)
+- Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/)
+- Keyboard listener[jsfiddle]( http://jsfiddle.net/rover/3jK9h/) (*uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
+- Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/)
+- Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/)
 
 *p5.dom*
 - [P5 DOM with Canvas](http://jsfiddle.net/rover/0r7ydo1s/) (*This is possible in jsfiddle by using the [hosted versions](http://cdnjs.com/libraries/p5.js) of p5.js and p5.dom.js in the "External Resources" area on the right sidebar in jsfiddle*)
