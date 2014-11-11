@@ -38,9 +38,6 @@ The documentation for [MouseClicked()](http://p5js.org/reference/#/p5/mouseClick
 #####More examples
 https://github.com/lmccart/itp-networked-media/tree/master/week3
 
-#### Another DOM option: jQuery
-If you find that your project needs a lot of fine-tuned DOM control and you don't need the p5 drawing tools, you might try using the [jQuery library](http://jquery.com) instead of the p5.dom library. (That's not to say you have to use only one -- there may be projects where you make use of both at once.) jQuery makes it easy to access DOM elements using CSS syntax, and add event listeners to them. Start with this [jQuery introduction](http://learn.jquery.com/about-jquery/how-jquery-works/) to get a sense of how it works.
-
 #### A note on Javascript function syntax
 Javascript has a rather unique way of dealing with functions compared to other programming languages. You can add function definitions within other function definitions. The syntax can be very confusing at first. You'll encounter a variety of different approaches when you research how to make things work in Javascript. Let's attempt to demystify a bit.
 
@@ -67,3 +64,6 @@ document.addEventListener('click',function(){
 });
 ```
 Why do this? Let's say the only thing you ever need the function `doSomething()` for is to respond to the click event. Since you only need it in that one place, javascript lets you skip the step of defining and naming it. It also means that you can see what the function does right there in the code, instead of having to search through the script and find the `doSomething` function. Some people find that easier to read. Others disagree. Whichever you choose to use personally, it's good to be able to understand both approaches.
+
+#### Another DOM option: jQuery
+If you find that your project needs a lot of fine-tuned DOM control and you don't need the p5 drawing tools, you might try using the [jQuery library](http://jquery.com) instead of the p5.dom library. (That's not to say you have to use only one -- there may be projects where you make use of both at once.) jQuery makes it easy to access DOM elements using CSS syntax, and add event listeners to them. Start with this [jQuery introduction](http://learn.jquery.com/about-jquery/how-jquery-works/) to get a sense of how it works.
