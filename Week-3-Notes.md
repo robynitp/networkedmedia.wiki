@@ -18,7 +18,7 @@ In plain Javascript (not P5), here's a list [Javascript Events](https://develope
 
     document.addEventListener('mouseup',doSomething);
 
-In p5.js, event listeners are designed to work much like the mouse and keyboard functions you're used to in Processing. There are also Touch events available for mobile applications. Note that these are part of the main p5.js library and not p5.dom.js. See the [list of input functions](http://p5js.org/reference/#group-Input) available in p5.
+In p5.js, event listeners are designed to work much like the mouse and keyboard functions you're used to in Processing. There are also Touch events available for mobile applications. Note that these are part of the main p5.js library and not p5.dom.js. See the [list of event functions](http://p5js.org/reference/#group-Input) available in p5.
 
 The documentation for [MouseClicked()](http://p5js.org/reference/#/p5/mouseClicked) in the p5 reference includes an example that's a good place to start.
 
