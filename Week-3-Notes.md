@@ -58,6 +58,7 @@ In the event listener examples above, we passed the name of a function into anot
 ```javascript
 document.addEventListener('click',doSomething);
 ```
+**Anonymous Functions**
 
 Javascript also lets you write the function itself right into the addEventListener() call, without giving it a name. That's called an _anonymous function_ and looks like this:
 ```javascript
