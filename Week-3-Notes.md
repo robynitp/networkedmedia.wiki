@@ -60,7 +60,7 @@ document.addEventListener('click',doSomething);
 ```
 **Anonymous Functions**
 
-Javascript also lets you write the function itself right into the addEventListener() call, without giving it a name. That's called an _anonymous function_ and looks like this:
+Javascript also lets you write the function itself right into a function call, without giving it a name. That's called an _anonymous function_ and looks like this:
 ```javascript
 document.addEventListener('click',function(){
     console.log("something!");
