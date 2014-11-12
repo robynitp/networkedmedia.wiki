@@ -4,7 +4,7 @@
 * [Ajax in p5.js](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
 * [[Instagram API How-to]]
 
-### Publishing JSON data
+#### Publishing JSON data
 
 **Creating a JSON file**
 
