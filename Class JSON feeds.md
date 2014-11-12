@@ -8,24 +8,24 @@ _Example_
 **Robyn Overstreet**, Weather in Baltimore,  https://gist.githubusercontent.com/robynitp/10153952/raw/f3acabec34265c0956ab0082d0759a8611157488/weather_example.json
 
 ---
-Brett Stiller,,
+Brett Stiller
 
-Catherine Rehwinkel,,
+Catherine Rehwinkel
 
-Craig Pickard,,
+Craig Pickard
 
-Lisa In Young Song,,
+Lisa In Young Song
 
-Julia Irwin,,
+Julia Irwin
 
-Louis Minsky,,
+Louis Minsky
 
-Maria Fang,,
+Maria Fang
 
-Matt Romein,,
+Matt Romein
 
-Melissa Felderman,,
+Melissa Felderman
 
-Sergio Mora,,
+Sergio Mora
 
 Will Field
