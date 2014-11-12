@@ -28,5 +28,6 @@
 
 *Week 4*
 * [[Week 4 Notes]]
+* [[Ajax, JSON, APIs]]
 * [[Instagram API How-to]]
 * __[[Submit week 4 homework | Homework Week 4]]__
