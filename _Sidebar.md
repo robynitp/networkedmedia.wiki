@@ -25,3 +25,8 @@
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events)
 * [Beyond the Canvas: p5 dom library](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas)
 * __[[Submit week 3 homework | Homework Week 3]]__
+
+*Week 4*
+* [[Week 4 Notes]]
+* [[Instagram API How-to]]
+* __[[Submit week 4 homework | Homework Week 4]]__
