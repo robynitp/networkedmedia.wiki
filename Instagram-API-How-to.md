@@ -1,10 +1,12 @@
 Before you start, you’ll need to get an Instagram developer account at [http://instagram.com/developer](http://instagram.com/developer). You can log in with your regular Instagram account and just add the developer part onto it if you want. Once you’re signed up, create a new “Client” aka “App” (they seem to use those terms interchangeably). One of the fields it asks you to fill in is kind of confusing: “OAuth redirect_uri”. Just put a link to your website for now; it can be the same as what you put in the website URL field.
 
-The Instagram API works in a very similar way to Foursquare’s API. You start with a base URL . . .
+These instructions cover accessing public Instagram media. It's also possible to use the API to do things like upload photos, follow users, like photos, etc. Anything you'd have to be logged in to Instagram to do takes another level of authentication in the API -- we're keeping it simple and just viewing media.
+
+**Start with a base URL.** 
 
 `https://api.instagram.com/v1/`
 
-. . . then find the endpoint for the type of data you’re requesting — popular photos, photos with a particular tag, etc. Find the details of the available&nbsp;endpoints here: [http://instagram.com/developer/endpoints/](http://instagram.com/developer/endpoints/)
+. . . then find the endpoint for the type of data you’re requesting — popular photos, photos with a particular tag, etc. Find the details of the available endpoints here: [http://instagram.com/developer/endpoints/](http://instagram.com/developer/endpoints/)
 
 The [media endpoint](http://instagram.com/developer/endpoints/media/) URL starts with “media” and then has a second element which depends on what you want to do. To find the media near a certain location, for example, the endpoint is “media/search”. So the URL would start:
 
