@@ -17,15 +17,15 @@ The [media endpoint](http://instagram.com/developer/endpoints/media/) URL starts
 
 `https://api.instagram.com/v1/media/search?`
 
-Everything after the question mark is where we put our custom parameters, like the location we want to search within. The available parameters are documented here: [http://instagram.com/developer/endpoints/media/#get_media_search](http://instagram.com/developer/endpoints/media/#get_media_search) It turns out that this one only lets you search by location and only takes a latitude and longitude as a location. That’s kind of annoying, but we’ll go with it for now.
+Everything after the question mark is where we put our custom parameters, like the location we want to search within. The available parameters are documented here: [http://instagram.com/developer/endpoints/media/#get_media_search](http://instagram.com/developer/endpoints/media/#get_media_search) It turns out that `search` here is a location search and only takes a latitude and longitude as a location. 
 
-Under “media/search”, they give you a sample URL:
+Under [media/search](http://instagram.com/developer/endpoints/media/#get_media_search), the documentation gives you a sample URL:
 
-`https://api.instagram.com/v1/media/search?lat=48.858844&amp;lng=2.294351&amp;access_token=ACCESS-TOKEN`
+`https://api.instagram.com/v1/media/search?lat=48.858844&lng=2.294351&access_token=ACCESS-TOKEN`
 
 It has a latitude and longitude, but you’ll see in the documentation there are also parameters for time and distance. The last parameter is for your API key. In this example, it shows “access_token”, but you can **use your CLIENT ID instead** and skip having to generate an access token every time. So, your complete URL would be:
 
-`https://api.instagram.com/v1/media/search?lat=48.858844&amp;lng=2.294351&amp;client_id=MY-CLIENT-ID`
+`https://api.instagram.com/v1/media/search?lat=48.858844&lng=2.294351&client_id=MY-CLIENT-ID`
 
 If you plug in your client id and paste the above into the browser, you should get a bunch of JSON text back. (Or a very short piece of JSON if there’s an error.) Glancing through the JSON text, you’ll see a lot of the info you might want in there — a bunch of links to jpgs, the username, the number of likes, and so on. If you like, paste the text into [http://www.jsoneditoronline.org](http://www.jsoneditoronline.org) to get a better look.
 
