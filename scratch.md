@@ -2,6 +2,7 @@ JS DOM basics: https://github.com/lmccart/itp-creative-js/tree/master/week3
 
 https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events
 
+parsing a JSON object: http://jsfiddle.net/rover/d6gN5/
 
 api examples: https://github.com/shiffman/Programming-from-A-to-Z-F14/tree/master/week6_apis
 
