@@ -17,7 +17,7 @@ The [media endpoint](http://instagram.com/developer/endpoints/media/) URL starts
 
 `https://api.instagram.com/v1/media/search?`
 
-Everything after the question mark is where we put our custom parameters, like the location we want to search within. The available parameters are documented here: [http://instagram.com/developer/endpoints/media/#get_media_search](http://instagram.com/developer/endpoints/media/#get_media_search) It turns out that `search` here is a location search and only takes a latitude and longitude as a location. To translate a place name to lat/long coordinates, try [latlong.net](http://www.latlong.net/).
+Everything after the question mark is where we put our custom parameters, like the location we want to search within. The available parameters are documented here: [http://instagram.com/developer/endpoints/media/#get_media_search](http://instagram.com/developer/endpoints/media/#get_media_search) It turns out that `search` here is a location search and only takes a latitude and longitude as a location. To translate a place name to lat/long coordinates, try [this tool](http://www.latlong.net/).
 
 Under [media/search](http://instagram.com/developer/endpoints/media/#get_media_search), the documentation gives you a sample URL:
 
