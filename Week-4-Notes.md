@@ -16,3 +16,6 @@ For example, here's the link to my gist with some json text: https://gist.github
 ... and here's the link to the raw version of the gist: https://gist.githubusercontent.com/robynitp/10153952/raw/f3acabec34265c0956ab0082d0759a8611157488/weather_example.json
 
 Paste the link to your Gist (regular version, not raw) on [[Class JSON feeds]]. 
+
+#####JSON Tools
+- Chrome extension for viewing JSON files in the browser: https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en
