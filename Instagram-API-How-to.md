@@ -23,7 +23,7 @@ Under “media/search”, they give you a sample URL:
 
 `https://api.instagram.com/v1/media/search?lat=48.858844&amp;lng=2.294351&amp;access_token=ACCESS-TOKEN`
 
-It has a latitude and longitude, but you’ll see in the documentation there are also parameters for time and distance. The last parameter is for your API key. In this example, it shows “access_token”, but you can use the client id and skip having to generate an access token every time. (You’d only need to do that if you had to log in as a user and change stuff, like add a tag or comment.) So, your complete URL would be:
+It has a latitude and longitude, but you’ll see in the documentation there are also parameters for time and distance. The last parameter is for your API key. In this example, it shows “access_token”, but you can **use your CLIENT ID instead** and skip having to generate an access token every time. So, your complete URL would be:
 
 `https://api.instagram.com/v1/media/search?lat=48.858844&amp;lng=2.294351&amp;client_id=MY-CLIENT-ID`
 
