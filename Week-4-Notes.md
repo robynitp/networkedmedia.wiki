@@ -1,3 +1,8 @@
+### APIs
+**Read:**
+* [[Ajax, JSON, APIs]]
+* [[Instagram API How-to]]
+
 ### Publishing JSON data
 
 **Creating a JSON file**
