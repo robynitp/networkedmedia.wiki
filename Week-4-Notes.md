@@ -3,7 +3,6 @@
 
 Part of the assignment this week is to publish some JSON data. You don't have to write the JSON by hand. If you have data in a spreadsheet, export it as CSV, open the CSV file in Sublime or other text editor, copy the contents, and paste it into this [online CSV-to-JSON converter](http://codebeautify.org/csv-to-xml-json). Then click "Download" or just copy and paste the resulting JSON into a new file and save it with the file extension `.json` .
 
-_Note_: Be aware that the first line of your CSV file is often the spreadsheet header fields; you may want to remove it. 
 
 **Publishing JSON**
 
