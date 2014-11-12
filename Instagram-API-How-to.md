@@ -27,4 +27,9 @@ It has a latitude and longitude, but you’ll see in the documentation there are
 
 `https://api.instagram.com/v1/media/search?lat=48.858844&amp;lng=2.294351&amp;client_id=MY-CLIENT-ID`
 
-If you plug in your client id and paste the above into the browser, you should get a bunch of JSON text back. (Or a very short piece of JSON if there’s an error.) Notice in the documentation the button to the right of the URL that says _Response_ — that will show you what you can expect the JSON to look like. Glancing through the JSON text, you’ll see a lot of the info you might want in there — a bunch of links to jpgs, the username, the number of likes, and so on. If you like, paste the text into [http://www.jsoneditoronline.org](http://www.jsoneditoronline.org) to get a better look.
+If you plug in your client id and paste the above into the browser, you should get a bunch of JSON text back. (Or a very short piece of JSON if there’s an error.) Glancing through the JSON text, you’ll see a lot of the info you might want in there — a bunch of links to jpgs, the username, the number of likes, and so on. If you like, paste the text into [http://www.jsoneditoronline.org](http://www.jsoneditoronline.org) to get a better look.
+
+Notice in the documentation the button to the right of the URL that says _Response_ — that will show you what you can expect the JSON to look like. 
+
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week4/instagramAPI_response.png)
+
