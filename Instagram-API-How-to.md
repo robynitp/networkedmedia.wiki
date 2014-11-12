@@ -2,7 +2,12 @@ Before you start, you’ll need to get an Instagram developer account at [http:/
 
 These instructions cover accessing public Instagram media. It's also possible to use the API to do things like upload photos, follow users, like photos, etc. Anything you'd have to be logged in to Instagram to do takes another level of authentication in the API -- we're keeping it simple and just viewing media.
 
-**Start with a base URL.** 
+For the new Client you registered, locate the **Client ID** from this page: http://instagram.com/developer/clients/manage/
+
+![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week4/instagramAPI.png)
+
+###Building the URL
+To get data from Instagram, we'll need a URL. The URL will always include your API
 
 `https://api.instagram.com/v1/`
 
