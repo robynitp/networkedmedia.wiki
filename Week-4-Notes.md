@@ -13,4 +13,4 @@ For example, here's the link to my gist with some json text: https://gist.github
 
 ... and here's the link to the raw version of the gist: https://gist.githubusercontent.com/robynitp/10153952/raw/f3acabec34265c0956ab0082d0759a8611157488/weather_example.json
 
-Paste the link to your raw version to ____
+Paste the link to your raw version to [[Class JSON feeds]]
