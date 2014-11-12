@@ -7,11 +7,11 @@ For the new Client you registered, locate the **Client ID** from this page: http
 ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/week4/instagramAPI.png)
 
 ###Building the URL
-To get data from Instagram, we'll need a URL. The URL will always include your API
+To get data from Instagram, we'll need a URL. The URL will always include your API, but it also varies based on what data you want to retrieve. The beginning part of the URL is always the same.
 
 `https://api.instagram.com/v1/`
 
-. . . then find the endpoint for the type of data you’re requesting — popular photos, photos with a particular tag, etc. Find the details of the available endpoints here: [http://instagram.com/developer/endpoints/](http://instagram.com/developer/endpoints/)
+The next part of the URL is based on the type of data you want to get -- photos, users, etc. Instagram calls these the API _Endpoints_. Open the Instagram API documentation and review the [available endpoints](http://instagram.com/developer/endpoints/). Find the endpoint for the type of data you’re requesting — popular photos, photos with a particular tag, etc. 
 
 The [media endpoint](http://instagram.com/developer/endpoints/media/) URL starts with “media” and then has a second element which depends on what you want to do. To find the media near a certain location, for example, the endpoint is “media/search”. So the URL would start:
 
