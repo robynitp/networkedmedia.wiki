@@ -15,7 +15,7 @@ AJAX is useful for web apps because it allows you to retrieve information from t
 ### JSON
 [JSON](http://en.wikipedia.org/wiki/JSON), or “Javascript Object Notation” is a text format that was designed to send data in Javascript code. The format has evolved to be used on its own in a variety of different languages and applications. It's still ideal for Javascript, though, because it is literally the piece of code (text) you'd use to create an **object** in Javascript.
 
-Objects in JSON consist of name/value pairs. As you know, an object is enclosed in **{ }** (curly brackets). Each name is followed by **: **(colon) and the name/value pairs are separated by a **, **(comma) A simple object example:
+Objects in JSON consist of name/value pairs. An object is enclosed in **{ }** (curly brackets). Each name is followed by **: **(colon) and the name/value pairs are separated by a **, **(comma) A simple object example:
 
 ```javascript
 {
@@ -39,20 +39,30 @@ Arrays are enclosed in **[ ]** (square brackets) with a **,** (comma) separating
 ]}
 ```
 
-You can take the text and paste it right into a variable in Javascript:
+`locations` is a property that contains an array of objects. 
+
+If this were JSON data we loaded into a Javascript application, it would be stored in a variable, like this:
 
 ```javascript
-var mylocation = {
+var mydata = {"locations": [
+  {
     "name":"Grand Central Terminal",
     "location": "87 E 42nd St"
-}
+  },
+  {
+    "name":"Penn Station",
+    "location": "1 Penn Plaza"
+  }
+]}
 ```
-
-Then you'd access the data within it just like you would in any other object:
+Now you can access it with the variable `mydata`: 
 
 ```javascript
-alert('I am at' + mylocation.name);
+alert('I am at' + mydata.locations[0].name);
 ```
+### Parsing JSON
+Once your Javascript code loads JSON text, it turns it into a Javascript object,
+
 
 #### Next steps: Ajax in P5, Ajax in jQuery
 Read Lauren McCarthy's document on using [Ajax in P5 and jQuery](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
