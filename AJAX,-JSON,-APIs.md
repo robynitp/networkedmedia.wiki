@@ -43,7 +43,7 @@ Arrays are enclosed in **[ ]** (square brackets) with a **,** (comma) separating
 
 If this were JSON data we loaded into a Javascript application, it would be stored in a variable, like this:
 
-```javascript
+```json
 var mydata = {"locations": [
   {
     "name":"Grand Central Terminal",
