@@ -24,7 +24,7 @@ Maria Fang
 
 Matt Romein
 
-Melissa Felderman
+Melissa Felderman [ITPism Site, Art and the API, and Google Dev Art] (http://www.feldiblog.com/?p=382)
 
 Sergio Mora
 
