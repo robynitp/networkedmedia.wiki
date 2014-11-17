@@ -10,7 +10,7 @@ See the [syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-m
 
 Brett Stiller [How does your Garden Grow?] (http://104.131.175.221:3000/Week3/) & [Response to readings] (http://brettstiller.xyz/?p=416)
 
-Catherine Rehwinkel
+Catherine Rehwinkel https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/17/first-document-object-model-dom-with-html-css
 
 Craig Pickard [Techno Space Techno Balls] (http://104.131.167.46:3003/) & [Response to Art and the API] (http://www.craigwentdigital.com/2014/11/networked-media-assignment-3/)
 
