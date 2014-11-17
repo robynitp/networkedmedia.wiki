@@ -100,11 +100,8 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)  
 1. Publish some JSON data online that your classmates can access. It can be anything: a list of classic movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to validate your JSON. Link your JSON document from your blog.
-1. Create a page (or pages) that 
-     1. uses JSON data from an outside source, like NYC Open Data, OpenWeatherMap, or Instagram.
-     1. gets input from the user through a form
+1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
   
-    For example, a page might ask the user what city they are in, then show them the weather in that city.
 
 ### Week 5: Server-side JavaScript
 * Writing basic HTTP servers with Servi and Node.js
