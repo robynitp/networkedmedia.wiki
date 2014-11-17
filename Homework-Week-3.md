@@ -26,6 +26,6 @@ Matt Romein [Acolytes of American Areola] (http://www.itp-mromein.com/?p=212)
 
 Melissa Felderman [ITPism Site, Art and the API, and Google Dev Art] (http://www.feldiblog.com/?p=382)
 
-Sergio Mora
+Sergio Mora [Ball Generator] (http://104.236.48.182:3002/netmedia03/) & [Reading Response] (http://itp.smorad.com/2014/11/reading-art-and-the-api-googles-dev-art/)
 
 Will Field [Progz](http://www.willjfield.com/?p=320)
