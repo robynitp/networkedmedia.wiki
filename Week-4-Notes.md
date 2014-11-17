@@ -31,12 +31,12 @@ Paste the link to your Gist (regular version, not raw) on [[Class JSON feeds]].
 #### Available APIs
 Try out some of these APIs or find others on your own:
 
-* [OpenWeatherMap](http://openweathermap.org/API) [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/01weather)
-* [Sunlight Foundation](http://sunlightfoundation.com/api/ "Sunlight API") [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/02capitol_words)
-* [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2) [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/04_nytimes)
-* [Instagram](http://instagram.com/developer) [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/03_instagram)
+* [OpenWeatherMap](http://openweathermap.org/API) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/01weather)
+* [Sunlight Foundation](http://sunlightfoundation.com/api/ "Sunlight API") | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/02capitol_words)
+* [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/04_nytimes)
+* [Instagram](http://instagram.com/developer) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/03_instagram)
 * [Foursquare](http://developer.foursquare.com "Foursquare API") 
-* [YouTube](https://developers.google.com/youtube/v3/getting-started) [jsfiddle](http://jsfiddle.net/rover/cf8u2z0d/) (uses jQuery)
-* [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial) [jsfiddle](http://jsfiddle.net/rover/F9sPP/)
+* [YouTube](https://developers.google.com/youtube/v3/getting-started) | [jsfiddle](http://jsfiddle.net/rover/cf8u2z0d/) (uses jQuery)
+* [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial) | [jsfiddle](http://jsfiddle.net/rover/F9sPP/)
 
 Also see **[NYC Open Data](https://nycopendata.socrata.com/)**, where you can get NYC-related datasets, some downloadable and others available as URLs.
