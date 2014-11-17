@@ -27,3 +27,15 @@ Paste the link to your Gist (regular version, not raw) on [[Class JSON feeds]].
 
 #####JSON Tools
 - Chrome extension for viewing JSON files in the browser: https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en
+
+#### Available APIs
+Try out some of these APIs or find others on your own:
+
+* [OpenWeatherMap](http://openweathermap.org/API)
+* [Sunlight Foundation](http://sunlightfoundation.com/api/ "Sunlight API")
+* [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2)
+* [Instagram](http://instagram.com/developer)
+* [Foursquare](http://developer.foursquare.com "Foursquare API") 
+* [Google](https://developers.google.com/apis-explorer/#p/)
+
+Also see **[NYC Open Data](https://nycopendata.socrata.com/)**, where you can get NYC-related datasets, some downloadable and others available as URLs.
