@@ -93,35 +93,39 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using event listeners and DOM manipulation. You can create it with or without p5.js and p5.dom.js. You are welcome to incorporate other javascript libraries as well.
 
 ### Week 4: Consuming Data
-* HTML Forms
 * Web Services, APIs: AJAX and JSON
 
 **Assignment**
 
 1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)  
 1. Publish some JSON data online that your classmates can access. It can be anything: a list of classic movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to validate your JSON. Link your JSON document from your blog.
-1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
+1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram, and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
   
 
-### Week 5: Server-side JavaScript
+### Week 5: APIs, continued
+* HTML Forms
+* More APIs ... 
+* TBD
+
+### Week 6: Server-side JavaScript
 * Writing basic HTTP servers with Servi and Node.js
 * Data Storage
 * Query Strings, GET vs. POST
+* Project proposals
 
 **Assignment**
 
 TBA
-
+<!--
 ### Week 6: Putting the pieces together
 * Review and Wrap-up
-* Project proposals
 * (time permitting) Serial: Interfacing with the Arduino
 
 **Assignment**
 
 1. Prepare for project presentation.
 1. Document your final project on your blog. Start with the idea, include some demonstration documentation (pictures/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
-
+-->
 ### Week 7: Presentations
 
 
