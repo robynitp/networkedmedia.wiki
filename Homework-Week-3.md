@@ -22,7 +22,7 @@ Louis Minsky
 
 Maria Fang
 
-Matt Romein
+Matt Romein [Acolytes of American Areola] (http://www.itp-mromein.com/?p=212)
 
 Melissa Felderman [ITPism Site, Art and the API, and Google Dev Art] (http://www.feldiblog.com/?p=382)
 
