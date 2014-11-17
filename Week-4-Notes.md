@@ -8,9 +8,9 @@
 
 **Creating a JSON file**
 
-Part of the assignment this week is to publish some JSON data. You don't necessarily have to write the JSON from scratch. If you have data in a spreadsheet, export it as CSV, open the CSV file in Sublime or other text editor, copy the contents, and paste it into this [online CSV-to-JSON converter](http://codebeautify.org/csv-to-xml-json). Then click "Download" or just copy and paste the resulting JSON into a new file and save it with the file extension `.json`. 
+Part of the assignment this week is to publish some JSON data. You don't necessarily have to write the JSON from scratch. If you have data in a spreadsheet, you can convert it to JSON. In your spreadsheet program, export the file as CSV, open the CSV file in Sublime or other text editor, copy the contents, and paste it into this [online CSV-to-JSON converter](http://codebeautify.org/csv-to-xml-json). Then click "Download" or just copy and paste the resulting JSON into a new file and save it with the file extension `.json`. 
 
-If you prefer, you can write JSON from scratch in a text editor, or use the online JSON editing tool, [JSON Editor Online](http://www.jsoneditoronline.org/).
+If you prefer, you can write JSON in a text editor, or use the online JSON editing tool, [JSON Editor Online](http://www.jsoneditoronline.org/).
 
 
 **Publishing JSON**
