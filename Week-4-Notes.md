@@ -36,6 +36,6 @@ Try out some of these APIs or find others on your own:
 * [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2)
 * [Instagram](http://instagram.com/developer)
 * [Foursquare](http://developer.foursquare.com "Foursquare API") 
-* [Google](https://developers.google.com/apis-explorer/#p/)
+* [Google](https://developers.google.com/apis-explorer/#p/) (includes YouTube)
 
 Also see **[NYC Open Data](https://nycopendata.socrata.com/)**, where you can get NYC-related datasets, some downloadable and others available as URLs.
