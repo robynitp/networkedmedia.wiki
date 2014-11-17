@@ -18,7 +18,7 @@ Lisa In Young Song
 
 Julia Irwin
 
-Louis Minsky
+Louis Minsky [Slashes](http://itp.minsky.co/hw3) & [Art and the API](http://www.louisminsky.com/?q=blog/networked-media/homework-3-api-post)
 
 Maria Fang
 
