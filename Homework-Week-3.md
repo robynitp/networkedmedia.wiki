@@ -12,7 +12,7 @@ Brett Stiller
 
 Catherine Rehwinkel
 
-Craig Pickard
+Craig Pickard [Techno Space Techno Balls] (http://104.131.167.46:3003/) [& Response to Art and the API] (http://www.craigwentdigital.com/2014/11/networked-media-assignment-3/)
 
 Lisa In Young Song
 
