@@ -8,7 +8,7 @@ See the [syllabus](https://github.com/robynitp/networkedmedia/wiki#week-3-html-m
 
 ---
 
-Brett Stiller
+Brett Stiller [How does your Garden Grow?] (http://104.131.175.221:3000/Week3/) & [Response to readings] (http://brettstiller.xyz/?p=416)
 
 Catherine Rehwinkel
 
