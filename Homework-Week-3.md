@@ -16,7 +16,7 @@ Craig Pickard [Techno Space Techno Balls] (http://104.131.167.46:3003/) & [Respo
 
 Lisa In Young Song
 
-Julia Irwin [JQuery image loading (currently broken, but fixing)] (http://104.131.84.157:3000/week3/) 
+Julia Irwin [JQuery image loading (currently broken, but fixing)] (http://104.131.84.157:3000/week3/) & [Art and the API response] (http://www.juliasbetablog.com/networked-media/response-to-art-and-the-api/)
 
 Louis Minsky [Slashes](http://itp.minsky.co/hw3) & [Art and the API](http://www.louisminsky.com/?q=blog/networked-media/homework-3-api-post)
 
