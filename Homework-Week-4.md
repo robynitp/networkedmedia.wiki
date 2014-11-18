@@ -8,7 +8,7 @@ For full details see Week 4 on the [Syllabus](https://github.com/robynitp/networ
 
 Please post 2 links:
 * Reading response blog post
-* Blog post that links to both (a) your JSON and (b) your API project
+* Blog post that links to both *(a)* your JSON and *(b)* your API project
 
 -----
 
