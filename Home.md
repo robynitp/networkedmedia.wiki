@@ -95,6 +95,8 @@ Class will culminate final projects. You are expected to push your abilities to 
 ### Week 4: Consuming Data
 * Web Services, APIs: AJAX and JSON
 
+**Details:** [[Week 4 Notes]]
+
 **Assignment**
 
 1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)  
