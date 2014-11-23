@@ -13,7 +13,7 @@ Please post **2 links**:
 
 -----
 
-Brett Stiller 
+Brett Stiller [Response to reading] (http://brettstiller.xyz/?p=422)
 
 Catherine Rehwinkel
 
