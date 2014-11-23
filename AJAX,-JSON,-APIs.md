@@ -15,7 +15,7 @@ AJAX is useful for web apps because it allows you to retrieve information from t
 ### JSON
 [JSON](http://en.wikipedia.org/wiki/JSON), or “Javascript Object Notation” is a text format that was designed to send data in Javascript code. The format has evolved to be used on its own in a variety of different languages and applications. It's still ideal for Javascript, though, because it is literally the piece of code (text) you'd use to create an **object** in Javascript.
 
-Objects in JSON consist of name/value pairs. An object is enclosed in **{ }** (curly brackets). Each name is followed by **:** (colon) and the name/value pairs are separated by a **,** (comma) A simple object example:
+Objects in JSON consist of name/value pairs. An object is enclosed in curly brackets, `{ }`. Each name is followed by a colon (`:`)  and the name/value pairs are separated by a comma (`,`). A simple object example:
 
 ```javascript
 {
@@ -24,7 +24,7 @@ Objects in JSON consist of name/value pairs. An object is enclosed in **{ }** (c
 }
 ```
 
-Arrays are enclosed in **[ ]** (square brackets) with a **,** (comma) separating the elements. An array of objects inside an object looks like:
+Arrays are enclosed in square brackets, `[ ]` with a comma (`,`) separating the elements. An array of objects inside an object looks like:
 
 ```javascript
 {"locations": [
