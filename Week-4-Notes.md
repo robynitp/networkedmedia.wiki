@@ -4,6 +4,9 @@
 * [Ajax in p5.js](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
 * [[Instagram API How-to]]
 
+** See the code examples **
+Don't forget to check out the new code in the repo this week, particularly the directories [7-json](https://github.com/robynitp/networkedmedia/tree/master/7-json), [8-apis](https://github.com/robynitp/networkedmedia/tree/master/8-apis), and [9-jquery](https://github.com/robynitp/networkedmedia/tree/master/9-jquery).
+
 #### Publishing JSON data
 
 **Creating a JSON file**
