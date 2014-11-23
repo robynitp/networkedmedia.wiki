@@ -17,13 +17,11 @@ Refer to the [notes on JSON](https://github.com/robynitp/networkedmedia/wiki/AJA
 
 **Publishing JSON**
 
-Post your JSON to [gist](https://gist.github.com/). Gist is a service run by github that lets you post code snippets online; you can log in with your github account. Paste your code, click "Create Public Gist", and you'll see that your code has a URL. From there, you can edit as needed. Notice at the top of the text area, there's a button called "Raw" -- that will give you the URL to the plain JSON, which can be used in Javascript. Be aware that the raw version is specific to a particular revision -- if you update the gist, you'll get a new raw URL.
+Post your JSON to [gist](https://gist.github.com/). Gist is a service run by github that lets you post code snippets online; you can log in with your github account. Paste your code, click "Create Public Gist", and you'll see that your code has a URL. 
 
 For example, here's the link to my gist with some json text: https://gist.github.com/robynitp/10153952
 
-... and here's the link to the raw version of the gist: https://gist.githubusercontent.com/robynitp/10153952/raw/f3acabec34265c0956ab0082d0759a8611157488/weather_example.json
-
-Paste the link to your Gist (regular version, not raw) on [[Class JSON feeds]]. 
+Paste the link to your Gist on [[Class JSON feeds]]. 
 
 #####JSON Tools
 - Chrome extension for viewing JSON files in the browser: https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en
