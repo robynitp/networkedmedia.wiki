@@ -5,7 +5,7 @@ Post a link to your JSON on gist, along with a short description of the data.
 ---
 _Example_
 
-**Robyn Overstreet**, Students in Monday's Networked Media class with links to their class blogs
+**Robyn Overstreet**, List of students in Monday's Networked Media class with links to their class blogs
 https://gist.github.com/robynitp/10f6302a20a8f998ec58
 
 ---
