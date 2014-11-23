@@ -42,7 +42,7 @@ Arrays are enclosed in square brackets, `[ ]` with a comma (`,`) separating the 
 
 `locations` is a property that contains an array of objects. 
 
-If this were JSON data we loaded into a Javascript application, it would be stored in a variable, like this:
+If this were JSON data we loaded into a Javascript application, it could be stored in a variable, like this:
 
 ```javascript
 var mydata = {"locations": [
