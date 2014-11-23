@@ -8,7 +8,7 @@ APIs allow you to use a particular site's services without leaving your own site
 *   An example API, Sunlight Foundation. An overview of the info available through their API: [http://training.sunlightfoundation.com/module/unlocking-api/](http://training.sunlightfoundation.com/module/unlocking-api/)
 
 ### AJAX
-AJAX (Asynchronous JavaScript And XML) refers not to a single technology, but to a methodology of working with the web.  It is an approach useful for creating web-based applications by setting up ways to communicate with a remote server.  In some ways, then, we are simply continuing with the idea set up in the last unit.
+AJAX (Asynchronous JavaScript And XML) refers not to a single technology, but to a methodology of working with the web.  It is an approach useful for creating web-based applications by setting up ways to communicate with outside services.  
 
 AJAX is useful for web apps because it allows you to retrieve information from the server without reloading your webpage (hence the "Asynchronous" qualifier). Prior to AJAX, accessing a server-side database could only be done when changing URLs. The ability to get and display new data without changing pages has led the web to move away from the pure hyperlink and move towards custom links that use JavaScript to change some of the page, but not all of it.
 
