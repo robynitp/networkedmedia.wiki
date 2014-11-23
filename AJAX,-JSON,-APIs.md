@@ -13,7 +13,7 @@ AJAX (Asynchronous JavaScript And XML) refers not to a single technology, but to
 AJAX is useful for web apps because it allows you to retrieve information from the server without reloading your webpage (hence the "Asynchronous" qualifier). Prior to AJAX, if you wanted to load more information into a web page, you'd have to reload the page or load a new page. The ability to get and display new data without reloading has led to a fundamental change in user experience. Notice how on some sites, you don't have to click "show next 20 articles"; you just scroll down and they load -- that's AJAX.
 
 ### JSON
-[JSON](http://en.wikipedia.org/wiki/JSON), or “Javascript Object Notation” is a text format that was designed to send data in Javascript code. The format has evolved to be used on its own in a variety of different languages and applications. It's still ideal for Javascript, though, because it is literally the piece of code (text) you'd use to create an **object** in Javascript.
+[JSON](http://en.wikipedia.org/wiki/JSON), or “Javascript Object Notation” is a text format that was originally designed to send snippets of Javascript code. As a data format, it has evolved to be used on its own in a variety of different languages and applications beyond just Javascript. It's still ideal for Javascript, though, because it is literally the piece of code (text) you'd use to create an **object** in Javascript.
 
 Objects in JSON consist of name/value pairs. An object is enclosed in curly brackets, `{ }`. Each name is followed by a colon (`:`)  and the name/value pairs are separated by a comma (`,`). A simple object example:
 
