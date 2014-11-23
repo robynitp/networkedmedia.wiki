@@ -27,7 +27,8 @@ Objects in JSON consist of name/value pairs. An object is enclosed in curly brac
 Arrays are enclosed in square brackets, `[ ]` with a comma (`,`) separating the elements. An array of objects inside an object looks like:
 
 ```javascript
-{"locations": [
+{
+"locations": [
   {
     "name":"Grand Central Terminal",
     "location": "87 E 42nd St"
