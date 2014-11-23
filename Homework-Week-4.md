@@ -13,7 +13,7 @@ Please post **2 links**:
 
 -----
 
-Brett Stiller [Response to reading] (http://brettstiller.xyz/?p=422)
+Brett Stiller [Response to Reading] (http://brettstiller.xyz/?p=422) & [JSON RESUME] (https://gist.github.com/2ebc4d68f4182954f50c)
 
 Catherine Rehwinkel
 
