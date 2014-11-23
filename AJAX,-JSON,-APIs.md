@@ -62,7 +62,7 @@ Now you can access it with the variable `mydata`:
 alert('I am at' + mydata.locations[0].name);
 ```
 ### Parsing JSON
-Parsing JSON just means being able to parse a Javascript object. For a detailed example of drilling down through an object to access its data, see [Parsing a JS Object](http://jsfiddle.net/rover/d6gN5/) on jsfiddle.
+Parsing JSON just means being able to access the elements of a Javascript object. For a detailed example of drilling down through an object to access its data, see [Parsing a JS Object](http://jsfiddle.net/rover/d6gN5/) on jsfiddle.
 
 ### Next steps: Ajax in P5, Ajax in jQuery
 Read Lauren McCarthy's document on using [Ajax in P5 and jQuery](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
