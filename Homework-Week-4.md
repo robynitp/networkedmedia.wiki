@@ -25,7 +25,7 @@ Lisa In Young Song
 
 Julia Irwin
 
-Louis Minsky [JSON Derulo](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json)
+Louis Minsky [JSON](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json)
 
 Maria Fang [NYTimes Marijuana Articles & Response] (http://www.mariafangitp.com/?p=341)
 
