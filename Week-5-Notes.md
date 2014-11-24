@@ -4,3 +4,27 @@ In week one, we built static file server using Servi.js and Node.js. That is the
 For instance, we might set up a server the path to a user's profile is `mysite.com/profile/USERNAME`, so that my profile URL might be `mysite.com/profile/robyn`, and Shawn's URL might be `mysite.com/profile/shawn`. Without server side programming, we'd have to build a separate HTML page for each user. In the way we've been doing things until now, if we wanted 2 pages, we'd have to create them each by hand and upload them: `robyn.html` and `shawn.html` for example. The two pages would likely look exactly the same, except that one would have Shawn's information and one would have mine. With server-side programming, we can make just one HTML page and then fill in the content based on which profile the user requests. 
 
 Working on the server side, we're going to intercept the request, decide what to send to the user, and then send it out. Once it gets to the browser, it will look like any other HTML/CSS/Javascript page, just as if we'd created `robyn.html` and uploaded it to the server. 
+
+### Routing
+In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
+
+```javascript
+route('/one',handleOne);
+route('/two',handleTwo);
+route('/buckle/my/shoe',buckleMyShoe);
+		
+function handleOne(request) {
+	console.log("one");
+	request.respond("thanks one");
+}			
+
+function handleTwo(request) {
+	console.log("two");
+	request.respond("thanks two");
+}
+
+function buckleMyShoe(request) {
+	console.log("buckle my shoe");
+	request.respond("buckle my shoe");
+}
+```
