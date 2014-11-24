@@ -167,8 +167,10 @@ In the HTML template, create placeholders for the data, using the same names as 
     <title><%= title %></title>
  </head>
  <body>
-    <h1><%= title %></h1>
-    <h2><%= date %></h2>
+    <h1>New York Daily News</h1>
+
+    <h2><%= title %></h2>
+    <h3><%= date %></h3>
     <p><%= articleText %></p>  
  </body>
 </html>
