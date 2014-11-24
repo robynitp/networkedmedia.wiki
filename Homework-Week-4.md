@@ -31,7 +31,7 @@ Maria Fang [NYTimes Marijuana Articles & Response] (http://www.mariafangitp.com/
 
 Matt Romein - [Weather Update] (http://www.itp-mromein.com/?p=215)
 
-Melissa Felderman
+Melissa Felderman - [The Web we Lost] (http://www.feldiblog.com/?p=391) & [Trouble with APIs] (http://www.feldiblog.com/?p=393)
 
 Sergio Mora - [Road tripper] (http://104.236.48.182:3002/netmedia04/) 
 
