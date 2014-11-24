@@ -13,7 +13,7 @@ Brett Stiller [My Resume in JSON](https://gist.github.com/2ebc4d68f4182954f50c)
 
 Catherine Rehwinkel
 
-Craig Pickard
+Craig Pickard [Arsenal FC JSON data] (https://gist.github.com/Craigson/6ae167643fdb8b2f86c9)
 
 Lisa In Young Song
 
