@@ -21,7 +21,7 @@ Catherine Rehwinkel [Unborn JSON feature film] (https://catherine-rehwinkel.squa
 
 Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643fdb8b2f86c9) & [Reading Response] (http://www.craigwentdigital.com/2014/11/networked-media-assignment-4/) & [Site using Instagram and OpenWeather API] (http://104.131.167.46:3004/index.html)
 
-Lisa In Young Song
+Lisa In Young Song [Response to Reading] (http://lisaisong.com/networked-media) & [JSON Interviews] (https://gist.github.com/iys206/2ab0486feaa84c4d07e0)
 
 Julia Irwin [JSON files - NYT headlines containing "Oil"] (https://gist.github.com/jairwin06/8eaa4da9797cd30860ef)
 
