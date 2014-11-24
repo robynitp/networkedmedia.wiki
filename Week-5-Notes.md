@@ -5,6 +5,9 @@ For instance, we might set up a server the path to a user's profile is `mysite.c
 
 Working on the server side, we're going to intercept the request, decide what to send to the user, and then send it out. Once it gets to the browser, it will look like any other HTML/CSS/Javascript page, just as if we'd created `robyn.html` and uploaded it to the server. 
 
+### Using Servi
+https://github.com/antiboredom/servi.js/wiki/Setting-up-a-servi.js-project-without-the-servi-editor
+
 ### Routing
 In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
 
