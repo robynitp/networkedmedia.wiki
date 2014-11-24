@@ -17,7 +17,7 @@ Brett Stiller [Response to Reading] (http://brettstiller.xyz/?p=422) & [My JSON 
 
 Catherine Rehwinkel
 
-Craig Pickard
+Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643fdb8b2f86c9)
 
 Lisa In Young Song
 
