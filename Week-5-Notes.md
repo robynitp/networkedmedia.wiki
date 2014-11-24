@@ -94,3 +94,53 @@ function handleQuery(request){
     request.respond(response);
 }		
 ```		
+
+### The Servi database
+#####Saving Data
+
+Servi has a built in database which uses JSON. (It uses Nedb under the hood).
+```javascript
+// Create or use the existing database
+var infoDB = useDatabase("namescities");
+
+route('/somescript',handleQuery);
+
+function handleQuery(request)
+{
+	// request.params.name
+	// request.params.city
+	var response = "The name submitted was: " + request.fields.name + "\n";
+	response += "The city submitted was: " + request.fields.city;
+	
+	// Create a JSON object to hold the data
+	var dataToSave = {name: request.fields.name, city: request.fields.city};
+	
+	// Save the data to the database
+	infoDB.add(dataToSave);
+	
+	request.respond(response);
+}
+```						
+		
+####Retrieving Data
+
+To pull data out of the database:
+
+```javascript
+// Create or use the existing database
+var infoDB = useDatabase("namescities");
+
+route('/viewdata',viewData);
+
+function viewData(request) {
+	infoDB.getAll(gotData);    
+
+	function gotData(theData) {
+		var response = "";
+		for (i = 0; i < theData.length; i++) {
+			response += theData[i].name + " lives in " + theData.city + "\n";
+		}
+		request.respond(response);
+	}
+}
+```
