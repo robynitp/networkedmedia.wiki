@@ -20,7 +20,7 @@ Julia Irwin [JQuery image loading (currently broken, but fixing)] (http://104.13
 
 Louis Minsky [Slashes](http://itp.minsky.co/hw3) & [Art and the API](http://www.louisminsky.com/?q=blog/networked-media/homework-3-api-post)
 
-Maria Fang
+Maria Fang [It's getting cold] (http://www.mariafangitp.com/?p=339)
 
 Matt Romein [Acolytes of American Areola] (http://www.itp-mromein.com/?p=212)
 
