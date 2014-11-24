@@ -33,3 +33,6 @@
 * [[Instagram API How-to]]
 * [[Class JSON feeds]]
 * __[[Submit week 4 homework | Homework Week 4]]__
+
+*Week 5*
+* [[Week 5 Notes]]
