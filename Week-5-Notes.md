@@ -144,3 +144,32 @@ function viewData(request) {
 	}
 }
 ```
+
+### Templating
+When you want to create an HTML page once and use it as template for different pieces of data, as in the user profile example above, Servi provides the `render()` function. By default, Servi uses the [EJS template rendering system](http://www.embeddedjs.com/). Check out the EJS documentation for more complete details.
+
+The `render()` function takes two parameters: the HTML template, and an object containing the data that will go into the template.
+
+```javascript
+var mydata = {
+    title: "Things You Never Knew",
+    date: "November 24, 2014",
+    articleText: "Donec diam nibh, imperdiet ac lacus sit amet, accumsan tincidunt urna."
+}
+request.render("mytemplate.html",mydata);
+```
+
+In the HTML template, create placeholders for the data, using the same names as the properties of the object -- in this example, we have `title`, `date`, and `articleText`. So the HTML template might look like:
+
+```html
+<html>
+ <head>
+    <title><%= title %></title>
+ </head>
+ <body>
+    <h1><%= title %></h1>
+    <h2><%= date %></h2>
+    <p><%= articleText %></p>  
+ </body>
+</html>
+``
