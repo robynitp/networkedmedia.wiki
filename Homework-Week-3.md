@@ -14,7 +14,7 @@ Catherine Rehwinkel [TRYING IT OUT] (https://catherine-rehwinkel.squarespace.com
 
 Craig Pickard [Techno Space Techno Balls] (http://104.131.167.46:3003/) & [Response to Art and the API] (http://www.craigwentdigital.com/2014/11/networked-media-assignment-3/)
 
-Lisa In Young Song [DOM Listener] (http://104.236.43.59:3000/week4) & [Response to Art and the API] (http://lisaisong.com/networked-media)
+Lisa In Young Song [DOM Listener] (http://104.236.43.59:3000/week4/) & [Response to Art and the API] (http://lisaisong.com/networked-media)
 
 Julia Irwin [JQuery image loading (currently broken, but fixing)] (http://104.131.84.157:3000/week3/) & [Art and the API response] (http://www.juliasbetablog.com/networked-media/response-to-art-and-the-api/)
 
