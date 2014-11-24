@@ -27,6 +27,6 @@ Matt Romein
 
 Melissa Felderman
 
-Sergio Mora
+Sergio Mora [New York tallest buildings](https://gist.github.com/smorad-/5c7b0a00787c4e709a55)
 
 Will Field
