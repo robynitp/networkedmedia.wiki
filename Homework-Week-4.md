@@ -19,7 +19,7 @@ Brett Stiller [Response to Reading] (http://brettstiller.xyz/?p=422) & [My JSON 
 
 Catherine Rehwinkel [Unborn JSON feature film] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/11/24/marblehead-a-feature-screenplay-in-json-via-fdx-xml)
 
-Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643fdb8b2f86c9)
+Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643fdb8b2f86c9) & [Reading Response] (http://www.craigwentdigital.com/2014/11/networked-media-assignment-4/)
 
 Lisa In Young Song
 
