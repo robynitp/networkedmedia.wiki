@@ -96,9 +96,9 @@ function handleQuery(request){
 ```		
 
 ### The Servi database
-#####Saving Data
+####Saving Data
 
-Servi has a built in database which uses JSON. (It uses Nedb under the hood).
+Servi has a built in database which uses JSON. (For the record, it uses [NeDB](https://github.com/louischatriot/nedb), a node database library).
 ```javascript
 // Create or use the existing database
 var infoDB = useDatabase("namescities");
