@@ -48,3 +48,14 @@ Define a variable in a route by using a colon (`:`) in front of the variable nam
 In addition to accessing variables you set up in `route()`, the `request.params` object will also contain any data that comes in through the query string in the URL. You've seen examples of the query string in some of the external APIs we used. For example, the Instagram API uses the query string in its URL to set the client id and the latitude/longitude in a location search: `https://api.instagram.com/v1/media/search?lat=48.858844&lng=2.294351&client_id=abc123abc12345`.
 
 In servi, the URL `mysite.com/info/person?city=Brooklyn&name=Jim&school=NYU` would provide the variables `city`,`name`, and `school` as `request.params.city`, `request.params.name`, etc.
+
+#####GET
+Forms can be used to create query strings. When a form uses the **method** is `GET`, the content will show up in the URL submitted to the server. 
+
+```html
+<form method="GET" action="/somescript">
+    <input type="text" name="name" value="Your Name">
+    <input type="text" name="city" value="Your City">
+    <input type="submit" name="submit" value="Submit">
+</form>
+```
