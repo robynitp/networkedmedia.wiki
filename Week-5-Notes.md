@@ -40,3 +40,5 @@ function showProfile(request){
     request.respond("All about " + request.params.username);
 }
 ```
+
+Define a variable in a route by using a colon (`:`) in front of the variable name. Then retrieve the value of the variable from the request object using `request.params.VARIABLE_NAME`.
