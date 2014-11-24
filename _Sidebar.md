@@ -31,4 +31,5 @@
 * [[Ajax, JSON, APIs]]
 * [Ajax in P5](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
 * [[Instagram API How-to]]
+* [[Class JSON feeds]]
 * __[[Submit week 4 homework | Homework Week 4]]__
