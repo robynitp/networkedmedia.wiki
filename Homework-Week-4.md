@@ -11,7 +11,7 @@ Please post **2 links** next to your name:
 1. Reading response blog post
 1. A blog post that links to **both** *(a)* your JSON and *(b)* your API project
 
-**Additionally**, post your JSON to [[Class JSON feeds]] 
+**Additionally**, post a direct link your JSON on the [[Class JSON feeds]] page
 
 -----
 
