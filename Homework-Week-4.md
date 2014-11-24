@@ -25,7 +25,7 @@ Lisa In Young Song [Response to Reading] (http://lisaisong.com/networked-media) 
 
 Julia Irwin [JSON files - NYT headlines containing "Oil"] (https://gist.github.com/jairwin06/8eaa4da9797cd30860ef)
 
-Louis Minsky [JSON](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json)
+Louis Minsky [JSON Derulo](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json) & [Article Response](http://www.louisminsky.com/?q=blog/networked-media/homework-4-the-web-we-lost-response)
 
 Maria Fang [NYTimes Marijuana Articles & Response] (http://www.mariafangitp.com/?p=341)
 
