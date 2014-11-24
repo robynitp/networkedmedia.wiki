@@ -23,7 +23,7 @@ Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643
 
 Lisa In Young Song
 
-Julia Irwin
+Julia Irwin [JSON files - NYT headlines containing "Oil"] (https://gist.github.com/jairwin06/8eaa4da9797cd30860ef)
 
 Louis Minsky [JSON](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json)
 
