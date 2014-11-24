@@ -37,6 +37,6 @@ The exciting part comes when the route handler can take in additional informatio
 route('/profile/:username',showProfile);
 
 function showProfile(request){
-    request.respond("You are viewing the profile of: " + request.params.username);
+    request.respond("All about " + request.params.username);
 }
 ```
