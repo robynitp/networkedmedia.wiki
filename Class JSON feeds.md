@@ -19,7 +19,7 @@ Lisa In Young Song
 
 Julia Irwin
 
-Louis Minsky
+Louis Minsky [My Courses](https://gist.github.com/lominsky/ecb18fd13feec748d60e)
 
 Maria Fang [NYT Marijuana 1851-2013] (https://gist.github.com/23ac8fadbbcb93fd00bb.git)
 
