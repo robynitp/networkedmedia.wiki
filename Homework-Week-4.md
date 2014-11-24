@@ -27,7 +27,7 @@ Julia Irwin
 
 Louis Minsky
 
-Maria Fang
+Maria Fang [NYTimes Marijuana Articles & Response] (http://www.mariafangitp.com/?p=341)
 
 Matt Romein - [Weather Update] (http://www.itp-mromein.com/?p=215)
 
