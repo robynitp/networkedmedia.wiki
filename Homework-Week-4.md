@@ -6,10 +6,10 @@
 
 For full details see Week 4 on the [Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-4-consuming-data)
 
-Please post **2 links** on this page:
+Please post **2 links** next to your name:
 
 1. Reading response blog post
-1. Blog post that links to both *(a)* your JSON and *(b)* your API project
+1. A blog post that links to **both** *(a)* your JSON and *(b)* your API project
 
 **Additionally**, post your JSON to [[Class JSON feeds]] 
 
