@@ -71,3 +71,26 @@ function handleQuery(request){
     request.respond(response);
 }
 ```
+
+##### POST
+If we change the form "method" to "POST" the content is sent in a manner that we can't see in the URL. You would use this method for information that shouldn't be submitted more than once (such as entering a comment) or that shouldn't be visible in the URL such as username/password:
+
+```html
+<form method="POST" action="/somescript">
+	<input type="text" name="name" value="Your Name">
+	<input type="text" name="city" value="Your City">
+	<input type="submit" name="submit" value="Submit">
+</form>
+```
+		
+In Servi, the data in a POST query comes in via the `request.fields` object:
+
+```javascript
+route('/somescript',handleQuery);
+
+function handleQuery(request){
+    var response = "The name submitted was: " + request.fields.name + "\n";
+    response += "The city submitted was: " + request.fields.city;
+    request.respond(response);
+}		
+```		
