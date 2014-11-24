@@ -14,19 +14,29 @@ route('/two',handleTwo);
 route('/buckle/my/shoe',buckleMyShoe);
 		
 function handleOne(request) {
-	console.log("one");
-	request.respond("thanks one");
+    console.log("one");
+    request.respond("thanks one");
 }			
 
 function handleTwo(request) {
-	console.log("two");
-	request.respond("thanks two");
+    console.log("two");
+    request.respond("thanks two");
 }
 
 function buckleMyShoe(request) {
-	console.log("buckle my shoe");
-	request.respond("buckle my shoe");
+    console.log("buckle my shoe");
+    request.respond("buckle my shoe");
 }
 ```
 
 Each function called in `route` takes a `request` parameter, which contains information about the user's request and lets you respond to the request, using the `.respond()` method.
+
+The exciting part comes when the route handler can take in additional information and give a customized response based on that information. 
+
+```javascript
+route('/profile/:username',showProfile);
+
+function showProfile(request){
+    request.respond("You are viewing the profile of: " + request.params.username);
+}
+```
