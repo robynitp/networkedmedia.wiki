@@ -28,3 +28,5 @@ function buckleMyShoe(request) {
 	request.respond("buckle my shoe");
 }
 ```
+
+Each function called in `route` takes a `request` parameter, which contains information about the user's request and lets you respond to the request, using the `.respond()` method.
