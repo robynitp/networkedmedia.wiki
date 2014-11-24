@@ -33,6 +33,6 @@ Matt Romein - [Weather Update] (http://www.itp-mromein.com/?p=215)
 
 Melissa Felderman
 
-Sergio Mora
+Sergio Mora - [Road tripper] (http://104.236.48.182:3002/netmedia04/) 
 
 Will Field - [Combining APIs] (http://www.willjfield.com/?page_id=40)
