@@ -59,3 +59,15 @@ Forms can be used to create query strings. When a form uses the **method** is `G
     <input type="submit" name="submit" value="Submit">
 </form>
 ```
+When a form is submitted using the GET method, the browser goes to the URL set in the "action" attribute and tacks on the form values in the query string. The form above, when submitted with the values "Jane" and "Brooklyn", would go to the url `whateversite.com/somescript?name=Jane&city=Brooklyn&submit=Submit`. 
+
+In Servi, we can access the data with:
+```javascript
+route('/somescript',handleQuery);
+
+function handleQuery(request){
+    var response = "The name submitted was: " + request.params.name + "\n";
+    response += "The city submitted was: " + request.params.city;
+    request.respond(response);
+}
+```
