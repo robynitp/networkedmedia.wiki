@@ -28,7 +28,7 @@ _**Remotely**, on your Digital Ocean server_
 1. Test in the **browser**, just as you did locally. This time, instead of localhost, you'll go to your IP address. For example, `http://123.456.78:3000`
 
 #### Installing Node and installing Servi
-Because you are working on two computers -- your physical Mac laptop (or whatever computer you may have) and the Digital Ocean server in the cloud -- you need to make sure both Node and servi are installed in both places. So, we've got 2 computers and 2 pieces of software:
+Because you are working on two computers -- your physical Mac laptop (or whatever computer you may have) and the Digital Ocean server in the cloud -- you need to make sure both Node and Servi are installed in both places. So, we've got 2 computers and 2 pieces of software:
 
 __Things to install:__
 
@@ -44,14 +44,13 @@ __Places to install them:__
 
 **Servi**. Servi is a module for Node. Every Node project uses any number of modules in order to run. In general, much of the module management in Node happens behind the scenes, but there is some initial set up to start using a new module. 
 
-_Global vs. Per-project_. In Node, there are 2 ways to use modules -- project-based, or global. If you install module files on a per-project basis, all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way.
-
-_Package Manager_. Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module global or per-project. Since we'll be using servi a lot, we'll install it globally. In the install command, using `-g` flag next to `install` will install it globally. In Terminal, to install Servi globally, type:
+_Package Manager_. Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module globally or on a per-project basis (see the note below for more on that). Since we'll be using servi a lot, we'll install it globally. In Terminal, to install Servi globally, type:
 
     npm install servi -g
 
 Because you'll be working in two different systems, you'll need to do this in both places -- your computer _and_ your Digital Ocean Server. Both happen in Terminal. For Digital Ocean, you'll need to `ssh` into your account first.
 
+_Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
 
 ### Routing
 In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
