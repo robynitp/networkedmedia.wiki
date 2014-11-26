@@ -6,6 +6,27 @@ For instance, we might decide the path to a user's profile in our application is
 Working on the server side, we're going to intercept the request, decide what to send to the user, and then send it out. Once it gets to the browser, it will look like any other HTML/CSS/Javascript page, just as if we'd created `robyn.html` and uploaded it to the server. The difference is, the page is created *programmatically*, and we don't have to laboriously create each page by hand.
 
 ### Using Servi
+In week 1, we created a server using the Servi IDE. In the exercises this week, we are going to edit the javascript in Sublime (or your text editor of choice) and skip the IDE. So the toolset as we're working will be:
+
+_Locally: on your computer_
+
+1. **Text editor** (Sublime or other), where you write the Javascript. For example, you might create a file called `server.js`.
+1. **Terminal**, where you *run* the javascript using node. For example: `node server.js`
+1. A **browser**, where you test the server. For example, if your `server.js` script runs a server on port 3000, you'd check the URL `http://localhost:3000` in your browser.
+
+_Remotely: on your Digital Ocean server_
+
+Once you get things running on your computer, you'll then upload your javascript to Digital Ocean and run it there. You'll also use the terminal to run the script there, but you'll need to log in to your Digital Ocean server with `ssh` first. The workflow looks like this:
+
+1. Using **Cyberduck**, upload your Javascript file (`server.js` or whatever you named it) to your Digital Ocean droplet. You can put it anywhere you like, but for organization's sake, you may want to create separate folders for separate projects, for example, `mySocialNetworkServer/server.js` or `testServerNov15/server.js`
+
+1. In **Terminal**, `ssh` to your droplet ([as described here](https://github.com/robynitp/networkedmedia/wiki/Digital-Ocean-Set-up#part-ii-command-line) ) and navigate to the directory that contains your Javascript file -- `server.js` or whatever you named it. 
+
+Run `node NAME_OF_YOUR_JAVASCRIPT_FILE.js`. Servi will tell you which port it is running on. If you did not set a port explicitly, it will usually be port 3000. 
+
+1. Test in the **browser**, just as you did locally. This time, instead of localhost, you'll go to your IP address. For example, `http://123.456.78:3000`
+
+
 https://github.com/antiboredom/servi.js/wiki/Setting-up-a-servi.js-project-without-the-servi-editor
 
 ### Routing
