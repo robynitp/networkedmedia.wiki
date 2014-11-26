@@ -104,7 +104,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram, and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
   
 
-### Week 5: APIs, continued
+### Week 5: Server-side Javascript
 * Server Side Javascript
 * Writing basic HTTP servers with Servi and Node.js
 * HTML Forms
@@ -123,7 +123,7 @@ The focus of this assignment is process over product. You will build out the sit
 To complete this assignment, download this gist: https://gist.github.com/robynitp/4b3dd24b348c32fb1423 . You'll see that it contains 3 files, `server_v1.js`, `server_v2.js`, and `server_v3.js`. Each file is a version of a project that builds off the previous one. 
 
 
-### Week 6: Server-side JavaScript
+### Week 6: Data Storage
 * Data Storage
 * Query Strings, GET vs. POST
 * Project proposals
