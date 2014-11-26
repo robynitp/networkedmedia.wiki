@@ -14,9 +14,10 @@ _**Locally**, on your computer_
 1. **Terminal**, where you *run* the javascript using node. For example: `node server.js`
 1. A **browser**, where you test the server. For example, if your `server.js` script runs a server on port 3000, you'd check the URL `http://localhost:3000` in your browser.
 
-_**Remotely**, on your Digital Ocean server_
 
 Once you get things running on your computer, you'll then upload your javascript to Digital Ocean and run it there. You'll also use the terminal to run the script there, but you'll need to log in to your Digital Ocean server with `ssh` first. The workflow looks like this:
+
+_**Remotely**, on your Digital Ocean server_
 
 1. Using **Cyberduck**, upload your Javascript file (`server.js` or whatever you named it) to your Digital Ocean droplet. You can put it anywhere you like, but for organization's sake, you may want to create separate folders for separate projects, for example, `mySocialNetworkServer/server.js` or `testServerNov15/server.js`
 
