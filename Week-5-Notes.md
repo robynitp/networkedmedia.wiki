@@ -40,15 +40,15 @@ __Places to install them:__
 **Node**. The Digital Ocean droplets we create have node installed already, so we don't have to do anything there. To check if Node is installed on your Mac, open Terminal and type `which node`. If you get a path back, something like, `/usr/local/bin/node`, then it's installed. If you get nothing, that means you'll need to install it. [Download and install it](http://nodejs.org/).
 
 **Servi**. Servi is a module for Node. Every Node project uses any number of modules in order to run. In general, much of the module management in Node happens behind the scenes, but there is some initial set up to start using a new module. 
+
 _Global vs. Per-project_. In Node, there are 2 ways to use modules -- project-based, or global. If you install module files on a per-project basis, all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way.
 
 _Package Manager_. Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module global or per-project. Since we'll be using servi a lot, we'll install it globally. In the install command, using `-g` flag next to `install` will install it globally. In Terminal, to install Servi globally, type:
 
     npm install servi -g
 
+Because you'll be working in two different systems, you'll need to do this in both places -- your computer _and_ your Digital Ocean Server. Both happen in Terminal. For Digital Ocean, you'll need to `ssh` into your account first.
 
-
-https://github.com/antiboredom/servi.js/wiki/Setting-up-a-servi.js-project-without-the-servi-editor
 
 ### Routing
 In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
