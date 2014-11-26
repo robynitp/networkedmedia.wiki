@@ -6,7 +6,7 @@ For instance, we might decide the path to a user's profile in our application is
 Working on the server side, we're going to intercept the request, decide what to send to the user, and then send it out. Once it gets to the browser, it will look like any other HTML/CSS/Javascript page, just as if we'd created `robyn.html` and uploaded it to the server. The difference is, the page is created *programmatically*, and we don't have to laboriously create each page by hand.
 
 ### Using Servi
-In week 1, we created a server using the Servi IDE. In the exercises this week, we are going to edit the javascript in Sublime (or your text editor of choice) and skip the IDE. So the toolset as we're working will be:
+Previously, we used servi.js with the Servi IDE. In the exercises this week, we are going to edit the javascript in Sublime (or your text editor of choice) and skip the IDE. So the toolset as we're working will be:
 
 _Locally: on your computer_
 
