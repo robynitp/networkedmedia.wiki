@@ -8,13 +8,13 @@ Working on the server side, we're going to intercept the request, decide what to
 ### Using Servi
 Previously, we used servi.js with the Servi IDE. In the exercises this week, we are going to edit the javascript in Sublime (or your text editor of choice) and skip the IDE. So the toolset as we're working will be:
 
-_Locally: on your computer_
+_**Locally**, on your computer_
 
 1. **Text editor** (Sublime or other), where you write the Javascript. For example, you might create a file called `server.js`.
 1. **Terminal**, where you *run* the javascript using node. For example: `node server.js`
 1. A **browser**, where you test the server. For example, if your `server.js` script runs a server on port 3000, you'd check the URL `http://localhost:3000` in your browser.
 
-_Remotely: on your Digital Ocean server_
+_**Remotely**, on your Digital Ocean server_
 
 Once you get things running on your computer, you'll then upload your javascript to Digital Ocean and run it there. You'll also use the terminal to run the script there, but you'll need to log in to your Digital Ocean server with `ssh` first. The workflow looks like this:
 
@@ -22,10 +22,24 @@ Once you get things running on your computer, you'll then upload your javascript
 
 1. In **Terminal**, `ssh` to your droplet ([as described here](https://github.com/robynitp/networkedmedia/wiki/Digital-Ocean-Set-up#part-ii-command-line) ) and navigate to the directory that contains your Javascript file -- `server.js` or whatever you named it. 
 
-Run `node NAME_OF_YOUR_JAVASCRIPT_FILE.js`. Servi will tell you which port it is running on. If you did not set a port explicitly, it will usually be port 3000. 
+    Run `node NAME_OF_YOUR_JAVASCRIPT_FILE.js`. Servi will tell you which port it is running on. If you did not set a port explicitly, it will usually be port 3000. 
 
 1. Test in the **browser**, just as you did locally. This time, instead of localhost, you'll go to your IP address. For example, `http://123.456.78:3000`
 
+#### Installing Node and installing Servi
+Because you are working on two computers -- your physical Mac laptop (or whatever computer you may have) and the Digital Ocean server in the cloud -- you need to make sure both Node and servi are installed in both places. So, we've got 2 computers and 2 pieces of software:
+
+__Things to install:__
+1. Node
+1. Servi
+
+__Places to install them:__
+1. Laptop
+1. Digital Ocean cloud server
+
+**Node**. The Digital Ocean droplets we create have node installed already, so we don't have to do anything there. To check if Node is installed on your Mac, open Terminal and type `which node`. If you get a path back, something like, `/usr/local/bin/node`, then it's installed. If you get nothing, that means you'll need to install it. [Download and install it](http://nodejs.org/).
+
+**Servi**. Servi is a module for Node. Every Node project uses any number of modules in order to run. In general, much of the module management in Node happens behind the scenes, but there is some initial set up to start using a new module. In Node, there are 2 ways to use modules -- project-based, or global. If you install module files on a per-project basis, all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way.
 
 https://github.com/antiboredom/servi.js/wiki/Setting-up-a-servi.js-project-without-the-servi-editor
 
