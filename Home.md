@@ -113,22 +113,12 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-Create a server in Servi to manage a simple web site. The site will have, at minimum, the following pages:
-    * Home page
-    * A static page, for example, "About" or "FAQ"
-    * A set of dynamically generated pages that all have the same structure but contain different data. For example, in an online store, each product has its own page and all of the product pages use the same template.
+Create a server in Servi to manage a simple web site. 
 
 The focus of this assignment is process over product. You will build out the site using an iterative process, starting small and adding new features to your project as you go. Instead of turning in a URL to a live server, as we've done in previous assignments, you'll turn in a link to a gist project containing 3 files. 
 
-To complete this assignment, download this gist: https://gist.github.com/robynitp/4b3dd24b348c32fb1423 . You'll see that it contains 3 files, `server_v1.js`, `server_v2.js`, and `server_v3.js`. Each file is a version of the project that builds off the previous one. 
+To complete this assignment, go to the following gist and follow the instructions there: https://gist.github.com/robynitp/4b3dd24b348c32fb1423
 
-Build your project in 3 steps:
-
-1. **Step 1** ( server_v1.js ) : Define at least 2 static routes in servi. One should be the route at the root level, with the path `'/'`, aka the home page. The initial set-up code is written for you in `server_v1.js`. See that file for more information and examples.
-
-2. **Step 2** (server_v2.js) : Building off step 1, define a dynamic route in Servi. The route will use a variable in the format, `'/stuff/:something'`. See the file `server_v2.js` for details. There is also a related example in the repo for this course: [01-servi-userprofiles](https://github.com/robynitp/networkedmedia/tree/master/10-server-side/01-servi-userprofiles) 
-
-3. **Step 3** (server_v3.js) : Working from your previous version, set up some data in an object or an array, and use the route variable to pull a particular piece of the data. See the file `server_v3.js` for details. There is also a related example in the repo: [02-servi-userprofiles-data](https://github.com/robynitp/networkedmedia/tree/master/10-server-side/02-servi-userprofiles-data).
 
 ### Week 6: Server-side Data Storage
 * Data Storage
