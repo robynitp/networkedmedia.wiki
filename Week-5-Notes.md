@@ -56,7 +56,7 @@ _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- 
 
 ----
 
-## Intro to Servi.js
+## Using Servi.js
 ### Routing
 In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
 
