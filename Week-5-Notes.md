@@ -5,6 +5,8 @@ For instance, we might decide the path to a user's profile in our application is
 
 Working on the server side, we're going to intercept the request, decide what to send to the user, and then send it out. Once it gets to the browser, it will look like any other HTML/CSS/Javascript page, just as if we'd created `robyn.html` and uploaded it to the server. The difference is, the page is created *programmatically*, and we don't have to laboriously create each page by hand.
 
+----
+
 ### Tools and Workflow
 **Servi without the IDE.** Previously, we used servi.js with the Servi IDE. In the exercises this week, we're still using servi.js, but we're going to edit javascript in Sublime (or your text editor of choice) and skip the IDE. The toolset as we're working will be:
 
@@ -51,6 +53,8 @@ _Package Manager_. Node has a built-in tool to download and install modules, cal
 Because you'll be working in two different systems, you'll need to do this in both places -- your computer _and_ your Digital Ocean Server. Both happen in Terminal. For Digital Ocean, you'll need to `ssh` into your account first.
 
 _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
+
+----
 
 ## Intro to Servi.js
 ### Routing
