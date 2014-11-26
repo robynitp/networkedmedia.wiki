@@ -105,12 +105,16 @@ Class will culminate final projects. You are expected to push your abilities to 
   
 
 ### Week 5: APIs, continued
+* Server Side Javascript
+* Writing basic HTTP servers with Servi and Node.js
 * HTML Forms
-* More APIs ... 
-* TBD
+
+**Details:** [[Week 5 Notes]]
+
+**Assignment**
+
 
 ### Week 6: Server-side JavaScript
-* Writing basic HTTP servers with Servi and Node.js
 * Data Storage
 * Query Strings, GET vs. POST
 * Project proposals
