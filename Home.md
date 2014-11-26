@@ -113,6 +113,15 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
+Create a server in Servi to manage a simple web site. The site will have, at minimum, the following pages:
+    * Home page
+    * A static page, for example, "About" or "FAQ"
+    * A set of dynamically generated pages that all have the same structure but contain different data. For example, in an online store, each product has its own page and all of the product pages use the same template.
+
+The focus of this assignment is process over product. You will build out the site using an iterative process, starting small and adding new features to your project as you go. Instead of turning in a URL to a live server, as we've done in previous assignments, you'll turn in a link to a gist project containing 3 files. 
+
+To complete this assignment, download this gist: https://gist.github.com/robynitp/4b3dd24b348c32fb1423 . You'll see that it contains 3 files, `server_v1.js`, `server_v2.js`, and `server_v3.js`. Each file is a version of a project that builds off the previous one. 
+
 
 ### Week 6: Server-side JavaScript
 * Data Storage
