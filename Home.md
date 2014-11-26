@@ -113,11 +113,13 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-Create a server in Servi to manage a simple web site. 
+1. Create a server in Servi to manage a simple web site. 
 
-The focus of this assignment is process over product. You will build out the site using an iterative process, starting small and adding new features to your project as you go. Instead of turning in a URL to a live server, as we've done in previous assignments, you'll turn in a link to a gist project containing 3 files. 
+   The focus of this assignment is process over product. You will build out the site using an iterative process, starting small and adding new features to your project as you go. Instead of turning in a URL to a live server, as we've done in previous assignments, you'll turn in a link to a gist project containing 3 files. 
 
-To complete this assignment, go to the following gist and follow the instructions there: https://gist.github.com/robynitp/4b3dd24b348c32fb1423
+   To complete this assignment, go to the following gist and follow the instructions there: https://gist.github.com/robynitp/4b3dd24b348c32fb1423
+
+1. Write a blog post that explores some project ideas using the technologies we've been using in this class. Start by thinking big: what could you *imagine* building on the web, regardless of practical considerations like time and skills. Then propose a final project for this class. Discuss the process you'll follow to complete the project: what technologies will you use? What will you need to figure out how to do that you don't currently know how to do? What steps are involved in making the project work? 
 
 
 ### Week 6: Server-side Data Storage
