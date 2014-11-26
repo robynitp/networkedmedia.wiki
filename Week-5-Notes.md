@@ -1,4 +1,4 @@
-##Working on the Server Side
+#Working on the Server Side
 In week one, we built static file servers using Servi.js and Node.js. That is the minimum we need in order to get our HTML, CSS, and Javascript to a web browser. So far in this course, we've been mostly concerned with what happens once things are loaded in the browser. This week, we're going to focus on what we can do before our pages even get to the browser. The server will read the browser's request and decide what to send back based on the info it gets.
 
 For instance, we might decide the path to a user's profile in our application is `mysite.com/profile/USERNAME`, so that my profile URL might be `mysite.com/profile/robyn`, and Shawn's URL could be `mysite.com/profile/shawn`. Without server side programming, we'd have to build a separate HTML page for each user. In the way we've been doing things until now, if we wanted 2 pages, we'd have to create them each by hand and upload them: `robyn.html` and `shawn.html`, for example. The two pages would likely look exactly the same, except that one would have Shawn's information and one would have mine. With server-side programming, we can make just one HTML page and then fill in the content based on which profile the user requests. 
@@ -52,6 +52,7 @@ Because you'll be working in two different systems, you'll need to do this in bo
 
 _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
 
+## Intro to Servi.js
 ### Routing
 In servi, we can set up the URLs our application will use. This is called _routing_. In servi, you set the name of the URL, or _route_, and then the name of a function to run when that URL is visited.
 
