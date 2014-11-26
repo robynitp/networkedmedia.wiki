@@ -30,10 +30,12 @@ Once you get things running on your computer, you'll then upload your javascript
 Because you are working on two computers -- your physical Mac laptop (or whatever computer you may have) and the Digital Ocean server in the cloud -- you need to make sure both Node and servi are installed in both places. So, we've got 2 computers and 2 pieces of software:
 
 __Things to install:__
+
 1. Node
 1. Servi
 
 __Places to install them:__
+
 1. Laptop
 1. Digital Ocean cloud server
 
