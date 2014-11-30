@@ -4,7 +4,7 @@
 
 1. Write a blog post discussing your final project. 
 
-*Refer to [Week 5 on the Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
+*Refer to [Week 5 on the Syllabus]-(https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
 
 -----
 
@@ -12,7 +12,7 @@ Brett Stiller
 
 Catherine Rehwinkel
 
-Craig Pickard ( A picture is worth precisely 256 words: A post-visual look at encryption.) [http://www.craigwentdigital.com/2014/11/networked-media-final-project-proposal/]
+Craig Pickard [A picture is worth precisely 256 words: A post-visual look at encryption.](http://www.craigwentdigital.com/2014/11/networked-media-final-project-proposal/)
 
 Lisa In Young Song
 
