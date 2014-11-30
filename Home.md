@@ -119,7 +119,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
    To complete this assignment, go to the following gist and follow the instructions there: https://gist.github.com/robynitp/4b3dd24b348c32fb1423
 
-1. Write a blog post that explores some project ideas using the technologies we've been using in this class. Start by thinking big: what could you *imagine* building on the web, regardless of practical considerations like time and skills. Then propose a final project for this class. Discuss the process you'll follow to complete the project: what technologies will you use? What will you need to figure out how to do that you don't currently know how to do? What steps are involved in making the project work? 
+1. Write a blog post that explores ideas for projects that incorporate the technologies we've been using in this class. Start by thinking big: what could you imagine building on the web, regardless of practical considerations like time and skills. Then **propose a final project for this class**. Discuss the process you'll follow to complete the project: what technologies will you use? What will you need to figure out how to do that you don't currently know how to do? What steps are involved in making the project work?  
 
 
 ### Week 6: Server-side Data Storage
