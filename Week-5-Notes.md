@@ -207,6 +207,8 @@ function viewData(request) {
 }
 ```
 
+See this Servi database example in the repo: https://github.com/robynitp/networkedmedia/blob/master/10-server-side/06-servi-db/server.js
+
 ### Templating
 When you want to create an HTML page once and use it as template for different pieces of data, as in the user profile example above, Servi provides the `render()` function. By default, Servi uses the [EJS template rendering system](http://www.embeddedjs.com/). Check out the EJS documentation for more complete details.
 
@@ -237,3 +239,5 @@ In the HTML template, create placeholders for the data, using the same names as 
  </body>
 </html>
 ```
+
+See the templating example in the repo: https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
