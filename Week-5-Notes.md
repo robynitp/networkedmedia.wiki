@@ -261,5 +261,20 @@ var data = {
 };
 ```
 
+Then, using `request.render("my_template.html",data);`, you could hook it up to a template that contained a loop, like this:
 
-See the templating example in the repo: https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
+```html
+    <h1>Where people live</h1>
+    <!-- Embed a loop in the template tags -->
+    <% for (i = 0; i < people.length; i++) { %>
+        
+        <li><%= people[i].name %> lives in <%= people[i].city %></li>
+
+    <% } %> <!-- end the for loop -->
+
+```
+
+See these template examples in the repo: 
+
+* https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
+* https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05a-servi-template-loop
