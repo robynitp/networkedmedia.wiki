@@ -4,7 +4,7 @@
 
 1. Write a blog post that explores ideas for projects that incorporate the technologies we've been using in this class. Start by thinking big: what could you imagine building on the web, regardless of practical considerations like time and skills. Then **propose a final project for this class**. Discuss the process you'll follow to complete the project: what technologies will you use? What will you need to figure out how to do that you don't currently know how to do? What steps are involved in making the project work? 
 
-**Refer to [Week 5 on the Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details**
+*Refer to [Week 5 on the Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
 
 -----
 
