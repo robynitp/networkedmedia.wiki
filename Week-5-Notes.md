@@ -240,4 +240,26 @@ In the HTML template, create placeholders for the data, using the same names as 
 </html>
 ```
 
+If a template variable contains an array or object, you can use a loop to iterate over elements. For example, the object below contains an array called people:
+
+```javascript
+var data = {
+	people: [
+	    {
+	        "name": "Brad",
+	        "city": "London"
+	    },
+	    {
+	        "name": "Jill",	
+	        "city": "Tokyo"
+	    },
+	    {
+	        "name": "Kate",
+	        "city": "New York"
+	    }
+	]
+};
+```
+
+
 See the templating example in the repo: https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
