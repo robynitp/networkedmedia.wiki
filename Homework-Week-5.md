@@ -4,7 +4,7 @@
 
 1. Write a blog post discussing your final project. 
 
-*Refer to [Week 5 on the Syllabus]-(https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
+*Refer to [Week 5 on the Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
 
 -----
 
