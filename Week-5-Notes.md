@@ -266,13 +266,13 @@ var data = {
 Then, using `request.render("my_template.html",data);`, you could hook it up to a template that contained a loop, like this:
 
 ```html
-    <h1>Where people live</h1>
-    <!-- Embed a loop in the template tags -->
-    <% for (i = 0; i < people.length; i++) { %>
+<h1>Where people live</h1>
+<!-- Embed a loop in the template tags -->
+<% for (i = 0; i < people.length; i++) { %>
         
-        <li><%= people[i].name %> lives in <%= people[i].city %></li>
+    <li><%= people[i].name %> lives in <%= people[i].city %></li>
 
-    <% } %> <!-- end the for loop -->
+<% } %> <!-- end the for loop -->
 
 ```
 
