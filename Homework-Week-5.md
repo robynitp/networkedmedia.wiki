@@ -22,7 +22,7 @@ Julia Irwin
 
 Louis Minsky [Servi Server](https://gist.github.com/lominsky/b70380eaceb827b74773)
 
-Maria Fang
+Maria Fang [Final Proposal](http://www.mariafangitp.com/?p=369)
 
 Matt Romein
 
