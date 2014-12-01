@@ -24,7 +24,7 @@ Louis Minsky [Servi Server](https://gist.github.com/lominsky/b70380eaceb827b7477
 
 Maria Fang [Final Proposal](http://www.mariafangitp.com/?p=369)
 
-Matt Romein
+Matt Romein [Project Proposal] (http://www.itp-mromein.com/?p=221)
 
 Melissa Felderman
 
