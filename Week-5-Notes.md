@@ -283,3 +283,6 @@ See these template examples in the repo:
 
 #####More Servi documentation
 See the [Servi.js github wiki](https://github.com/antiboredom/servi.js/wiki) for more documentation.
+
+#####Code Examples
+Server side code examples for this class are the in the [10-server-side](https://github.com/robynitp/networkedmedia/tree/master/10-server-side/) directory in the repo.
