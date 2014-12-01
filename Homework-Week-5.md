@@ -12,7 +12,7 @@ Next to your name, add links to both (1) the gist and (2) the blog post.
 
 Brett Stiller [Final Project Prop.](http://brettstiller.xyz/?p=435) & [Servi Server Simple Site](https://gist.github.com/eba001c0e48a32283c49)
 
-Catherine Rehwinkel
+Catherine Rehwinkel [Final Project Brainstorm x 3] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/12/1/final-project-brainstorm-networked-media)
 
 Craig Pickard [A picture is worth precisely 256 words: A post-visual look at encryption.](http://www.craigwentdigital.com/2014/11/networked-media-final-project-proposal/)
 
