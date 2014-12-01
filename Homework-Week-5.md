@@ -10,7 +10,7 @@ Next to your name, add links to both (1) the gist and (2) the blog post.
 
 -----
 
-Brett Stiller
+Brett Stiller [Final Project Prop.](http://brettstiller.xyz/?p=435) & [Servi Server Simple Site](https://gist.github.com/eba001c0e48a32283c49)
 
 Catherine Rehwinkel
 
