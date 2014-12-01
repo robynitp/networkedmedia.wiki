@@ -280,3 +280,6 @@ See these template examples in the repo:
 
 * https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
 * https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05a-servi-template-loop
+
+#####More Servi documentation
+See the [Servi.js github wiki](https://github.com/antiboredom/servi.js/wiki) for more documentation.
