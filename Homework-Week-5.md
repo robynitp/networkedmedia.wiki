@@ -16,7 +16,7 @@ Catherine Rehwinkel
 
 Craig Pickard [A picture is worth precisely 256 words: A post-visual look at encryption.](http://www.craigwentdigital.com/2014/11/networked-media-final-project-proposal/)
 
-Lisa In Young Song
+Lisa In Young Song [final project proposal & gist] (http://lisaisong.com/networked-media)
 
 Julia Irwin
 
