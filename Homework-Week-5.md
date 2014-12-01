@@ -6,7 +6,7 @@
 
 *Refer to [Week 5 on the Syllabus](https://github.com/robynitp/networkedmedia/wiki#week-5-server-side-javascript)  for full details*
 
-Next to your name, add links to both the gist and the blog post.
+Next to your name, add links to both the gist (1) and the blog post(2).
 
 -----
 
