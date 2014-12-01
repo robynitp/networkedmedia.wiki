@@ -30,4 +30,4 @@ Melissa Felderman [Final Project Proposal] (http://www.feldiblog.com/?p=405)
 
 Sergio Mora
 
-Will Field
+Will Field [Final Project Proposal](http://www.willjfield.com/?p=341) & [Servi Servers](https://gist.github.com/will1311/4a5f2fd75db102d329ac)
