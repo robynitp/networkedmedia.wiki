@@ -123,7 +123,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 
 ### Week 6: Server-side Data Storage
-* Data Storage
+* Servi database
 * Query Strings, GET vs. POST
 * Project proposals
 
