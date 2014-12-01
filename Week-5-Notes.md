@@ -209,6 +209,8 @@ function viewData(request) {
 
 See this Servi database example in the repo: https://github.com/robynitp/networkedmedia/blob/master/10-server-side/06-servi-db/server.js
 
+For more info on using the Servi database, see the [Servi documentation](https://github.com/antiboredom/servi.js/wiki#database-get-data).
+
 ### Templating
 When you want to create an HTML page once and use it as template for different pieces of data, as in the user profile example above, Servi provides the `render()` function. By default, Servi uses the [EJS template rendering system](http://www.embeddedjs.com/). Check out the EJS documentation for more complete details.
 
