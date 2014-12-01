@@ -288,3 +288,5 @@ See the [Servi.js github wiki](https://github.com/antiboredom/servi.js/wiki) for
 Server side code examples for this class are the in the [10-server-side](https://github.com/robynitp/networkedmedia/tree/master/10-server-side/) directory in the repo.
 
 See Lauren's examples also: https://github.com/lmccart/itp-networked-media/tree/master/week6
+
+Also check out the examples on the servi IDE site https://github.com/antiboredom/servi-ide/tree/master/examples
