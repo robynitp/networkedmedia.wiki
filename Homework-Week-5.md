@@ -20,7 +20,7 @@ Lisa In Young Song [final project proposal & gist] (http://lisaisong.com/network
 
 Julia Irwin
 
-Louis Minsky [Servi Server](https://gist.github.com/lominsky/b70380eaceb827b74773)
+Louis Minsky [Servi Server](https://gist.github.com/lominsky/b70380eaceb827b74773) & [Final Project Idea](http://www.louisminsky.com/?q=blog/networked-media/homework-5-final-project-idea)
 
 Maria Fang [Final Proposal](http://www.mariafangitp.com/?p=369)
 
