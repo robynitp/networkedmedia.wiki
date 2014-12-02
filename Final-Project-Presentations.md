@@ -1,4 +1,5 @@
-#### Add your name to a time slot and remove your name from the list at the bottom 
+_Final Project Presentations, Monday, December 8_
+##### Add your name to a time slot and remove your name from the list at the bottom 
 
 1. **3:30** __________
 
