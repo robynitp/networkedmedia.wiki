@@ -129,17 +129,9 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-TBA
-<!--
-### Week 6: Putting the pieces together
-* Review and Wrap-up
-* (time permitting) Serial: Interfacing with the Arduino
+1. Prepare a final project presentation (informal) for next week's class period.
+1. Document your final project on your blog. Start with the idea, include some visual documentation (screenshots/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
 
-**Assignment**
-
-1. Prepare for project presentation.
-1. Document your final project on your blog. Start with the idea, include some demonstration documentation (pictures/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
--->
 ### Week 7: Presentations
 
 
