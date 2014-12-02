@@ -133,7 +133,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 1. Document your final project on your blog. Start with the idea, include some visual documentation (screenshots/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
 
 ### Week 7: Presentations
-
+Make sure all your assignments for this course are in order. See the [[Assignment Checklist]] for reference.
 
 ##Resources
 
