@@ -1,5 +1,5 @@
 _Final Project Presentations, Monday, December 8_
-##### Add your name to a time slot and remove your name from the list at the bottom 
+##### Add your name to a time slot and cross out your name from the list at the bottom 
 
 1. **3:30** __________
 
@@ -29,6 +29,7 @@ _Final Project Presentations, Monday, December 8_
 -----
 
 #####Not signed up yet:
+* ~~Cross out when you sign up~~
 * Brett
 * Catherine
 * Craig
