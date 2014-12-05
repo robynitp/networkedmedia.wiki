@@ -25,7 +25,7 @@ Maria Fang [NYT Marijuana 1851-2013] (https://gist.github.com/23ac8fadbbcb93fd00
 
 Matt Romein
 
-Melissa Felderman
+Melissa Felderman [Travel Log] (https://github.com/FeldiHub/ITP_Projects/blob/master/Json_Travel_Log)
 
 Sergio Mora [New York tallest buildings](https://gist.github.com/smorad-/5c7b0a00787c4e709a55)
 
