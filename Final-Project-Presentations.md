@@ -32,7 +32,7 @@ _Final Project Presentations, Monday, December 8_
 * ~~Cross out when you sign up~~
 * Brett
 * Catherine
-* --Craig
+* ~~Craig~~
 * Lisa
 * Julia
 * Louis
