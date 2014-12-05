@@ -19,7 +19,7 @@ _Final Project Presentations, Monday, December 8_
 
 1. **4:50** __________
 
-1. **5:00** __________
+1. **5:00** Craig Pickard
 
 1. **5:10** __________
 
@@ -32,7 +32,7 @@ _Final Project Presentations, Monday, December 8_
 * ~~Cross out when you sign up~~
 * Brett
 * Catherine
-* Craig
+* --Craig
 * Lisa
 * Julia
 * Louis
