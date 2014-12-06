@@ -3,7 +3,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **3:30** __________
 
-1. **3:40** __________
+1. **3:40** Maria
 
 1. **3:50** __________
 
@@ -36,7 +36,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 * Lisa
 * Julia
 * Louis
-* Maria
+* ~~Maria~~
 * Matt
 * Melissa
 * Sergio
