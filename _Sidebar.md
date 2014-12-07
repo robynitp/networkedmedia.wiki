@@ -38,3 +38,6 @@
 * [[Week 5 Notes]]
 * [Using Servi.js](https://github.com/robynitp/networkedmedia/wiki/Week-5-Notes#using-servijs)
 * __[[Submit week 5 homework | Homework Week 5]]__
+
+**Final Projects**
+Sign up for [[Final Project Presentations]]
