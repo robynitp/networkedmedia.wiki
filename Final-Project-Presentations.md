@@ -1,7 +1,7 @@
 _Final Project Presentations, Monday, December 8, 3:20pm_
 ##### Add your name to a time slot and cross out your name from the list at the bottom 
 
-1. **3:30** __________
+1. **3:30** Matt
 
 1. **3:40** Maria
 
@@ -37,7 +37,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 * Julia
 * Louis
 * ~~Maria~~
-* Matt
+* ~~Matt~~
 * Melissa
 * Sergio
 * Will
