@@ -28,6 +28,6 @@ Matt Romein [Project Proposal] (http://www.itp-mromein.com/?p=221)
 
 Melissa Felderman [Final Project Proposal] (http://www.feldiblog.com/?p=405)
 
-Sergio Mora
+Sergio Mora [Final Project Proposal] (http://itp.smorad.com/2014/11/final-project-proposal/)
 
 Will Field [Final Project Proposal](http://www.willjfield.com/?p=341) & [Servi Servers](https://gist.github.com/will1311/4a5f2fd75db102d329ac)
