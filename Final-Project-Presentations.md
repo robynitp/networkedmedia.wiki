@@ -38,6 +38,6 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 * Louis
 * ~~Maria~~
 * ~~Matt~~
-* ~Melissa~
+* ~~Melissa~~
 * Sergio
 * Will
