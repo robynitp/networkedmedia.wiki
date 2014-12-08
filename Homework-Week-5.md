@@ -18,7 +18,7 @@ Craig Pickard [A picture is worth precisely 256 words: A post-visual look at enc
 
 Lisa In Young Song [final project proposal & gist] (http://lisaisong.com/networked-media)
 
-Julia Irwin
+Julia Irwin [final project proposal - Arduino Yun + Node.js] (http://www.juliasbetablog.com/networked-media/networked-media-final-proposal/)
 
 Louis Minsky [Servi Server](https://gist.github.com/lominsky/b70380eaceb827b74773) & [Final Project Idea](http://www.louisminsky.com/?q=blog/networked-media/homework-5-final-project-idea)
 
