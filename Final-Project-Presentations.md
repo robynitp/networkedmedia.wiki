@@ -15,7 +15,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
     _BREAK, 10 min_
 
-1. **4:40** Will
+1. **4:40** __________
 
 1. **4:50** __________
 
@@ -39,5 +39,5 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 * ~~Maria~~
 * ~~Matt~~
 * ~~Melissa~~
-* Sergio
-* ~~Will~~
+* ~~Sergio~~
+* Will
