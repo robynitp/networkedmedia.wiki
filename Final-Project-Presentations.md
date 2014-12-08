@@ -11,13 +11,13 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **4:10** Sergio
 
-1. **4:20** __________
+1. **4:20** Will
 
     _BREAK, 10 min_
 
 1. **4:40** Lisa
 
-1. **4:50** __________
+1. **4:50** Julia
 
 1. **5:00** Craig
 
