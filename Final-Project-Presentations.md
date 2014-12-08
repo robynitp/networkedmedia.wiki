@@ -23,7 +23,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **5:10** Brett
 
-1. **5:20** __________
+1. **5:20** Catherine
 
 
 -----
@@ -31,7 +31,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 #####Not signed up yet:
 * ~~Cross out when you sign up~~
 * ~~Brett~~
-* Catherine
+* ~~Catherine~~
 * ~~Craig~~
 * ~~Lisa~~
 * Julia
