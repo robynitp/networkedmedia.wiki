@@ -28,4 +28,4 @@ Melissa Felderman [ITPism Site, Art and the API, and Google Dev Art] (http://www
 
 Sergio Mora [Ball Generator] (http://104.236.48.182:3002/netmedia03/) & [Reading Response] (http://itp.smorad.com/2014/11/reading-art-and-the-api-googles-dev-art/)
 
-Will Field [Progz](http://www.willjfield.com/?p=320)
+Will Field [Progz](http://www.willjfield.com/?p=320)&[Reading Reponse](http://www.willjfield.com/?p=369)
