@@ -21,7 +21,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **5:00** Craig
 
-1. **5:10** __________
+1. **5:10** Brett
 
 1. **5:20** __________
 
@@ -30,7 +30,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 #####Not signed up yet:
 * ~~Cross out when you sign up~~
-* Brett
+* ~~Brett~~
 * Catherine
 * ~~Craig~~
 * Lisa
