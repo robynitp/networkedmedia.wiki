@@ -9,7 +9,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **4:00** Louis!
 
-1. **4:10** __________
+1. **4:10** Sergio
 
 1. **4:20** __________
 
