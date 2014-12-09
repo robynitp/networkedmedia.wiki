@@ -21,7 +21,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 1. **5:00** Craig
 
-1. **5:10** Brett [link to blog post](http://brettstiller.xyz/?p=449)
+1. **5:10** Brett [LINK TO BLOG POST](http://brettstiller.xyz/?p=449)
 
 1. **5:20** Catherine
 
