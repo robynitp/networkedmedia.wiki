@@ -1,6 +1,8 @@
 _Final Project Presentations, Monday, December 8, 3:20pm_
 ##### Add your name to a time slot and cross out your name from the list at the bottom 
 
+_Add the URL to your final project write-up on your blog_
+
 1. **3:30** Matt
 
 1. **3:40** Maria
