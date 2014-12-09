@@ -8,7 +8,7 @@ _Edit this page to add link/s to your homework assignment next to your name._
 See the syllabus for full details.
 
 ---
-Brett Stiller [p5 sketch] (http://104.131.175.221:3000/Week2)
+Brett Stiller [p5 sketch] (http://104.131.175.221:3000/Week2) & [Reading Response] (http://brettstiller.xyz/?p=457)
 
 Catherine Rehwinkel
 
