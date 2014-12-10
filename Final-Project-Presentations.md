@@ -25,7 +25,7 @@ _Add the URL to your final project write-up on your blog_
 
 1. **5:10** Brett [LINK TO BLOG POST](http://brettstiller.xyz/?p=449)
 
-1. **5:20** Catherine
+1. **5:20** Catherine [blogpost:] (https://catherine-rehwinkel.squarespace.com/itp-nyu/2014/12/8/visual-screenplay)
 
 
 -----
