@@ -3,7 +3,7 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 _Add the URL to your final project write-up on your blog_
 
-1. **3:30** Matt
+1. **3:30** Matt [Blog Post] (http://www.itp-mromein.com/?p=234)
 
 1. **3:40** Maria
 
