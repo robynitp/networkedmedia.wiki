@@ -5,7 +5,7 @@ _Add the URL to your final project write-up on your blog_
 
 1. **3:30** Matt [Blog Post] (http://www.itp-mromein.com/?p=234)
 
-1. **3:40** Maria [Blog] (http://www.mariafangitp.com/?p=378)
+1. **3:40** Maria [Final Project] (http://www.mariafangitp.com/?p=378)
 
 1. **3:50** Melissa
 
