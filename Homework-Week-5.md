@@ -26,7 +26,7 @@ Maria Fang [Final Proposal](http://www.mariafangitp.com/?p=369)
 
 Matt Romein [Project Proposal] (http://www.itp-mromein.com/?p=221)
 
-Melissa Felderman [Final Project Proposal] (http://www.feldiblog.com/?p=405)
+Melissa Felderman [Final Project Proposal] (http://www.feldiblog.com/?p=405) & [Servi Profiles] (https://gist.github.com/FeldiHub/cc3826e431ff60363c8c)
 
 Sergio Mora [Final Project Proposal] (http://itp.smorad.com/2014/11/final-project-proposal/)
 
