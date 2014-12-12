@@ -11,7 +11,7 @@ _Add the URL to your final project write-up on your blog_
 
 1. **4:00** Louis! [Blog Post](http://www.louisminsky.com/?q=blog/networked-media/final-project)
 
-1. **4:10** Sergio
+1. **4:10** Sergio [Blog Post: NYC Skyscrapers](http://itp.smorad.com/2014/12/netmedia-final-nyc-skyscrapers/)
 
 1. **4:20** Will
 
