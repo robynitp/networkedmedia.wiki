@@ -23,7 +23,7 @@ Craig Pickard [Arsenal FC JSON file] (https://gist.github.com/Craigson/6ae167643
 
 Lisa In Young Song [Response to Reading] (http://lisaisong.com/networked-media) & [JSON Interviews] (https://gist.github.com/iys206/2ab0486feaa84c4d07e0)
 
-Julia Irwin [JSON files - NYT headlines containing "Oil"] (https://gist.github.com/jairwin06/8eaa4da9797cd30860ef)
+Julia Irwin [JSON files - NYT headlines containing "Oil"] (https://gist.github.com/jairwin06/8eaa4da9797cd30860ef)    [reading response] (http://www.juliasbetablog.com/networked-media/response-to-the-web-we-lost/)
 
 Louis Minsky [JSON Derulo](http://www.louisminsky.com/?q=blog/networked-media/homework-4-json) & [Article Response](http://www.louisminsky.com/?q=blog/networked-media/homework-4-the-web-we-lost-response)
 
