@@ -19,7 +19,7 @@ _Add the URL to your final project write-up on your blog_
 
 1. **4:40** Lisa
 
-1. **4:50** Julia
+1. **4:50** Julia [LINK TO FILES] (https://github.com/jairwin06/nodeSerial)
 
 1. **5:00** Craig
 
