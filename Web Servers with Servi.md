@@ -10,71 +10,56 @@ One nice thing about node is that, since it's Javascript, the programming langua
 ### What is Servi?
 ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](https://github.com/antiboredom/servi.js/wiki) to wrap some of the common tasks for building web servers in Node.js. Anything you can do in Servi, you can do in regular Node; Servi just saves you some steps. 
 
-## Using Servi
-Just as Servi.js saves you some steps in Node.js, the Servi IDE (*Integrated Development Environment*, aka *Text Editor*) takes care of a few more tasks in Servi.js, so you can focus on your code. It's similar to the Processing IDE in that you write your code and run it all in a self-contained environment. Since its real utility is running on the web, though, you'll often export your code from the Servi IDE and upload it to your server via FTP. 
+## Setting it all up
 
-#### Hello World
-1. Download Servi https://github.com/antiboredom/servi.js/releases
-1. Open Servi and in the new server.js document, type:
+### Getting to Know Terminal
 
-        function run(request) {
-            request.respond("Hello World");
-        }
-    Save the file. A new project directory will be created.
-    
-    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-hello.png)
-1. Click the Run button
+#Terminal
+To work with Servi, you are first going to want to become familiar with using the "command line". The terminal provides "shell" access to your computer.  You can browse directories and execute applications via text-based commands. In Mac OS X or Linux, you can access the command line using a program called Terminal. In Windows, you will need to install your own command line program like [Cywin](https://cygwin.com/install.html), then [install ssh](http://www.youtube.com/watch?v=CwYSvvGaiWU) on it.
+ 
+When you open Terminal, you will see something like:
 
-    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-run.png)
-1. In the Servi app, a browser window will now appear with the text "Hello World".
+![Terminal](https://raw.githubusercontent.com/wiki/lmccart/itp-creative-js/images/terminal.png)
 
-    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-browser.png)
+The blinking cursor is the "prompt", where you can execute a command.  Here is a list of some common commands you'll need.
 
-#### A File Server
-Our first use for Servi is going to be to serve static HTML files on Digital Ocean. We're going to tell Servi which directory to look in to find the files we want to display. We can do it in one line of code.
+* `cd` - change directory.  The following, for example, will set the current path to your desktop.  You'll want to replace "shiffman" with your username.  `cd /Users/shiffman/Desktop`.
+* `pwd` - print working directory.  This will print out the current directory.
+* `ls` - list the contents of the current directory.
 
-1. Start a new Servi project and in server.js, type:
-   
-    `serveFiles("public");`
-   
-   and save the new project.
-1. Now servi will look in a directory called "public" for the files. That directory doesn't exist yet, so we need to create it. Outside of Servi, navigate to the Servi project directory that you created, and make a directory called "public" (You can call it anything you want as long as it matches the name in the code. You might call it "www", for example.)
-1. Servi is set up to recognize a page called *index.html* as the home page in a directory. Create an HTML page called "index.html" and save it in your "public" (or whatever you named it) directory. Here's a simple HTML page you can copy-paste: https://github.com/robynitp/networkedmedia/blob/master/01-html/basic.html
-1. When you run the Servi project with *index.html* your *public* directory, you'll see the contents of the index page in the built-in browser
+This is barely scratching the surface of what you can do with unix commands. We'll be using the command line regularly in this class, but nothing too fancy. Familiarize yourself, though, with some of the [basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands).
 
-    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-file-server.png)
+## Installing Node and Servi
+Using the Terminal, we'll first install Node, then install Servi to run with Node.
 
-1. For pages not titled "index", change the address on the browser navigation bar, adding the name of the file you want to view at the end:
+    1. **Install Node.** There's a chance you may already have Node installed on your Mac. To check, open Terminal and type `which node`. If you get a path back, something like, /usr/local/bin/node, then it's installed. If you get nothing (which is likely) that means you'll need to install it. [Download and install it](http://nodejs.org/).
 
-    ![](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/servi-other-page.png)
+    2. **Install Servi** Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module globally or on a per-project basis (see the note below for more on that). Since we'll be using servi a lot, we'll install it globally. In Terminal, to install Servi globally, type:
 
-### Exporting from Servi IDE
-Now we need to get the project from the Servi IDE out to the real web. Here's how:
+        npm install servi -g
 
-1. Under the *File* menu in Servi, choose *Export*. 
-1. This will create a new file, called server-exported.js, along with the other files and directories in the project: 
-    * __server.js__ Your main javascript file, works only within Servi IDE.
-    * __public/__ The directory you created with 1 or more html files
-    * __node_modules/__ Directory created by Servi
-    * __package.json__ File created by Servi
-    * __server-exported.js__ A version of your original servi.js file, created by Servi. This one will work outside the Servi IDE.
-1. Upload **all** of these files to Digital Ocean via FTP (Cyberduck)
-1. In the command line, ssh to your server (see [[Digital Ocean Set up]] for more info) and navigate to the folder that contains *server-exported.js*. Once there, type:
+    TIP: If you get an error, you may need to try: 
+        sudo npm install servi -g
+    and enter your computer's password when prompted.
 
-    `node server-exported.js`
+    _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
 
-1. Now type your server's IP address into a browser window to see if your server is serving files. You may need to add the port number 3000 after the IP address. For example, 123.45.12.12:3000 
+### Keep it running
+The default behavior of Node is to kill the script when you quit Terminal. That's fine for short-term use, but to keep your web site up and persistent, install [Forever](https://github.com/nodejitsu/forever). You can use `npm` to install forever, just like you did with servi. In Terminal, type:
 
-#### Keep it running
-The default behavior of Node is to kill the script when you log out of ssh or quit Terminal. That's fine for short-term use, but to keep your web site up and persistent, install [Forever](https://github.com/nodejitsu/forever). Here's how: http://www.hacksparrow.com/keep-node-js-script-running-after-logging-out-from-shell.html
+    npm install forever -g
 
-Once you have forever installed, you'll run your script using `forever` instead of `node`. Forever runs the node script for you. So, instead of: 
+TIP: If you get an error, you may need to try: 
+    sudo npm install forever -g
+and enter your computer's password when prompted.
 
-    node server-exported.js
+When you're ready to use `forever`, you'll run your script using the `forever` command instead of `node`. Forever runs the node script for you. So, instead of: 
+
+    node server.js
 
 use:
 
-    forever start server-exported.js
+    forever start server.js
 
 **Translation:** Use the program `forever` --> call the `start` command --> start the script called `server-exported.js`
 
@@ -82,5 +67,7 @@ When you need to stop a script, use `stop` instead of `start`. If you're not sur
 
     forever list
 
-#### Organizing your files
-Now that you're ready to put some projects online, check out this [guide to organizing your files on the server](https://github.com/lmccart/itp-networked-media/wiki/Server-file-organization)
+More info on how the forever program works: http://www.hacksparrow.com/keep-node-js-script-running-after-logging-out-from-shell.html
+
+<!--#### Organizing your files
+Now that you're ready to put some projects online, check out this [guide to organizing your files on the server](https://github.com/lmccart/itp-networked-media/wiki/Server-file-organization)-->
