@@ -11,6 +11,10 @@ In web development, there are several different tools working in tandem to make 
 
 * __Web Browser with Development Tools__. If you don't have it already, download [Chrome](https://www.google.com/chrome/browser/desktop/). Most modern browsers have development tools built-in; they all do essentially the same thing, but they each work slightly differently. I'll be using the Chrome dev tools in class, so you may find it easiest to follow along if you also use Chrome. You are free to use Firefox or Safari or the browser of your choice, as long as you are able to use the development tools in those apps.
 
+### Accounts
+1. [GitHub](https://github.com). Even if you already have a github account, make sure you sign up for the [GitHub Student Developer Pack](https://education.github.com/pack), which you can link to your existing account if you like.
+2. [Digital Ocean](https://www.digitalocean.com/). The Git Student Developer Pack gives you a $100 credit at Digital Ocean, which is where we'll host our servers. Even if your education pack hasn't been approved yet (it may take a day or two), you can stil sign up for Digital Ocean and they'll retroactively apply the discount.
+
 ### Where Does the Code Go?
 Often in web development, you'll build something and test it by running it on your computer without putting it out on the internet at all. In this case, your computer is acting as a small-scale server. That's referred to as running something **locally**. Because a server is essentially just a program, they can live any number of places, including on your laptop where you're the only one who can access it. Of course, we're going to pretty quickly want to start putting things out to the outside world, aka TEH INTERNETZ, more formally known as a _remote server_. 
 
