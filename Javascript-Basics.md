@@ -460,48 +460,10 @@ var doSomething = function() {
 };
 ```
 
-These two definitions are the same, just written differently. In both cases what is happening is that a function is defined and assigned to a variable name of your choosing. Remember in JS, a variable can be anything - a string, a number, a boolean, etc - **but also a function**. 
-
-In the first case, this variable name is stuck after the word function, in the second, the variable is explicitly stated first, then the function is assigned. They mean the same thing, so it's helpful to get used to seeing both forms.
-
-So turning back to the method declaration, it starts to look more familiar. It's very similar to the new function definition format we just saw, but `var functionName = ` is replaced with `this.functionName = `. This is because, just like the properties, we use `this.` to say that the method belongs to the object being created.
+Within the context of an Object, a function (technically called a method when it's inside an object), can be called like so:
 
 ```javascript
-this.greet = function() {
-  console.log("Hello, I'm "+this.name);
-}
-```
-
-Calling this method of an instance looks similar to accessing properties.
-
-```javascript
-var cat0 = new Cat();
-cat0.greet(); // "Hello I'm Margot"
-
-cat0.name = "Sam";
-cat0.greet(); // "Hello I'm Sam";
-```
-
-## Using parameters
-
-You can also pass parameters into the constructor function, the same way parameters are passed into any function. The arguments are listed within the parentheses for the constructor function, separated by commas.
-
-```javascript 
-function Cat(name, age) {
-  this.name = name;
-  this.age = age;
-  this.color = "Black";
-
-  this.greet = function() {
-    console.log("Hello, I'm " + this.name);
-  }
-}
-
-var cat0 = new Cat("Joanie", 10);
-var cat1 = new Cat("Jay", 2);
-
-cat0.greet(); // "Hello, I'm Joanie"
-cat1.greet(); // "Hello, I'm Jay"
+myCat.noise();  //outputs "MEOW!!!"
 ```
 
 # Code formatting
