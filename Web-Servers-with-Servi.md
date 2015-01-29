@@ -36,8 +36,10 @@ Using the Terminal, we'll first install Node, then install Servi to run with Nod
 
     npm install servi -g
 
-TIP: If you get an error, you may need to try: 
+TIP: If you get an error, you may need to try:
+ 
     sudo npm install servi -g
+
 and enter your computer's password when prompted.
 
 _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
@@ -48,7 +50,9 @@ The default behavior of Node is to kill the script when you quit Terminal. That'
     npm install forever -g
 
 TIP: If you get an error, you may need to try: 
+
     sudo npm install forever -g
+
 and enter your computer's password when prompted.
 
 When you're ready to use `forever`, you'll run your script using the `forever` command instead of `node`. Forever runs the node script for you. So, instead of: 
@@ -59,7 +63,7 @@ use:
 
     forever start server.js
 
-**Translation:** Use the program `forever` --> call the `start` command --> start the script called `server-exported.js`
+**Translation:** Use the program `forever` --> call the `start` command --> start the script called `server.js`
 
 When you need to stop a script, use `stop` instead of `start`. If you're not sure if forever is running any scripts, you can ask for a list of currently running scripts:
 
