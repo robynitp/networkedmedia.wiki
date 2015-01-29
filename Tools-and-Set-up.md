@@ -11,12 +11,15 @@ In web development, there are several different tools working in tandem to make 
 
 * __Web Browser with Development Tools__. If you don't have it already, download [Chrome](https://www.google.com/chrome/browser/desktop/). Most modern browsers have development tools built-in; they all do essentially the same thing, but they each work slightly differently. I'll be using the Chrome dev tools in class, so you may find it easiest to follow along if you also use Chrome. You are free to use Firefox or Safari or the browser of your choice, as long as you are able to use the development tools in those apps.
 
-<!--### Local vs. Remote
-We'll be using the Digital Ocean service to host our servers. We'll also be running and testing things directly on our laptops. 
+### Where Does the Code Go?
+Often in web development, you'll build something and test it by running it on your computer without putting it out on the internet at all. In this case, your computer is acting as a small-scale server. That's referred to as running something **locally**. Because a server is essentially just a program, they can live any number of places, including on your laptop where you're the only one who can access it. Of course, we're going to pretty quickly want to start putting things out to the outside world, aka TEH INTERNETZ, more formally known as a _remote server_. 
 
-Often in web development, you'll build something and run it on your computer without putting it out on the internet at all. In this case, your computer is acting as a small-scale server. That's referred to as running something _locally_. In other words, it's on the machine in front of you but not available to the outside world. We're going to start with running servers _locally_, but by week 2, we'll upload them to the outside world, aka TEH INTERNETZ, more formally known as a _remote server_. 
+It's common that your workflow will consist of testing and running **locally** (on your computer), and then uploading and deploying **remotely** (to your Digital Ocean account). 
 
-It's common that your workflow will consist of testing and running **locally**, and then uploading and deploying **remotely**.-->
+We get into the nuts and bolts of how this happens soon.
+
+
+
 
 
 
