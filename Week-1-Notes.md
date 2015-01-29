@@ -31,7 +31,7 @@ http://proquestcombo.safaribooksonline.com/book/web-development/http/1565925092/
 1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
 
 ## Get Your Accounts in Order 
-Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial.
+Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial. You should also have a github account, as covered in [[Tools and Set-up]].
 
 ## Example Code
 See the github repository for [this week's example code](https://github.com/robynitp/networkedmedia/tree/master/week1)
