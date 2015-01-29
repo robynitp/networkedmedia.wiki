@@ -67,7 +67,7 @@ _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- 
 
 4. To run your program, type:
   ```
-  $ node server.js
+   node server.js
   ```
 
 5. You should see the Terminal print `Server has started on port 8080`. If you visit `http://localhost:8080` in your browser, you should see the page says "Hello World". To stop your program running, hold down CTRL while you press X, followed by C.
