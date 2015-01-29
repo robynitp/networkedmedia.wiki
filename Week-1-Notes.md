@@ -29,4 +29,6 @@ http://proquestcombo.safaribooksonline.com/book/web-development/http/1565925092/
 ## Get Your Accounts in Order 
 Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial.
 
-
+## Administrative Errata
+1. Add the URL to your blog for this class to the [[Class Blogs]] page in this wiki.
+1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
