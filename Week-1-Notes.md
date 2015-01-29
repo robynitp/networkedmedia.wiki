@@ -9,8 +9,6 @@ Before we touch HTML, CSS, or anything that makes a web site look pretty, we're 
 
 ## Javascript Basics
 1. Read [[Javascript-Basics]]
-<!--1. gist - examples of create an object. call method, prop, function, etc
-   also: example of callbacks, just enough to prep for routing in servi-->
 
 
 ## HTTP Basics
