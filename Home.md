@@ -53,87 +53,45 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 * What is "networked media"?
 * Client-Server and HTTP
-* Introduction to HTML and CSS
+* Building simple servers: Introducing client-side Javascript with Node and Servi
 
 **Details:** [[Week 1 Notes]]
 
 **Assignment**
 
-1. Add the URL to your blog for this class to the [[Class Blogs]] page in this wiki.
-1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
-1. Write a short response to the reading on your blog.
-     * [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945 
-1. Make some hypertext art. Create a basic web server with Servi, following the instructions in the notes, and publish some HTML and CSS. You can be as practical or as silly as you like; playfulness is encouraged. Make a blog post that briefly describes and links to your work. 
+This week's assignment involves a lot of piecemeal set-up tasks. Please see [[Week 1 Notes]], where they are described in detailed.
 
-    *What's hypertext art?* Check out this [networked art inspiration](https://github.com/lmccart/itp-networked-media/wiki/Networked-inspiration)
-1. Link to your assignment blog post(s) to on the [[Homework Week 1]] page.
 
-### Week 2: Beginning Javascript
-* HTML and CSS continued
-* Programming in JavaScript 
-* JavaScript Basics with p5.js
+### Week 2: The front end 
+* HTML and CSS 
+* Programming in JavaScript -- front end vs. back end
 
-**Details:** [[Week 2 Notes]] -- read and follow the steps
-
-**Assignment**
-
-1. Read and write a short blog response to [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf), Tim Berners-Lee, 2010
-1. Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. You might start with a Processing sketch you've made in ICM and convert it to run in p5.js. Put your p5 project online and link to it from your blog
 
 ### Week 3: HTML meets Javascript: the DOM
 * Manipulating the Document Object Model with Javascript
-* The P5 DOM library
+* Using P5.js and P5 DOM
 * JavaScript Events
 
-**Details:** [[Week 3 Notes]]
 
-**Assignment**
-
-1. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), by Jer Thorpe. For further context, take a look at some of the art projects that use APIs at Google's [Dev Art](https://devart.withgoogle.com/). Write a blog post that discusses Thorpe's piece _and/or_ one or more DevArt projects _and/or_ other projects you know about that make use of APIs.
-1. Create an HTML/CSS page that can be manipulated with Javascript. Make it interactive, animated, or otherwise responsive to the user using event listeners and DOM manipulation. You can create it with or without p5.js and p5.dom.js. You are welcome to incorporate other javascript libraries as well.
 
 ### Week 4: Consuming Data
 * Web Services, APIs: AJAX and JSON
 
-**Details:** [[Week 4 Notes]]
 
-**Assignment**
-
-1. Read [The Web We Lost ](http://dashes.com/anil/2012/12/the-web-we-lost.html)and [Rebuilding the Web We Lost](http://dashes.com/anil/2012/12/rebuilding-the-web-we-lost.html) by Anil Dash. Write a brief response on your blog. \(There's also a [video version](http://dashes.com/anil/2012/12/the-web-we-lost.html) if you prefer\)  
-1. Publish some JSON data online that your classmates can access. It can be anything: a list of classic movies, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use http://www.jsoneditoronline.org/ to validate your JSON. Link your JSON document from your blog.
-1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram, and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
-  
-
-### Week 5: Server-side Javascript
-* Server Side Javascript
-* Writing basic HTTP servers with Servi and Node.js
-* HTML Forms
-
-**Details:** [[Week 5 Notes]]
-
-**Assignment**
-
-1. Create a server in Servi to manage a simple web site. 
-
-   The focus of this assignment is process over product. You will build out the site using an iterative process, starting small and adding new features to your project as you go. Instead of turning in a URL to a live server, as we've done in previous assignments, you'll turn in a link to a gist project containing 3 files. 
-
-   To complete this assignment, go to the following gist and follow the instructions there: https://gist.github.com/robynitp/4b3dd24b348c32fb1423
-
-1. Write a blog post that explores ideas for projects that incorporate the technologies we've been using in this class. Start by thinking big: what could you imagine building on the web, regardless of practical considerations like time and skills? Then **propose a final project for this class**. Discuss the process you'll follow to complete the project: what technologies will you use? What will you need to figure out how to do that you don't currently know how to do? What steps are involved in making the project work?  
+### Week 5: More Server-side Javascript
+* Responding to user interaction via HTTP
+* GET, POST, and Forms
+* Accepting uploads
 
 
 ### Week 6: Server-side Data Storage
 * Servi database
-* Query Strings, GET vs. POST
+* Data storage options
 * Project proposals
 
-**Assignment**
-
-1. Prepare a final project presentation (informal) for next week's class period. [Sign up for a time slot](https://github.com/robynitp/networkedmedia/wiki/Final-Project-Presentations)
-1. Document your final project on your blog. Start with the idea, include some visual documentation (screenshots/video), describe how you feel about the project and where you want to go with it next. Link to the live version.
 
 ### Week 7: Presentations
-Make sure all your assignments for this course are in order. See the [[Assignment Checklist]] for reference.
+
 
 ##Resources
 
