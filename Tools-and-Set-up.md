@@ -1,5 +1,3 @@
-#Tools and Set up#
-
 In web development, there are several different tools working in tandem to make things run. The pieces can seem overwhelming at first, but let's take it step by step.
 
 ### Applications
