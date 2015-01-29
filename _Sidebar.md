@@ -8,6 +8,8 @@
 
 *Week 1*
 * [[Week 1 Notes]]
+* [[Tools and Set-up]]
+* [[Web Servers with Servi]]
 
 *Week 2*
 
