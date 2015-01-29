@@ -1,11 +1,11 @@
 # Comm Lab Networked Media Syllabus
-Fall 2014
+Spring 2015
 
-Monday 3:20 - 5:50pm, Oct. 27 - Dec. 8 (7 weeks)
+Thursday 6:30 - 9pm, Jan. 29 - Mar. 12 (7 weeks)
 
 Instructor: Robyn Overstreet, robynover at gmail
 
-Office Hours: Tuesdays 12:30 - 2:30pm or by appointment. [Sign up for Office Hours](https://www.google.com/calendar/selfsched?sstoken=UUZlS25Jb1FWMUQzfGRlZmF1bHR8Mzc0YTU1MmZkM2EwNzBiNjNiYjM3YmU5NGZjNDk3NGQ) or email me to schedule a different time.
+Office Hours: Tuesdays 12:30 - 2:30pm or by appointment.
 
 Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
 
@@ -77,10 +77,13 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 * Using P5.js and P5 DOM
 * JavaScript Events
 
+**Assignment TBA**
 
 
 ### Week 4: Consuming Data
 * Web Services, APIs: AJAX and JSON
+
+**Assignment TBA**
 
 
 ### Week 5: More Server-side Javascript
@@ -88,11 +91,18 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 * GET, POST, and Forms
 * Accepting uploads
 
+**Assignment TBA**
+
 
 ### Week 6: Server-side Data Storage
 * Servi database
 * Data storage options
 * Project proposals
+
+**Assignment**
+
+* Work on Projects
+* Additional topics as time and interest allow
 
 
 ### Week 7: Presentations
