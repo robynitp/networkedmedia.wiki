@@ -30,19 +30,19 @@ This is barely scratching the surface of what you can do with unix commands. We'
 # Installing Node and Servi
 Using the Terminal, we'll first install Node, then install Servi to run with Node.
 
-    1. **Install Node.** There's a chance you may already have Node installed on your Mac. To check, open Terminal and type `which node`. If you get a path back, something like, /usr/local/bin/node, then it's installed. If you get nothing (which is likely) that means you'll need to install it. [Download and install it](http://nodejs.org/).
+1. **Install Node.** There's a chance you may already have Node installed on your Mac. To check, open Terminal and type `which node`. If you get a path back, something like, /usr/local/bin/node, then it's installed. If you get nothing (which is likely) that means you'll need to install it. [Download and install it](http://nodejs.org/).
 
-    2. **Install Servi** Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module globally or on a per-project basis (see the note below for more on that). Since we'll be using servi a lot, we'll install it globally. In Terminal, to install Servi globally, type:
+2. **Install Servi** Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module globally or on a per-project basis (see the note below for more on that). Since we'll be using servi a lot, we'll install it globally. In Terminal, to install Servi globally, type:
 
-        npm install servi -g
+    npm install servi -g
 
-    TIP: If you get an error, you may need to try: 
-        sudo npm install servi -g
-    and enter your computer's password when prompted.
+TIP: If you get an error, you may need to try: 
+    sudo npm install servi -g
+and enter your computer's password when prompted.
 
-    _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
+_Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
 
-### Keep it running
+## Keep it running
 The default behavior of Node is to kill the script when you quit Terminal. That's fine for short-term use, but to keep your web site up and persistent, install [Forever](https://github.com/nodejitsu/forever). You can use `npm` to install forever, just like you did with servi. In Terminal, type:
 
     npm install forever -g
