@@ -2,7 +2,7 @@ _This text is adapted from the [Javascript Basics](https://github.com/lmccart/p5
 
 JavaScript is a scripting language that is typically used on web pages where it runs client-side (within the web browser). It is a general purpose language with a lot of built-in functionality for interacting with elements on a webpage and responding to actions initiated by the user.
 
-In the past few years, a version of Javascript has been developed that can run on the server side. The forerunner in this movement to server-side javascript has been a technology called Node.js.
+In the past few years, a version of Javascript has been developed that can run on the server side. The frontrunner in this movement to server-side javascript so far has been a technology called [Node.js](http://en.wikipedia.org/wiki/Node.js).
 
 Although the JavaScript has "Java" in it's name, it isn't related other than by the fact that it looks something like Java. JavaScript's official name is ECMAScript (ECMA is the European Computer Manufacturers Association, a standards body). It was initially created by Netscape Communications. ([Wikipedia: JavaScript](http://en.wikipedia.org/wiki/JavaScript))
 
