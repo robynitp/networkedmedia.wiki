@@ -3,6 +3,10 @@ Before we touch HTML, CSS, or anything that makes a web site look pretty, we're 
 ## The Tools You'll Need
 1. Review and install the required applications in [[Tools and Set-up]] 
 
+## Administrativa
+1. Add the URL to your blog for this class to the [[Class Blogs]] page in this wiki.
+1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
+
 ## Running a Local Server with Node and Servi
 1. Go through the tutorial in [[Web Servers with Servi]] to install Node and Servi and run your first "Hello World" script to confirm that it's working.
 2. Complete the Servi exercises in this gist: https://gist.github.com/robynitp/8ff26f583924220975e5 and turn in your finished version following the instructions there.
@@ -27,6 +31,4 @@ http://proquestcombo.safaribooksonline.com/book/web-development/http/1565925092/
 ## Get Your Accounts in Order 
 Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial.
 
-## Administrativa
-1. Add the URL to your blog for this class to the [[Class Blogs]] page in this wiki.
-1. Join the Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
+
