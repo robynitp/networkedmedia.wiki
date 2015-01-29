@@ -12,8 +12,6 @@ ITP student Sam Lavigne and faculty member Shawn Van Every developed [Servi.js](
 
 ## Setting it all up
 
-### Getting to Know Terminal
-
 #Terminal
 To work with Servi, you are first going to want to become familiar with using the "command line". The terminal provides "shell" access to your computer.  You can browse directories and execute applications via text-based commands. In Mac OS X or Linux, you can access the command line using a program called Terminal. In Windows, you will need to install your own command line program like [Cywin](https://cygwin.com/install.html), then [install ssh](http://www.youtube.com/watch?v=CwYSvvGaiWU) on it.
  
@@ -29,7 +27,7 @@ The blinking cursor is the "prompt", where you can execute a command.  Here is a
 
 This is barely scratching the surface of what you can do with unix commands. We'll be using the command line regularly in this class, but nothing too fancy. Familiarize yourself, though, with some of the [basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands).
 
-## Installing Node and Servi
+# Installing Node and Servi
 Using the Terminal, we'll first install Node, then install Servi to run with Node.
 
     1. **Install Node.** There's a chance you may already have Node installed on your Mac. To check, open Terminal and type `which node`. If you get a path back, something like, /usr/local/bin/node, then it's installed. If you get nothing (which is likely) that means you'll need to install it. [Download and install it](http://nodejs.org/).
