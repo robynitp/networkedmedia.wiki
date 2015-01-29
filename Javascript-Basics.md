@@ -1,4 +1,4 @@
-_This text is taken from the [p5.js documentation](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) and modified to cover either client-side or server-side javascript_
+_This text is adapted from the [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) by Lauren McCarthy and the p5.js team._
 
 JavaScript is a scripting language that is typically used on web pages where it runs client-side (within the web browser). It is a general purpose language with a lot of built-in functionality for interacting with elements on a webpage and responding to actions initiated by the user.
 
@@ -391,95 +391,60 @@ index = array.indexOf(2, -3); // 0
 
 # Objects
 
-JavaScript doesn't have a "class" statement like Java, instead it just uses functions as classes. Defining a class is as easy as defining a function.
+Objects in Javascript can get rather complex -- there are many different ways they can be used. To start, let's look at them as a data structure, like a more sophisticated version of an array.
+
+Like an array, an object can hold multiple pieces of data, but whereas an array uses index numbers to identify the the pieces of data, an object can use strings as names, called properties. 
+
+An object is often indicated by curly brackets. An empty object assigned to a variable would look like:
 
 ```javascript
-function Cat() {
-
-}
+var myCat = {};
 ```
 
-The code above creates a constructor function for a Cat object. It is a very simple object with no properties or methods.
-
-## Creating a new instance
-
-To create a new instance of an object using a constructor, you write "new" followed by the name of the class and a set of parentheses.
+An object with some properties would look like:
 
 ```javascript
-var cat0 = new Cat();
+var myCat = {
+   name: 'Hildegarde',
+   age: 10,
+   color: 'black'
+};
 ```
 
-If you were to log this object to the console you will notice that it prints an empty set of curly braces.
+You can then add or change properties of the object once it is defined:
 
 ```javascript
-console.log(cat0); // Cat {}
+myCat.mood = 'grumpy';
+myCat.age = 11;
 ```
 
- That is really all this object is, and you could have created the same thing by writing:
-
+You can also access the properties, if for instance you wanted to display the name in the console:
 ```javascript
-var cat0 = {};
+console.log(myCat.name);
 ```
 
-However, creating the constructor function is useful when you want to make more than one instance of the object, especially if you have set properties or methods for the object.
-
+Using console.log, you can also see the whole object at once:
 ```javascript
-var cat0 = {};
-var cat1 = {};
-var cat2 = {};
+console.log(myCat); // outputs {name: "Hildegarde", age: 11, color: "black", mood: "grumpy"}
 ```
 
-## Adding properties
-
-Properties are variables within the object. They can be set in the constructor by including a line in the form `this.propertyName = propertyValue;`. Within an object constructor function, there is a special variable "this" that always refers to the new instance that is being created. So when the function includes `this.propertyName = propertyValue;` it is saying that all new instances will be automatically assigned the given properties and values upon instantiation.
-
-```javascript
-function Cat() {
-  this.name = "Margot";
-  this.age = 8;
-  this.color = "Black";
-}
-```
-
-If you create and log a Cat object now you will notice that the new instance now has properties, rather than just empty curly braces.
-
-```javascript
-var cat0 = new Cat();
-console.log(cat0); // Cat {name: "Margot", age: 8, color: "Black"}
-}
-```
-
-You can access and modify these properties directly by using a dot along with the property name:
-
-```javascript
-console.log(cat0.name);  // "Margot"
-cat0.name = "Sam";       // change name to Sam
-console.log(cat0.name);  // "Sam"
-
-cat0.age++;              // increment age by 1
-console.log(cat0.age);   // 9
-
-console.log(cat0.color); // "Black"
-```
 
 ## Adding methods
 
 While properties are like variables within an object, methods are like functions within an object. They are set and accessed in much the same way.
 
 ```javascript
-function Cat() {
-  // set some properties
-  this.name = "Margot";
-  this.age = 8;
-  this.color = "Black";
-
-  // set some methods
-  this.greet = function() {
-    console.log("Hello, I'm "+this.name);
-  }
+var myCat = {
+   name: 'Hildegarde',
+   age: 10,
+   color: 'black',
+   noise: function(){
+      console.log("MEOW!!!");
+   }
+};
 ```
 
-The constructor function above sets some properties of Cat, then it adds one method, "greet". This line looks kind of like a function definition, but is a slightly different format. With a normal function, you may be used to something like this:
+Notice that instead of a number or string, the property `noise` is a **function**. It looks a lot like a regular function definition you may be used to seeing. Something like:
 
 ```javascript
 function doSomething() {
@@ -487,7 +452,7 @@ function doSomething() {
 }
 ```
 
-However, it's important to know that the above function could be rewritten like this:
+However, it's important to know that in general (whether within an object or not) a function can also be assigned to a variable. So the function above could be rewritten like this:
 
 ```javascript
 var doSomething = function() {
