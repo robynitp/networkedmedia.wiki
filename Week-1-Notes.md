@@ -26,4 +26,7 @@ In Chapter 1, read:
 Available online via the NYU Library website. Log in with your NetID.
 http://proquestcombo.safaribooksonline.com/book/web-development/http/1565925092/idot-http-the-web-foundation/httptdg-chp-1 (If the direct link doesn't work, go to the Articles and Databases tab on the library website, and find the link for the "Safari Books" database.)
 
+## Get Your Accounts in Order 
+Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial.
+
 
