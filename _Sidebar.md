@@ -10,6 +10,7 @@
 * [[Week 1 Notes]]
 * [[Tools and Set-up]]
 * [[Web Servers with Servi]]
+* [[Javascript Basics]]
 
 *Week 2*
 
