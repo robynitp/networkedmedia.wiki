@@ -66,6 +66,11 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 * HTML and CSS 
 * Programming in JavaScript -- front end vs. back end
 
+**Assignment**
+
+* Build a simple website using HTML and CSS and host it on your Digital Ocean account using Node and Servi
+* Reading TBA
+
 
 ### Week 3: HTML meets Javascript: the DOM
 * Manipulating the Document Object Model with Javascript
