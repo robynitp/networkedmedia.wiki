@@ -2,3 +2,28 @@
 
 *If you'd prefer to be contacted via an email other than your NYU email, please add it here also, or send it to me at robynover-at-gmail.*
 
+Ainsley O'Connell 
+
+Ashley Cortez 
+
+Caroline Chiu 
+
+Constantine Koumoussis 
+
+Hochien Shih 
+
+Jaclyn Wickham 
+
+Jie Ding 
+
+Julian K Hyde 
+
+Pierre Depaz 
+
+Sisa B. Holguín 
+
+Tanya Campbell 
+
+Yang Xu 
+
+Yiwei Tian 
