@@ -33,4 +33,6 @@ http://proquestcombo.safaribooksonline.com/book/web-development/http/1565925092/
 ## Get Your Accounts in Order 
 Next week, we'll start using Digital Ocean to host our servers. Make sure you sign up for an account and create a droplet as described in the [[Digital Ocean Set-up]] tutorial.
 
+## Example Code
+See the github repository for [this week's example code](https://github.com/robynitp/networkedmedia/tree/master/week1)
 
