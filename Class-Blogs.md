@@ -4,7 +4,7 @@
 
 Ainsley O'Connell 
 
-Ashley Cortez 
+Ashley Cortez: [AshleyAplomb](http://www.ashleyaplomb.com/category/netmedia/)
 
 Caroline Chiu 
 
