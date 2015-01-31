@@ -5,7 +5,7 @@ Thursday 6:30 - 9pm, Jan. 29 - Mar. 12 (7 weeks)
 
 Instructor: Robyn Overstreet, robynover at gmail
 
-Office Hours: Tuesdays 12:30 - 2:30pm or by appointment.
+Office Hours: Tuesdays 12:30 - 2:30pm. Sign up for appointment slots: https://www.google.com/calendar/selfsched?sstoken=UUZlS25Jb1FWMUQzfGRlZmF1bHR8Mzc0YTU1MmZkM2EwNzBiNjNiYjM3YmU5NGZjNDk3NGQ or email me if you'd like to schedule a different time.
 
 Google Group: https://groups.google.com/a/itp.nyu.edu/forum/#!forum/networkedmedia
 
