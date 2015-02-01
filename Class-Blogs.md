@@ -18,7 +18,7 @@ Jaclyn Wickham
 
 Jie Ding 
 
-Julian K Hyde 
+Julian K Hyde [blog](http://itp-thejhyde.tumblr.com/)
 
 Pierre Depaz 
 
