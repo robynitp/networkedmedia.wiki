@@ -8,6 +8,8 @@ Ashley Cortez: [AshleyAplomb](http://www.ashleyaplomb.com/category/netmedia/)
 
 Caroline Chiu 
 
+Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
+
 Constantine Koumoussis 
 
 Hochien Shih 
