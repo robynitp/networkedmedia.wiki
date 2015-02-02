@@ -14,6 +14,7 @@
 * [[Using Servi.js]]
 
 *Week 2*
+* [[Week 2 Notes]]
 * [[Intro to HTML]]
 * [[Intro to CSS]]
 
