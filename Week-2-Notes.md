@@ -21,6 +21,6 @@ TIP: It's a good idea to put at least one html file in your public directory so 
 
 ![cyberduck with files](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_2files.png)
 
-<!-- - digital ocean
+<!-- - install servi
 
 - using forever program -->
