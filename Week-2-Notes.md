@@ -5,3 +5,7 @@ The only thing we'll need our server to do this week is serve static files. In S
 serveFiles("nameOfFolder");
 ```
 Where _"nameOfFolder"_ is a folder where you'll store the HTML, CSS, and images you want to serve. For a step by step example, see the [code sample in the repo](https://github.com/robynitp/networkedmedia/tree/master/week2/01-servi/serve-files-from-directory).
+
+<!-- - digital ocean
+
+- using forever program -->
