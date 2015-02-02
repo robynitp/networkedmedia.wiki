@@ -12,14 +12,15 @@ Another difference this week is we're actually going to put our stuff on the web
 
 As you'll see in the Digital Ocean tutorial, there are two ways to connect to your server: (1) The command line (aka Terminal, aka `ssh`) and (2) FTP, using Cyberduck or a similar program. You'll use the command-line when you need to run code on the server side, such as we did locally in Terminal last week, with `node server.js` to start the server. When you want to put files on your Digital Ocean server, you'll use FTP, which as you probably remember stands for _**File Transfer** Protocol_ -- this is the program you use when you want to _transfer_ a _file_ from your computer to a remote location or vice versa. Cyberduck is an FTP program the way Outlook is an email program -- it's one of many available programs that let you connect to a certain protocol.
 
-#### FTP with Cyberduck
+#### FTP
 We'll use Cyberduck to upload both our server-side node (Javascript) files and the files that will be served to the browser, which will be HTML, CSS, and possibly some images. In future weeks, we'll write Javascript for the client side as well.  
 
-On your home directory on digital ocean, you will start with one node file, likely called `server.js` (though you can call it anything) and one directory to store your HTML & CSS files, likely called `public` (again, the naming is up to you). Once those two things are in place, log in to your Digital Ocean server with Terminal and start the server with the command `node server.js`. Make sure you are in the directory that contains the server.js file when you run the command. (Again, refer to [[Digital Ocean Set-up]] for how to log in with Terminal.)
-
-TIP: It's a good idea to put at least one html file in your public directory so you can test. To make things easy, call it `index.html`.
+On your home directory on digital ocean, you will start with one node file, likely called `server.js` (though you can call it anything) and one directory to store your HTML & CSS files, likely called `public` (again, the naming is up to you). It's a good idea to put at least one html file in your public directory so you can test. To make things easy, call it `index.html`.
 
 ![cyberduck with files](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_2files.png)
+
+#### Terminal (ssh)
+Once those two things are in place, log in to your Digital Ocean server with Terminal and start the server with the command `node server.js`. Make sure you are in the directory that contains the server.js file when you run the command. (Again, refer to [[Digital Ocean Set-up]] for how to log in with Terminal.)
 
 <!-- - install servi
 
