@@ -366,6 +366,9 @@ horizontal navigation bar.
 
   [boxModel]: http://itp.robynoverstreet.com/wp-content/uploads/2014/06/boxModel.png
 
+####But wait! A new way to display!####
+There's a newer display type that can save you some trouble with floating elements (covered in the next section). It's called an **inline-block**. Read [this nice, succinct tutorial about it](http://learnlayout.com/inline-block.html) to learn more.
+
 Floating
 --------
 
