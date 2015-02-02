@@ -19,7 +19,7 @@ On your home directory on digital ocean, you will start with one node file, like
 
 TIP: It's a good idea to put at least one html file in your public directory so you can test. To make things easy, call it `index.html`.
 
-(image here)
+![cyberduck with files](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_2files.png)
 
 <!-- - digital ocean
 
