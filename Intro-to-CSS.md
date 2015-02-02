@@ -100,6 +100,8 @@ choice of a few properties: *solid, dotted, dashed, double*, and a few
 others. The color value works as in the rest of CSS, and can be in
 hexadecimal or RGB.
 
+To learn more about properties, see [this guide](http://www.w3schools.com/cssref/default.asp).
+
 Set-up: adding CSS to HTML
 --------------------------
 
