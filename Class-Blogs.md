@@ -24,7 +24,7 @@ Pierre Depaz
 
 Sisa B. Holguín 
 
-Tanya Campbell 
+Tanya Campbell http://www.tanyacampbell.org/category/comm-lab-networked-media
 
 Yang Xu 
 
