@@ -4,8 +4,8 @@ Before we touch HTML, CSS, or anything that makes a web site look pretty, we're 
 1. Review and install the required applications in [[Tools and Set-up]] 
 
 ## Running a Local Server with Node and Servi
-1. Go through the tutorial in [[Web Servers with Servi]] to install Node and Servi and run your first "Hello World" script to confirm that it's working.
-2. **Complete the Servi exercises** in this gist: https://gist.github.com/robynitp/8ff26f583924220975e5 and turn in your finished version following the instructions there.
+1. Go through the tutorial in [[Web Servers with Servi]] to install Node and Servi and run your first "Hello World" script to confirm that it's working. 
+2. **Complete the Servi exercises** in this gist: https://gist.github.com/robynitp/8ff26f583924220975e5 and turn in your finished version following the instructions there. Refer to [[Using Servi.js]] for documentation on how Servi works.
 
 ## Javascript Basics
 1. Read [[Javascript Basics]] Refer to this as you work on the Servi exercises.
