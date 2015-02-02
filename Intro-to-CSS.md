@@ -78,7 +78,7 @@ value is represented here as a hexadecimal color code.
 
 Colors in CSS can be expressed in hexadecimal (as in **\#ff3366**) or
 RGB (as in **rgb(255,51,102**) ) values. To find hexadecimal and RGB
-values for color, see this [color picker][].
+values for color, see this [color picker](http://www.w3schools.com/tags/ref_colorpicker.asp).
 
 Colors can be applied to many different properties. Here’s an example of
 tags with background and border colors:
