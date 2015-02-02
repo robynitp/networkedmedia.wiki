@@ -11,6 +11,7 @@
 * [[Tools and Set-up]]
 * [[Web Servers with Servi]]
 * [[Javascript Basics]]
+* [[Using Servi.js]]
 
 *Week 2*
 
