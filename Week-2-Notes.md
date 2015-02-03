@@ -1,4 +1,4 @@
-Now that we have a sense of how a basic server works, we're going to work on the files we serve. We won't be doing much in Node and Servi; we're going to turn our attention to HTML and CSS.
+Now that we have a sense of how a basic server works, we're going to work on the files we serve. We won't be doing much in Node and Servi; we're going to turn our attention to [[HTML | Intro to HTML]] and [[CSS | Intro to CSS]].
 
 ### The Server Side ###
 The only thing we'll need our server to do this week is serve static files. In Servi, that's basically one line of code:
