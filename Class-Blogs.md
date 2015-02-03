@@ -20,7 +20,7 @@ Jie Ding
 
 Julian K Hyde [blog](http://itp-thejhyde.tumblr.com/)
 
-Pierre Depaz 
+Pierre Depaz  [blog](http://networked-pierre.tumblr.com/)
 
 Sisa B. Holguín 
 
