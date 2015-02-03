@@ -70,7 +70,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
 **Assignment**
 
-1. Build a simple website using HTML and CSS and host it on your Digital Ocean account using Node and Servi
+1. Build a 1 - 2 page (min) website using HTML and CSS and host it on your Digital Ocean account using Node and Servi
 2. **Technical Reading/Tutorials**
 
  1. Read [[Intro to HTML]] and [[Intro to CSS]] on this wiki.
