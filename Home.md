@@ -70,7 +70,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
 **Assignment**
 
-1. Build a 1 - 2 page (min) website using HTML and CSS and host it on your Digital Ocean account using Node and Servi. Because we don't delve deeply into HTML and CSS in this class, take the opportunity to experiment with simplicity. Use the constraints of a limited technical vocabulary to create something unusual, unexpected, or contemplative. Your site can be as abstract and experimental as you like; you are also welcome to create a more standard "normal" site. The only technical requirements is that it must contain at least one link, at least one image, and at least one [CSS selector](http://www.w3schools.com/css/css_selectors.asp).
+1. **Production.** Build a 1 - 2 page (min) website using HTML and CSS and host it on your Digital Ocean account using Node and Servi. Because we don't delve deeply into HTML and CSS in this class, take the opportunity to experiment with simplicity. Use the constraints of a limited technical vocabulary to create something unusual, unexpected, or contemplative. Your site can be as abstract and experimental as you like; you are also welcome to create a more standard "normal" site. The only technical requirements is that it must contain at least one link, at least one image, and at least one [CSS selector](http://www.w3schools.com/css/css_selectors.asp).
 2. **Technical Reading/Tutorials**
 
  1. Read [[Intro to HTML]] and [[Intro to CSS]] on this wiki.
@@ -82,6 +82,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
  3. If the lynda courses don't suit you, there are many other tutorials on the web available. For a general reference, see [HTML Documentation at Mozilla Developers Network](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference), as well as their [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS).
 
+3. **Reading.** Write a short response on your blog to [As We May Think](http://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), Vannevar Bush, 1945
 
 ### Week 3: HTML meets Javascript: the DOM
 * Manipulating the Document Object Model with Javascript
