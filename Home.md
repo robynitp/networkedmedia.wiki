@@ -64,7 +64,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
 ### Week 2: The front end 
 * HTML and CSS 
-* Programming in JavaScript -- front end vs. back end
+* Using Node to serve static HTML, CSS, and images
 
 **Assignment**
 
