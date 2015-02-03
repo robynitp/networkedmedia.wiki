@@ -74,7 +74,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 2. **Technical Reading/Tutorials**
 
  1. Read [[Intro to HTML]] and [[Intro to CSS]] on this wiki.
- 2. Access the Lynda.com training courses in HTML and CSS via the NYU Library. Based on your existing knowledge of HTML & CSS, you can decide where to jump in. You don't have to go through the entire courses, but use them to orient yourself. Log-in with your NYU netid through http://www.nyu.edu/lynda and it will take you to lynda.com. See the following courses:
+ 2. Access the Lynda.com training courses in HTML and CSS via the NYU Library. Based on your existing knowledge of HTML & CSS, you can decide which sections to follow. You don't have to go through the entire courses, but use them to orient yourself as needed. Log-in with your NYU netid through http://www.nyu.edu/lynda and it will take you to lynda.com. See the following courses:
 
     * http://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html
 
