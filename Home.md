@@ -70,7 +70,7 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
 **Assignment**
 
-1. Build a 1 - 2 page (min) website using HTML and CSS and host it on your Digital Ocean account using Node and Servi
+1. Build a 1 - 2 page (min) website using HTML and CSS and host it on your Digital Ocean account using Node and Servi. Because we don't delve deeply into HTML and CSS in this class, take the opportunity to experiment with simplicity. Use the constraints of a limited technical vocabulary to create something unusual, unexpected, or contemplative. Your site can be as abstract and experimental as you like; you are also welcome to create a more standard "normal" site. The only technical requirements is that it must contain at least one link, at least one image, and at least one [CSS selector](http://www.w3schools.com/css/css_selectors.asp).
 2. **Technical Reading/Tutorials**
 
  1. Read [[Intro to HTML]] and [[Intro to CSS]] on this wiki.
