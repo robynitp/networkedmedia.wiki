@@ -1,6 +1,6 @@
 **[[Syllabus | Home]]**
 
-**[Schedule](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule)**
+**[Schedule & Assignments](https://github.com/robynitp/networkedmedia/wiki#weekly-schedule)**
 
 **[Resources](https://github.com/robynitp/networkedmedia/wiki#resources)**
 
