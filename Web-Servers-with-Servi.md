@@ -42,6 +42,10 @@ and enter your computer's password when prompted.
 
 _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. It's much easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
 
+**IMPORTANT** If you attempt to install globally, and node still can't find servi, you may need to tell node explicitly where to find the global modules. In both Mac OSX and on the Digital Ocean server, they are likely located in `/usr/local/lib/node_modules`. Therefore, enter the following in the command line, to set the path to your node modules:
+
+`export NODE_PATH = /usr/local/lib/node_modules`
+
 # Prove it works
 ### Hello World.
 1. Create a new folder for your project. Use Terminal to navigate to the folder.
