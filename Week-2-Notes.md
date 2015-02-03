@@ -36,3 +36,5 @@ Then type:
 
 Now you're ready to start the server. Make sure you are in the directory that contains the server.js file, then type the command `node server.js`. You should see a message like, "Server has started on port 3000".
 
+### Staying Alive
+The default behavior of Node is to kill the script when you quit Terminal or log off of your remote server. To keep the server up and running, you can use a program called **forever**. Refer to the [Servi Set-up instructions for how to use forever](https://github.com/robynitp/networkedmedia/wiki/Web-Servers-with-Servi#keep-it-running-optional-for-now). 
