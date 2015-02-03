@@ -2,7 +2,7 @@
 
 *If you'd prefer to be contacted via an email other than your NYU email, please add it here also, or send it to me at robynover-at-gmail.*
 
-Ainsley O'Connell 
+Ainsley O'Connell [Documenting ITP] (http://www.ainsleyoc.com/category/netmedia/)
 
 Ashley Cortez: [AshleyAplomb](http://www.ashleyaplomb.com/category/netmedia/)
 
