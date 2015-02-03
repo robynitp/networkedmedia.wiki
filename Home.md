@@ -66,6 +66,8 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 * HTML and CSS 
 * Using Node to serve static HTML, CSS, and images
 
+**Details:** [[Week 2 Notes]]
+
 **Assignment**
 
 1. Build a simple website using HTML and CSS and host it on your Digital Ocean account using Node and Servi
