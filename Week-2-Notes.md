@@ -32,7 +32,7 @@ Node comes installed on the Digital Ocean server, so we'll just need to install 
 
 Then type:
 
-`export NODE_PATH = /usr/local/lib/node_modules`
+`export NODE_PATH=/usr/local/lib/node_modules`
 
 Now you're ready to start the server. Make sure you are in the directory that contains the server.js file, then type the command `node server.js`. You should see a message like, "Server has started on port 3000".
 
