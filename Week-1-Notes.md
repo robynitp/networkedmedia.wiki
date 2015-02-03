@@ -8,7 +8,7 @@ Before we touch HTML, CSS, or anything that makes a web site look pretty, we're 
 2. **Complete the Servi exercises** in this gist: https://gist.github.com/robynitp/8ff26f583924220975e5 and turn in your finished version following the instructions there. Refer to [[Using Servi.js]] for documentation on how Servi works.
 
 ## Javascript Basics
-1. Read [[Javascript Basics]] Refer to this as you work on the Servi exercises.
+1. Read [[Javascript Basics]]. Refer to this as you work on the Servi exercises.
 
 ## HTTP Basics
 Reading: Selections from Chapter 1 of _HTTP: The Definitive Guide_, published by O'Reilly Media. 
