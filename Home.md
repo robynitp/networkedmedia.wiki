@@ -59,7 +59,7 @@ Class will culminate final projects. You are expected to push your abilities to 
 
 **Assignment**
 
-This week's assignment involves a lot of piecemeal set-up tasks. Please see [[Week 1 Notes]], where they are described in detailed.
+This week's assignment involves a lot of piecemeal set-up tasks. Please see [[Week 1 Notes]], where they are described in detail.
 
 
 ### Week 2: The front end 
