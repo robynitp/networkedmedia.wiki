@@ -6,7 +6,7 @@ Ainsley O'Connell [Documenting ITP] (http://www.ainsleyoc.com/category/netmedia/
 
 Ashley Cortez: [AshleyAplomb](http://www.ashleyaplomb.com/category/netmedia/)
 
-Caroline Chiu 
+Caroline Chiu [blog](http://www.crispythought.com/category/itp-2015/netmedia/)
 
 Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
 
