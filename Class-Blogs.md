@@ -26,6 +26,6 @@ Sisa B. Holguín
 
 Tanya Campbell- [blog](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
-Yang Xu 
+Yang Xu  [Blog](https://yangnetmedia.wordpress.com/)
 
 Yiwei Tian 
