@@ -1,4 +1,4 @@
-_This text is adapted from the [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) by Lauren McCarthy and the p5.js team._
+_This text is adapted from the [Javascript Basics](https://github.com/lmccart/p5.js/wiki/JavaScript-basics) by Lauren McCarthy from the p5.js documentation._
 
 JavaScript is a scripting language that is typically used on web pages where it runs client-side (within the web browser). It is a general purpose language with a lot of built-in functionality for interacting with elements on a webpage and responding to actions initiated by the user.
 
