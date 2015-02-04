@@ -34,10 +34,10 @@ Using the Terminal, we'll first install Node, then install Servi to run with Nod
 
 2. **Install Servi** Node has a built-in tool to download and install modules, called Node Package Manager, or **npm**. We'll use `npm` to install the Servi module. NPM lets you decide whether you want to install a module globally or on a per-project basis (see the note below for more on that). Since we'll be using servi a lot, we'll install it globally. In Terminal, to install Servi globally, type:
 
-    npm install servi -g
+    `npm install servi -g`
 
 TIP: If you get an error, you may need to try: 
-    sudo npm install servi -g
+    `sudo npm install servi -g`
 and enter your computer's password when prompted.
 
 _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- on a per-project basis, or globally. If you install module files on a per-project basis (aka, locally), all the modules you need will be stored in a directory called `node_modules` inside the same directory as your node javascript file. Either is fine, but it may be easier, at least for the work we're doing, to install the modules **globally**, meaning that instead of creating a new folder full of modules every time, the module files will be stored in a central location on your system, and out of your way. With npm, using the `-g` flag next to `install` command will install a module globally. 
