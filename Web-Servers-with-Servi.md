@@ -44,7 +44,7 @@ _Note on Global vs. Per-project_. In Node, there are two ways to use modules -- 
 
 **IMPORTANT** If you attempt to install globally, and node still can't find servi, you may need to tell node explicitly where to find the global modules. In both Mac OSX and on the Digital Ocean server, they are likely located in `/usr/local/lib/node_modules`. Therefore, enter the following in the command line, to set the path to your node modules:
 
-`export NODE_PATH = /usr/local/lib/node_modules`
+`export NODE_PATH=/usr/local/lib/node_modules`
 
 # Prove it works
 ### Hello World.
