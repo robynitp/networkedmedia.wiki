@@ -10,13 +10,17 @@ Caroline Chiu
 
 Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
 
-Constantine Koumoussis 
+Clare Carroll
+
+Dinos Koumoussis 
 
 Hochien Shih [blog](http://hs1718.blogspot.com/)
 
 Jaclyn Wickham 
 
 Jie Ding 
+
+Jie Dong
 
 Julian K Hyde [blog](http://itp-thejhyde.tumblr.com/)
 
@@ -27,5 +31,3 @@ Sisa B. Holguín
 Tanya Campbell- [blog](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
 Yang Xu  [Blog](https://yangnetmedia.wordpress.com/)
-
-Yiwei Tian 
