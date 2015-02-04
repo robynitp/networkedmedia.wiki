@@ -12,7 +12,7 @@ Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
 
 Constantine Koumoussis 
 
-Hochien Shih 
+Hochien Shih [blog](http://hs1718.blogspot.com/)
 
 Jaclyn Wickham 
 
