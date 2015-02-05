@@ -18,7 +18,7 @@ Hochien Shih [blog](http://hs1718.blogspot.com/)
 
 Jaclyn Wickham [blog] (http://www.jaclynwickham.com/?cat=12) 
 
-Jie Ding 
+Jie Ding [JieDing] (http://jiedingdesign.wordpress.com)
 
 Jie Dong
 
