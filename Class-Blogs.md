@@ -10,7 +10,7 @@ Caroline Chiu [blog](http://www.crispythought.com/category/itp-2015/netmedia/)
 
 Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
 
-Clare Carroll
+Clare Carroll: http://networkedmedia2015.tumblr.com/
 
 Dinos Koumoussis http://www.constantinekoumoussis.com/networked-media/
 
