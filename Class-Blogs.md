@@ -26,7 +26,7 @@ Julian K Hyde [blog](http://itp-thejhyde.tumblr.com/)
 
 Pierre Depaz  [blog](http://networked-pierre.tumblr.com/)
 
-Sisa B. Holguín 
+Sisa B. Holguín [blog](http://www.itp.sisabueno.com/category/networked-media/)
 
 Tanya Campbell- [blog](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
