@@ -26,13 +26,11 @@ Once those two things are in place, log in to your Digital Ocean server with Ter
 
 Type `ls` to list the files in your directory. You should see the same files as you see in Cyberduck.
 
-Node comes installed on the Digital Ocean server, so we'll just need to install servi there. (This is a one-time step. You won't have to do it every time you run your server.) On the command line, type: 
+Node comes installed on the Digital Ocean server, so we'll just need to install servi there. On the command line, type: 
 
-`npm install servi -g`
+`npm install servi`
 
-Then type:
-
-`export NODE_PATH=/usr/local/lib/node_modules`
+This will create a folder in your current directory called **node_modules**. This is the place where node will look to find the servi module. You don't need to do anything with it -- just make sure that it's in the same directory as your server.js file.
 
 Now you're ready to start the server. Make sure you are in the directory that contains the server.js file, then type the command `node server.js`. You should see a message like, "Server has started on port 3000".
 
