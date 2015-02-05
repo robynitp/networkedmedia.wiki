@@ -12,7 +12,7 @@ Chrisanthy Surya: [blog](http://alilsegue.net/category/networked-media/)
 
 Clare Carroll
 
-Dinos Koumoussis 
+Dinos Koumoussis http://www.constantinekoumoussis.com/networked-media/
 
 Hochien Shih [blog](http://hs1718.blogspot.com/)
 
