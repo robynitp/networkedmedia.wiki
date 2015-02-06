@@ -20,7 +20,7 @@ Jaclyn Wickham [blog] (http://www.jaclynwickham.com/?cat=12)
 
 Jie Ding [JieDing] (http://jiedingdesign.wordpress.com)
 
-Jie Dong
+Jie Dong [blog] (https://jiedong.wordpress.com/category/networked-media/)
 
 Julian K Hyde [blog](http://itp-thejhyde.tumblr.com/)
 
