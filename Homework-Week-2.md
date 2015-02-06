@@ -1,4 +1,4 @@
-Link to your homework here. There should be 2 links, (1) Your web site on digital ocean and (2) Your reading response on the blog.
+Link to your homework here. There should be 2 links, (1) Your web site on digital ocean and (2) The reading response on your blog.
 
 _Note: if you are unable to publish your files on Digital Ocean, please post your code on gist as a temporary solution._
 
