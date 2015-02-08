@@ -37,6 +37,8 @@ Node comes installed on the Digital Ocean server, so we'll just need to install 
 
 This will create a folder in your current directory called **node_modules**. This is the place where node will look to find the servi module. You don't need to do anything with it -- just make sure that it's in the same directory as your server.js file.
 
+![cyberduck with node_modules folder](https://raw.githubusercontent.com/robynitp/networkedmedia/master/docs/img/cyberduck_node_modules.png)
+
 Now you're ready to start the server. Make sure you are in the directory that contains the server.js file, then type the command `node server.js`. You should see a message like, "Server has started on port 3000".
 
 ### Staying Alive
