@@ -17,6 +17,7 @@
 * [[Week 2 Notes]]
 * [[Intro to HTML]]
 * [[Intro to CSS]]
+* [[Digital Ocean Set-up]]
 * **[[Submit your Homework | Homework Week 2 ]]**
 
 *Week 3*
