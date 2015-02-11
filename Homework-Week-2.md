@@ -24,7 +24,7 @@ Jie Ding
 
 Jie Dong
 
-Julian K Hyde [Reading Response](http://itp-thejhyde.tumblr.com/post/110486982008/as-we-may-think)
+Julian K Hyde [Web](http://104.236.196.149:3000/) [Reading Response](http://itp-thejhyde.tumblr.com/post/110486982008/as-we-may-think)
 
 Pierre Depaz 
 
