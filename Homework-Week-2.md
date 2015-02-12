@@ -22,7 +22,7 @@ Hochien Shih [Web](http://104.236.59.251:3002/)
 
 Jaclyn Wickham [Web] (http://104.236.207.110:3222/); [Reading Response] (http://www.jaclynwickham.com/?p=575)
 
-Jie Ding 
+Jie Ding [web](https://github.com/djneverland/myweb)|[Blog](https://jiedingdesign.wordpress.com/2015/02/12/as-we-may-think-week-2/)
 
 Julian K Hyde [Web](http://104.236.196.149:3000/) [Reading Response](http://itp-thejhyde.tumblr.com/post/110486982008/as-we-may-think)
 
