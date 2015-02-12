@@ -42,7 +42,7 @@ In order to change the contents of a page, Javascript needs to be able to reach 
 
 _from [Mozilla Developers Network's Introduction to DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)_
 
-###Accessing DOM Elements
+###Accessing Elements
 _This section is borrowed from the larger article [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) on the p5.js wiki_
 
 The examples below use the `console.log()` function in Javascript. To see the console in the browser, open Developer Tools and click the "Console" tab. This is where you will see the result of anything you output using `console.log()` in your javascript.
