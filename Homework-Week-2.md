@@ -18,7 +18,7 @@ Jie Dong [Web](http://104.236.243.219:3222/); [Reading Response](https://jiedong
 
 Dinos Koumoussis
 
-Hochien Shih
+Hochien Shih [Web](http://104.236.59.251:3002/)
 
 Jaclyn Wickham [Web] (http://104.236.207.110:3222/)
 
