@@ -152,20 +152,6 @@ elt.style.padding = "18px";
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) in javascript
 -->
 
----
-
-## Demos on jsfiddle.net
-
-Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
-- Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/05dom/02dom_content_loaded.html)
-- Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/05dom/create_dom_dynamic.html)
-- Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/mouse_listener.html)
-- Keyboard listener [jsfiddle]( http://jsfiddle.net/rover/3jK9h/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/keyboard_listener.html) (*Note: uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
-- Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_listener.html)
-- Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_create_elements.html)
-
-For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
-
 ## Event Listeners
 The advantage of a front end language like Javascript is that you can respond immediately to a user’s actions without having to reload the page. Javascript calls these actions “events”. An event could be a mouse move, a scroll, a key press, an allotted amount of time, and many others. Here’s a list of [the major Javascript events](http://www.quirksmode.org/dom/events/index.html). Notice that not all of them are supported in all browsers. (_Or, should you want to see absolutely all events ever conceived, [see this doc](https://developer.mozilla.org/en-US/docs/Web/Events)._)
 
@@ -207,5 +193,18 @@ document.addEventListener('click',function(){
 ```
 Why do this? Let's say the only thing you ever need the function `doSomething()` for is to respond to the click event. Since you only need it in that one place, javascript lets you skip the step of defining and naming it. It also means that you can see what the function does right there in the code, instead of having to search through the script and find the `doSomething` function. Some people find that easier to read. Others disagree. Whichever you choose to use personally, it's good to be able to understand both approaches.
 
-#### Another DOM option: jQuery
-If you find that your project needs a lot of fine-tuned DOM control, you might try using the [jQuery library](http://jquery.com). jQuery makes it easy to access DOM elements using CSS syntax, and add event listeners to them. Start with this [jQuery introduction](http://learn.jquery.com/about-jquery/how-jquery-works/) to get a sense of how it works.
+---
+
+## Demos on jsfiddle.net
+
+Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
+- Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/05dom/02dom_content_loaded.html)
+- Dynamically create DOM elements [jsfiddle](  http://jsfiddle.net/rover/5pw0bumx/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/05dom/create_dom_dynamic.html)
+- Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/mouse_listener.html)
+- Keyboard listener [jsfiddle]( http://jsfiddle.net/rover/3jK9h/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/keyboard_listener.html) (*Note: uses a [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)*)
+- Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_listener.html)
+- Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_create_elements.html)
+
+For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
+
+---
