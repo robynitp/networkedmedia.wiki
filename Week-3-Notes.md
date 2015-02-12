@@ -27,6 +27,12 @@ Javascript embedded inside HTML goes inside a `<script>` tag. It is sometimes in
 </html>
 ```
 
+When linking to an external Javascript file, the `<script>` tag looks like this instead:
+
+```javascript
+<script language="javascript" type="text/javascript" src="myscript.js"></script>
+```
+
 ## DOM Manipulation
 One of the primary uses of Javascript is to change the HTML of a page once it's been loaded into the browser. When something on a page changes without the page having to reload, that's usually Javascript. For example, if you type into a search box and you see the search results on the page change as you are typing, that's Javascript.
 
