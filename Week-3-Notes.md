@@ -183,6 +183,11 @@ Some common events are `keyup`, `click`, `drag`, `focus`, `blur`.
 
 For more information about using event listeners, see the [Events section](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events#events) of the p5.js wiki.
 
+##### DEMOS: Event Listeners
+- Mouse listener [jsfiddle]( http://jsfiddle.net/rover/h89f5c8d/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/mouse_listener.html)
+- Keyboard listener [jsfiddle]( http://jsfiddle.net/rover/3jK9h/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/keyboard_listener.html) 
+- Button listener [jsfiddle]( http://jsfiddle.net/rover/hakz7hw5/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_listener.html)
+- Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_create_elements.html)
 
 #### A note on Javascript function syntax
 Javascript has a rather unique way of dealing with functions compared to other programming languages. You can add function definitions within other function definitions. The syntax can be very confusing at first. You'll encounter a variety of different approaches when you research how to make things work in Javascript. Let's attempt to demystify a bit.
