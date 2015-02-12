@@ -10,7 +10,7 @@ Ashley Cortez
 
 Caroline Chiu [Reading](http://www.crispythought.com/wk2-reading-response-as-we-may-think/)
 
-Chrisanthy Surya [my page](http://104.236.197.15:3200/) [blog](http://alilsegue.net/2015/02/12/response-to-as-we-may-think/)
+Chrisanthy Surya [my page](http://104.236.197.15:3200/) || [myblog](http://alilsegue.net/2015/02/12/response-to-as-we-may-think/)
 
 Clare Carroll
 
