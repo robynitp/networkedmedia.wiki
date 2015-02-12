@@ -18,7 +18,7 @@ Dinos Koumoussis
 
 Hochien Shih
 
-Jaclyn Wickham
+Jaclyn Wickham [My Website] (http://104.236.207.110:3222/)
 
 Jie Ding 
 
