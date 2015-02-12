@@ -1,5 +1,5 @@
 # Javascript in the Browser
-This week we're adding Javascript into the mix of front-end technologies -- HTML and CSS -- that we worked with last week.
+This week we're adding Javascript into the mix of front-end technologies -- HTML and CSS -- that we worked with last week. Javascript was invented as a browser-based, or client-side, language, and that's still where it's most used.
 
 
 <!-- ### DOM Manipulation and Event Listeners -->
