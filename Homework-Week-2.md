@@ -26,7 +26,7 @@ Jie Ding
 
 Julian K Hyde [Web](http://104.236.196.149:3000/) [Reading Response](http://itp-thejhyde.tumblr.com/post/110486982008/as-we-may-think)
 
-Pierre Depaz 
+Pierre Depaz [page](http://107.170.63.249:2046/) [response](http://networked-pierre.tumblr.com/post/110617053122/as-we-may-respond)
 
 Sisa B. Holguín 
 
