@@ -155,10 +155,14 @@ elt.style.padding = "18px";
 ## Event Listeners
 The advantage of a front end language like Javascript is that you can respond immediately to a user’s actions without having to reload the page. Javascript calls these actions “events”. An event could be a mouse move, a scroll, a key press, an allotted amount of time, and many others. Here’s a list of [the major Javascript events](http://www.quirksmode.org/dom/events/index.html). Notice that not all of them are supported in all browsers. (_Or, should you want to see absolutely all events ever conceived, [see this doc](https://developer.mozilla.org/en-US/docs/Web/Events)._)
 
-Javascript won’t tell you automatically when events happen; you have to register an Event Listener to pay attention to that particular event — to “listen for” a mouse click, for example. The function to register an event listener is `addEventListener()`. It takes two parameters -- the name of the event and the name of the function that will be executed when the event is fired. For example:
+Javascript won’t tell you automatically when events happen; you have to register an Event Listener to pay attention to that particular event — to “listen for” a mouse click, for example. The function to register an event listener is `addEventListener()`. It takes two parameters -- the name of the event and the name of the function that will be executed when the event is fired. Notice that the name of the event is in quotes but the name of the function is not.
 
 ```javascript
-document.addEventListener('mouseup',doSomething);
+document.addEventListener('mouseup',clickListener);
+
+function clickListener(){
+    alert("You clicked me!");
+}
 ```
 Some common events are `keyup`, `click`, `drag`, `focus`, `blur`. 
 
