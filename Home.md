@@ -88,29 +88,26 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
    Because we don't delve deeply into HTML and CSS in this class, take the opportunity to experiment with simplicity. Use the constraints of a limited technical vocabulary to create something unusual, unexpected, or contemplative. Your site can be as abstract and experimental as you like; you are also welcome to create a more standard "normal" site. The only technical requirements is that it must contain at least one link, at least one image, and at least one [CSS selector](http://www.w3schools.com/css/css_selectors.asp).
 
-### Week 3: HTML meets Javascript: the DOM
-* Manipulating the Document Object Model with Javascript
-* Using P5.js and P5 DOM
-* JavaScript Events
+### Week 3: Client-side Javascript
+* Manipulating elements on a page (the DOM)
+* Event Listeners
+
+**Details:** [[Week 3 Notes]]
 
 **Assignment TBA**
 
+### Week 4: Javascript libraries: P5.js and jQuery
+* Drawing to Canvas with P5
+* Manipulating the DOM with jQuery and P5
 
-### Week 4: Consuming Data
+### Week 5: Consuming Data
 * Web Services, APIs: AJAX and JSON
 
 **Assignment TBA**
 
 
-### Week 5: More Server-side Javascript
-* Responding to user interaction via HTTP
-* GET, POST, and Forms
-* Accepting uploads
-
-**Assignment TBA**
-
-
 ### Week 6: Server-side Data Storage
+* GET, POST, and Forms
 * Servi database
 * Data storage options
 * Project proposals
