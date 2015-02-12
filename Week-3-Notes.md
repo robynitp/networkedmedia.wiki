@@ -16,10 +16,115 @@ In order to change the contents of a page, Javascript needs to be able to reach 
 
 _from [Mozilla Developers Network's Introduction to DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)_
 
-<!-- ### DOM Manipulation and Event Listeners -->
+###Accessing elements
+_This section is borrowed from the larger article [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) on the p5.js wiki_
+
+The examples below use the `console.log()` function in Javascript. To see the console in the browser, open Developer Tools and click the "Console" tab. This is where you will see the result of anything you output using `console.log()` in your javascript.
+
+####getElementById()
+
+The getElementById method returns the element on the page with the given id. In the example below, we place a paragraph on the HTML page and give it id "gargoyle". The JS code below searches the page for an element with id "gargoyle", stores it in the variable `elt`, and then prints in to console. `getElementById` is a method of `document`, which is the variable that represents the HTML page.
+
+```html
+<html>
+  <head></head>
+  <body>
+    <p id="gargoyle"></p>
+  </body>
+</html>
+```
+
+```javascript
+var elt = document.getElementById("gargoyle");
+console.log(elt);
+```
+
+You could type this JS code directly into console and see the result. You could also put it directly into the HTML page using the `<script>` tag. Note that this script is placed in the body of the page, rather than the head. This has to do with the order that things are loaded and run when you open a page. 
+
+```html
+<html>
+  <head></head>
+  <body>
+    <p id="gargoyle"></p>
+
+    <script type="text/javascript">
+      var elt = document.getElementById("gargoyle");
+      console.log(elt);
+    </script>
+  </body>
+</html>
+```
+
+####getElementsByClassName(), getElementsByTagName()
+
+getElementsByClassName and getElementsByTagName work very similar to getElementById except both return an array of elements instead of just one element. getElementsByClassName returns an array of all elements with the given class, getElementsByTagName returns an array of all elements with given tag. With either method, if none are found, an empty array ([]) is returned.
+
+```html
+<html>
+  <head></head>
+  <body>
+    <div class="orange"></div>
+    <div class="sponge"></div>
+    <script type="text/javascript">
+      var elt1 = document.getElementsByClassName("orange");
+      console.log(elt1); // returns an array with one element
+      var elt2 = document.getElementsByTagName("div");
+      console.log(elt2); // returns an array with two elements
+    </script>
+  </body>
+</html>
+```
+
+###Modifying elements
+
+####Changing HTML content (.innerHTML)
+
+The innerHTML property is a pointer to the HTML content within a particular element, allowing you to easily access or change the content. The example below is similar to the previous one, but it prints the HTML within the element.
+
+```html
+<html>
+  <head></head>
+  <body>
+    <p id="gargoyle">I <b>love</b> pandas.</p>
+
+    <script type="text/javascript">
+      var elt = document.getElementById("gargoyle");
+      console.log(elt.innerHTML); // I <b>love</b> pandas.
+    </script>
+  </body>
+</html>
+```
+
+You can also change the content within the element, by setting the innerHTML property equal to some new value.
+
+```javascript
+var elt = document.getElementById("gargoyle");
+elt.innerHTML = "Veggie burgers are<br>so tasty.";
+```
+
+####Changing an attribute
+
+You can change an element's attribute using a similar form, but replacing "innerHTML" with your desired attribute tag. The example changes the src attribute of an image.
+
+```javascript
+var myImg = document.getElementById("myImageID");
+myImg.src = "booya.jpg";
+```
+
+You can also change the style attribute of an element. In this case, you use the style attribute tag, which is followed by another "." and the particular style property to change.
+
+```javascript
+var elt = document.getElementById("firstParagraph");
+elt.style.color = "red";
+elt.style.background = "pink";
+elt.style.padding = "18px";
+```
+
+<!-- ### DOM Manipulation and Event Listeners
 
 **Read:** 
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) in javascript
+-->
 
 **Examples on jsfiddle.net**
 
