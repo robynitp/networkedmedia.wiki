@@ -30,6 +30,6 @@ Pierre Depaz [page](http://107.170.63.249:2046/) [response](http://networked-pie
 
 Sisa B. Holguín 
 
-Tanya Campbell 
+Tanya Campbell [(blog post)](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
 Yang Xu [Web](http://104.236.239.239:3000/)
