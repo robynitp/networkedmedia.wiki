@@ -7,6 +7,9 @@ With just HTML and CSS, there's only a limited amount of interactivity available
 * **CSS** - look and feel
 * **Javascript** - behavior 
 
+### Where to put the code
+Like CSS, Javascript can go inside an HTML page or can be linked in to HTML from an external page. Many of the examples here use Javascript embedded in HTML for ease of reading, but as your Javascript code grows, you'll likely want to pull it out into a separate file. 
+
 ## DOM Manipulation
 One of the primary uses of Javascript is to change the HTML of a page once it's been loaded into the browser. When something on a page changes without the page having to reload, that's usually Javascript. For example, if you type into a search box and you see the search results on the page change as you are typing, that's Javascript.
 
