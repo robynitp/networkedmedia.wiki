@@ -49,7 +49,7 @@ The examples below use the `console.log()` function in Javascript. To see the co
 
 ####getElementById()
 
-The getElementById method returns the element on the page with the given id. In the example below, we place a paragraph on the HTML page and give it id "gargoyle". The JS code below searches the page for an element with id "gargoyle", stores it in the variable `elt`, and then prints in to console. `getElementById` is a method of `document`, which is the variable that represents the HTML page.
+The _getElementById_ method returns the element on the page with the given id. In the example below, we place a paragraph on the HTML page and give it id "gargoyle". The JS code below searches the page for an element with id "gargoyle", stores it in the variable `elt`, and then prints in to console. `getElementById` is a method of `document`, which is the variable that represents the HTML page.
 
 ```html
 <html>
@@ -65,7 +65,7 @@ var elt = document.getElementById("gargoyle");
 console.log(elt);
 ```
 
-You could type this JS code directly into console and see the result. You could also put it directly into the HTML page using the `<script>` tag. Note that this script is placed in the body of the page, rather than the head. This has to do with the order that things are loaded and run when you open a page. 
+Notice that in the code below, the script is placed at the end of the `<body>` tag. This is because in order for Javascript to "see" the page elements, they have to have already been loaded by the time the script is run. (There is a way to make Javascript wait for everything to load before it runs, and we'll cover that in later examples.)
 
 ```html
 <html>
@@ -83,7 +83,7 @@ You could type this JS code directly into console and see the result. You could 
 
 ####getElementsByClassName(), getElementsByTagName()
 
-getElementsByClassName and getElementsByTagName work very similar to getElementById except both return an array of elements instead of just one element. getElementsByClassName returns an array of all elements with the given class, getElementsByTagName returns an array of all elements with given tag. With either method, if none are found, an empty array ([]) is returned.
+_getElementsByClassName_ and _getElementsByTagName_ work very similar to _getElementById_ except both return an array of elements instead of just one element. _getElementsByClassName_ returns an array of all elements with the given class, _getElementsByTagName_ returns an array of all elements with given tag. With either method, if none are found, an empty array ([]) is returned.
 
 ```html
 <html>
@@ -105,7 +105,7 @@ getElementsByClassName and getElementsByTagName work very similar to getElementB
 
 ####Changing HTML content (.innerHTML)
 
-The innerHTML property is a pointer to the HTML content within a particular element, allowing you to easily access or change the content. The example below is similar to the previous one, but it prints the HTML within the element.
+The _innerHTML_ property is a pointer to the HTML content within a particular element, allowing you to easily access or change the content. The example below is similar to the previous one, but it prints the HTML within the element.
 
 ```html
 <html>
