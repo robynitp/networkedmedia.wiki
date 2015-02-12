@@ -12,7 +12,7 @@ Caroline Chiu [Web](http:104.131.170.249:3222/);[Reading Response](http://www.cr
 
 Chrisanthy Surya [my page](http://104.236.197.15:3200/) || [myblog](http://alilsegue.net/2015/02/12/response-to-as-we-may-think/)
 
-Clare Carroll
+Clare Carroll (http://104.236.62.203:4593/)
 
 Jie Dong [Web](http://104.236.243.219:3222/); [Reading Response](https://jiedong.wordpress.com/category/networked-media/)
 
