@@ -14,6 +14,8 @@ Chrisanthy Surya [my page](http://104.236.197.15:3200/)
 
 Clare Carroll
 
+Jie Dong [Web](http://104.236.243.219:3222/); [Reading Response](https://jiedong.wordpress.com/category/networked-media/)
+
 Dinos Koumoussis
 
 Hochien Shih
@@ -21,8 +23,6 @@ Hochien Shih
 Jaclyn Wickham [Web] (http://104.236.207.110:3222/)
 
 Jie Ding 
-
-Jie Dong
 
 Julian K Hyde [Web](http://104.236.196.149:3000/) [Reading Response](http://itp-thejhyde.tumblr.com/post/110486982008/as-we-may-think)
 
