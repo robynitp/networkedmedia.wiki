@@ -16,7 +16,7 @@ Clare Carroll
 
 Jie Dong [Web](http://104.236.243.219:3222/); [Reading Response](https://jiedong.wordpress.com/category/networked-media/)
 
-Dinos Koumoussis
+Dinos Koumoussis [Reading Response] (http://www.constantinekoumoussis.com/networked-media/)
 
 Hochien Shih [Web](http://104.236.59.251:3002/)
 
