@@ -162,11 +162,7 @@ elt.style.background = "pink";
 elt.style.padding = "18px";
 ```
 
-<!-- ### DOM Manipulation and Event Listeners
-
-**Read:** 
-* [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) in javascript
--->
+##### DEMO: Accessing the DOM [jsfiddle]( http://jsfiddle.net/rover/9d4t2vc7/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/05dom/02dom_content_loaded.html)
 
 ## Event Listeners
 The advantage of a front end language like Javascript is that you can respond immediately to a user’s actions without having to reload the page. Javascript calls these actions “events”. An event could be a mouse move, a scroll, a key press, an allotted amount of time, and many others. Here’s a list of [the major Javascript events](http://www.quirksmode.org/dom/events/index.html). Notice that not all of them are supported in all browsers. (_Or, should you want to see absolutely all events ever conceived, [see this doc](https://developer.mozilla.org/en-US/docs/Web/Events)._)
