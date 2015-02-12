@@ -6,7 +6,7 @@ _Note: if you are unable to publish your files on Digital Ocean, please post you
 
 Ainsley O'Connell [blog post] (http://www.ainsleyoc.com/netmedia/reading-response-as-we-may-think/)
 
-Ashley Cortez
+Ashley Cortez [blog with screen captures of web and response] (http://www.ashleyaplomb.com/category/netmedia/)
 
 Caroline Chiu [Web](http:104.131.170.249:3222/);[Reading Response](http://www.crispythought.com/wk2-reading-response-as-we-may-think/)
 
