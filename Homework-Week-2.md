@@ -20,7 +20,7 @@ Dinos Koumoussis
 
 Hochien Shih [Web](http://104.236.59.251:3002/)
 
-Jaclyn Wickham [Web] (http://104.236.207.110:3222/)[Reading Response] (http://www.jaclynwickham.com/?p=575)
+Jaclyn Wickham [Web] (http://104.236.207.110:3222/); [Reading Response] (http://www.jaclynwickham.com/?p=575)
 
 Jie Ding 
 
