@@ -166,18 +166,16 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
 
-##Listeners
-Here's a list of all [Javascript Events](https://developer.mozilla.org/en-US/docs/Web/Events). These are the possible options in the `addEventListener()` function. For example, in this code:
+## Event Listeners
+The advantage of a front end language like Javascript is that you can respond immediately to a user’s actions without having to reload the page. Javascript calls these actions “events”. An event could be a mouse move, a scroll, a key press, an allotted amount of time, and many others. Here’s a list of [the major Javascript events](http://www.quirksmode.org/dom/events/index.html). Notice that not all of them are supported in all browsers. (_Or, should you want to see absolutely all events ever conceived, [see this doc](https://developer.mozilla.org/en-US/docs/Web/Events)._)
+
+Javascript won’t tell you automatically when events happen; you have to register an Event Listener to pay attention to that particular event — to “listen for” a mouse click, for example. The function to register an event listener is `addEventListener()`. It takes two parameters -- the name of the event and the name of the function that will be executed when the event is fired. For example:
 
 ```javascript
 document.addEventListener('mouseup',doSomething);
 ```
 Some common events are `keyup`, `click`, `drag`, `focus`, `blur`. 
 
-<!--
-#####More examples
-https://github.com/lmccart/itp-networked-media/tree/master/week3
--->
 
 #### A note on Javascript function syntax
 Javascript has a rather unique way of dealing with functions compared to other programming languages. You can add function definitions within other function definitions. The syntax can be very confusing at first. You'll encounter a variety of different approaches when you research how to make things work in Javascript. Let's attempt to demystify a bit.
