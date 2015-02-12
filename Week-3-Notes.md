@@ -7,6 +7,8 @@ With just HTML and CSS, there's only a limited amount of interactivity available
 * **CSS** - look and feel
 * **Javascript** - behavior 
 
+## DOM Manipulation
+One of the primary uses of Javascript is to change the HTML of a page once it's been loaded into the browser. When something on a page changes without the page having to reload, that's usually Javascript. For example, if you type into a search box and you see the search results on the page change as you are typing, that's Javascript.
 
 <!-- ### DOM Manipulation and Event Listeners -->
 
