@@ -1,4 +1,8 @@
-## DOM Manipulation and Event Listeners
+# Javascript in the Browser
+This week we're adding Javascript into the mix of front-end technologies -- HTML and CSS -- that we worked with last week.
+
+
+<!-- ### DOM Manipulation and Event Listeners -->
 
 **Read:** 
 * [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) in javascript
