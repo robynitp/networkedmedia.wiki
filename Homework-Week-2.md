@@ -18,7 +18,7 @@ Jie Dong [Web](http://104.236.243.219:3222/); [Reading Response](https://jiedong
 
 Dinos Koumoussis [Reading Response] (http://www.constantinekoumoussis.com/networked-media/) [Code for webpage] (https://gist.github.com/koumou92/3320829092b4683d06ef)
 
-Hochien Shih [Web](http://104.236.59.251:3002/)
+Hochien Shih [Web](http://104.236.59.251:3002/) [response](http://hs1718.blogspot.com)
 
 Jaclyn Wickham [Web] (http://104.236.207.110:3222/); [Reading Response] (http://www.jaclynwickham.com/?p=575)
 
