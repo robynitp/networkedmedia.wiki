@@ -32,4 +32,4 @@ Sisa B. Holguín
 
 Tanya Campbell [(blog post)](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
-Yang Xu [Web](http://104.236.239.239:3000/) [Reading](https://yangnetmedia.wordpress.com/2015/02/12/response-to-as-we-may-think/)
+Yang Xu [Web](http://104.236.239.239:3000/)     [Reading](https://yangnetmedia.wordpress.com/2015/02/12/response-to-as-we-may-think/)
