@@ -43,7 +43,7 @@ In order to change the contents of a page, Javascript needs to be able to reach 
 _from [Mozilla Developers Network's Introduction to DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)_
 
 ###Accessing Elements
-_This section is borrowed from the larger article [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) on the p5.js wiki_
+_Parts of this section are adapted from the larger article [Intro to DOM manipulation and events](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events) on the p5.js wiki_
 
 The examples below use the `console.log()` function in Javascript. To see the console in the browser, open Developer Tools and click the "Console" tab. This is where you will see the result of anything you output using `console.log()` in your javascript.
 
@@ -99,6 +99,22 @@ _getElementsByClassName_ and _getElementsByTagName_ work very similar to _getEle
     </script>
   </body>
 </html>
+```
+####querySelector(), querySelectorAll()
+Some newer Javascript functions offer more fined-tuned control over accessing elements. `querySelector()` and `querySelectorAll()` are especially handy because they use CSS syntax to find elements. For example, if you want to find all elements with the class _"story"_, you'd use `querySelectorAll(".story")`. Just like in CSS, a class is denoted by a dot at the beginning. With `querySelector(".story")`, you'd get back only the first element of the class, even if there were many. Though here, the result isn't much different than using `getElementsByClassName()`, the power in `querySelector` comes when you want to more specificity than just a single class. 
+
+For example, in CSS, if you wanted to style only those list tags that appeared in the element with an id of "navbar", you'd write something like this:
+
+```css
+#navbar li{
+    color: green;
+}
+```
+
+With `querySelector` or `querySelectorAll`, you could use the same syntax to drill down to exactly the elements you want. For example:
+
+```javascript
+var menu_items = querySelectorAll("#navbar li");
 ```
 
 ###Modifying elements
