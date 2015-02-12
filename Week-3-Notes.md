@@ -33,6 +33,11 @@ When linking to an external Javascript file, the `<script>` tag looks like this 
 <script language="javascript" type="text/javascript" src="myscript.js"></script>
 ```
 
+##### Note on demos
+In addition to the [week 3 code examples](https://github.com/robynitp/networkedmedia/tree/master/week3) in repository, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live. jsFiddle is a browser-based preview tool that lets you experiment with HTML, CSS, and Javascript and see the results in real time. Sometimes this is handy for trying things out, though you do eventually need to work in your own files. There's no obligation to use jsFiddle -- it's there for your convenience if it's helpful. You don't need an account to use it, but you will need one if you want to save your modifications.
+
+For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples. 
+
 ## DOM Manipulation
 One of the primary uses of Javascript is to change the HTML of a page once it's been loaded into the browser. When something on a page changes without the page having to reload, that's usually Javascript. For example, if you type into a search box and you see the search results on the page change as you are typing, that's Javascript.
 
@@ -217,8 +222,7 @@ document.addEventListener('click',function(){
 ```
 Why do this? Let's say the only thing you ever need the function `doSomething()` for is to respond to the click event. Since you only need it in that one place, javascript lets you skip the step of defining and naming it. It also means that you can see what the function does right there in the code, instead of having to search through the script and find the `doSomething` function. Some people find that easier to read. Others disagree. Whichever you choose to use personally, it's good to be able to understand both approaches.
 
----
-
+<!--
 ## Demos on jsfiddle.net
 
 Along with the code in this repo, I've put a few examples on [jsfiddle.net](http://jsfiddle.net) so you can play around with them live.
@@ -230,5 +234,4 @@ Along with the code in this repo, I've put a few examples on [jsfiddle.net](http
 - Add DOM elements with a button [jsfiddle]( http://jsfiddle.net/rover/rj9s62yw/) | [github](https://github.com/robynitp/networkedmedia/blob/master/week3/06listeners/button_create_elements.html)
 
 For a walk-through of how to use jsFiddle, see the [official tutorial](http://doc.jsfiddle.net/tutorial.html). Note that the tutorial uses the MooTools library, which you won't need for my examples.
-
----
+-->
