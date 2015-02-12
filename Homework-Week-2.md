@@ -8,7 +8,7 @@ Ainsley O'Connell [blog post] (http://www.ainsleyoc.com/netmedia/reading-respons
 
 Ashley Cortez
 
-Caroline Chiu 
+Caroline Chiu [Reading](http://www.crispythought.com/wk2-reading-response-as-we-may-think/)
 
 Chrisanthy Surya [my page](http://104.236.197.15:3200/)
 
