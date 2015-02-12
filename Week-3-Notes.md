@@ -176,6 +176,8 @@ document.addEventListener('mouseup',doSomething);
 ```
 Some common events are `keyup`, `click`, `drag`, `focus`, `blur`. 
 
+For more information about using event listeners, see the [Events section](https://github.com/lmccart/p5.js/wiki/Intro-to-DOM-manipulation-and-events#events) of the p5.js wiki.
+
 
 #### A note on Javascript function syntax
 Javascript has a rather unique way of dealing with functions compared to other programming languages. You can add function definitions within other function definitions. The syntax can be very confusing at first. You'll encounter a variety of different approaches when you research how to make things work in Javascript. Let's attempt to demystify a bit.
