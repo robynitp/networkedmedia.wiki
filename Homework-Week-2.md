@@ -4,7 +4,7 @@ _Note: if you are unable to publish your files on Digital Ocean, please post you
 
 ---
 
-Ainsley O'Connell [blog post] (http://www.ainsleyoc.com/netmedia/reading-response-as-we-may-think/)
+Ainsley O'Connell [blog post] (http://www.ainsleyoc.com/netmedia/reading-response-as-we-may-think/) and [e-card] (http://104.236.197.236:8080/) 
 
 Ashley Cortez [blog with screen captures of web and response] (http://www.ashleyaplomb.com/category/netmedia/)
 
