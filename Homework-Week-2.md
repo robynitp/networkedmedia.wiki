@@ -28,7 +28,7 @@ Julian K Hyde [Web](http://104.236.196.149:3000/) [Reading Response](http://itp-
 
 Pierre Depaz [page](http://107.170.63.249:2046/) [response](http://networked-pierre.tumblr.com/post/110617053122/as-we-may-respond)
 
-Sisa B. Holguín [(blog post)](http://www.itp.sisabueno.com/response-to-as-we-may-think/)|| [myblog](http://104.131.162.126:3222/)
+Sisa B. Holguín [(blog post)](http://www.itp.sisabueno.com/response-to-as-we-may-think/)|| [My Page](http://104.131.162.126:3222/)
 
 Tanya Campbell [(blog post)](http://www.tanyacampbell.org/category/comm-lab-networked-media) [flower page](http://104.236.197.101:3914/)
 
