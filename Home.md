@@ -96,7 +96,8 @@ This week's assignment involves a lot of piecemeal set-up tasks. Please see [[We
 
 **Assignment**
 
-Create an interactive HTML/CSS page using Javascript. It should incorporate event listeners to respond to user actions, and manipulate the DOM elements in order to change the original HTML. You are free to make something practical or something conceptual. 
+Create an interactive HTML/CSS page using Javascript. It should incorporate event listeners to respond to user actions, and manipulate the DOM elements in order to change the original HTML. You are free to make something practical or something conceptual. **Examples:** a quiz, a game, an interactive photo gallery, an ambient piece that algorithmically generates colors, then changes colors in response to mouse movement.
+
 
 ### Week 4: Javascript libraries: P5.js and jQuery
 * Drawing to Canvas with P5
