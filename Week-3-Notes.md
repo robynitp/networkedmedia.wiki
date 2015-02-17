@@ -7,6 +7,8 @@ With just HTML and CSS, there's only a limited amount of interactivity available
 * **CSS** - look and feel
 * **Javascript** - behavior 
 
+This week's example code is in the [Week3 folder](https://github.com/robynitp/networkedmedia/tree/master/week3) in the repo.
+
 ### Where to put the code
 Like CSS, Javascript can go inside an HTML page or can be linked in to HTML from an external page. Many of the examples here use Javascript embedded in HTML for ease of reading, but as your Javascript code grows, you'll likely want to pull it out into a separate file. 
 
