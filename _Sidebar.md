@@ -22,6 +22,7 @@
 
 *Week 3*
 * [[Week 3 Notes]]
+* **[[Submit your Homework | Homework Week 3 ]]**
 
 *Week 4*
 
