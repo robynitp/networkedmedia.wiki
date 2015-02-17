@@ -15,9 +15,9 @@ Your p5 project will have 3 files:
 For reference, see the example p5 projects in this repo:
 
 * Skeleton files; useful as a template when starting a new project:
-     https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/empty_example  
+     https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/01-empty_example  
 * Creates a few simple shapes:
-     https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/simple_example 
+     https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/02-simple_example 
 
 **A note about Canvas**
 
