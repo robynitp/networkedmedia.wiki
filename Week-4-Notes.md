@@ -12,7 +12,7 @@ Your p5 project will have 3 files:
 2. *sketch.js* -- your custom javascript file (call it whatever you like)
 3. *index.html* -- HTML file that references your 2 javascript files (doesn't have to be named "index")
 
-For reference, see the example p5 projects in this repo:
+For reference, start with these example p5 projects in this repo:
 
 * Skeleton files; useful as a template when starting a new project:
      https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/01-empty_example  
