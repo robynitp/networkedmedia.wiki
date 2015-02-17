@@ -19,6 +19,8 @@ For reference, start with these example p5 projects in this repo:
 * Creates a few simple shapes:
      https://github.com/robynitp/networkedmedia/tree/master/week4/01-p5js/02-simple_example 
 
+For an additional walk-through of how p5.js works, see the [p5.js overview](https://github.com/processing/p5.js/wiki/p5.js-overview).
+
 **A note about Canvas**
 
 P5.js takes advantage of the HTML5 element `<canvas>` to render to the browser the type of visual content that we're used to in Processing. Canvas exists independently of p5, and has its own set of Javascript methods that can be used directly. Behind the scenes, p5.js creates a `<canvas>` element in the browser and draws on it. If you use the element inspector in Dev Tools with your p5 project, you'll see that the HTML element `<canvas>` shows up in your `<body>` tag even though you didn't write it in your HTML file. You may not ever need to interact with the canvas element directly in your p5.js projects, but it's worth knowing that it's there.
