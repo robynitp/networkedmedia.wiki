@@ -103,6 +103,12 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 * Drawing to Canvas with P5
 * Manipulating the DOM with jQuery and P5
 
+**Assignment**
+
+1. **Reading** Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), by Jer Thorpe. For further context, take a look at some of the art projects that use APIs at Google's [Dev Art](https://devart.withgoogle.com/). Your blog post response can address Thorpe's piece, any of the Dev Art projects, **and/or** reflect on the concept of making art with APIs, **and/or** discuss your understanding of or questions about APIs in general. Include in your response **at least one unique idea for an interesting art piece** that utilizes an API. Think big: this doesn't have to be something you'd be able to create in the next few weeks; just something that inspires you.
+
+2. **Production** Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. If you like, you may take a Processing sketch you've made and convert it to run in p5.js. Optionally, you can use the p5-dom library to make your sketch interact with other elements on the page. Put your sketch online and link to it from your blog, along with a short description. 
+
 ### Week 5: Consuming Data
 * Web Services, APIs: AJAX and JSON
 
