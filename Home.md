@@ -111,7 +111,7 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 
 2. **Production** Create an animation using JavaScript and p5.js. Allow the user some ability to interact with the animation. If you like, you may take a Processing sketch you've made and convert it to run in p5.js. Optionally, you can use the p5-dom library to make your sketch interact with other elements on the page. Put your sketch online and link to it from your blog, along with a short description. 
 
-### Week 5: Consuming Data
+### Week 5: Consuming Data with APIs
 * Web Services, APIs: AJAX and JSON
 
 **Assignment TBA**
