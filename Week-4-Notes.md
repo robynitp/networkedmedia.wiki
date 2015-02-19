@@ -37,5 +37,7 @@ You can use p5.js with the canvas element while at the same time interacting wit
 
 **Example** using p5.js with p5.dom:  [jsfiddle](http://jsfiddle.net/rover/0r7ydo1s/) | [github](https://github.com/robynitp/networkedmedia/tree/master/week4/02-p5_dom/14a_canvas_p5_dom) (*This is possible in jsfiddle by using the [hosted versions](http://cdnjs.com/libraries/p5.js) of p5.js and p5.dom.js in the "External Resources" area on the left sidebar in jsfiddle*)
 
-## Another DOM option: jQuery (not required)
+---
+
+### Another DOM option: jQuery (not required)
 If you find that your project needs a lot of fine-tuned DOM control and you don't need the p5 drawing tools, you might try using the [jQuery library](http://jquery.com) instead of the p5.dom library. jQuery makes it easy to access DOM elements using CSS syntax, and add event listeners to them. It also provides some nifty [visual effects](http://api.jquery.com/category/effects/). Start with this [jQuery introduction](http://learn.jquery.com/about-jquery/how-jquery-works/) to get a sense of how it works.
