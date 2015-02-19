@@ -26,7 +26,7 @@ Jie Dong
 
 Julian K Hyde
 
-Pierre Depaz 
+Pierre Depaz [Lorem:you] (http://104.236.239.60:2046/index.html)
 
 Sisa B. Holguín 
 
