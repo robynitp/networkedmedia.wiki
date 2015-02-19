@@ -32,4 +32,4 @@ Sisa B. Holguín
 
 Tanya Campbell 
 
-Yang Xu [High Five!](http://104.236.239.239:3000/)
+Yang Xu [High Five!](http://104.236.239.239:3000/highfive.html)
