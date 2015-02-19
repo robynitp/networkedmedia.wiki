@@ -20,7 +20,7 @@ Hochien Shih [Survey] (http://104.236.59.251:3002/public2/photos.html)
 
 Jaclyn Wickham 
 
-Jie Ding 
+Jie Ding [week3](http://104.236.25.248:3222/)
 
 Jie Dong
 
