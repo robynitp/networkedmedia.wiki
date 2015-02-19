@@ -12,7 +12,7 @@ Caroline Chiu [week3 assignment] (http://104.131.170.249:3222/)
 
 Chrisanthy Surya [3rd week assignment] (http://104.236.197.15:3200/week3hw.html)
 
-Clare Carroll
+Clare Carroll [Assignment Page] (http://104.236.62.203:5555/assignments.html)
 
 Dinos Koumoussis [3rd week assignment] (http://104.236.76.130:3211/)
 
