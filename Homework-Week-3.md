@@ -8,7 +8,7 @@ Ainsley O'Connell
 
 Ashley Cortez [Moz & Macabre] (http://104.236.237.126:3222/picarray.html)
 
-Caroline Chiu 
+Caroline Chiu [week3 assignment] (http://http://104.131.170.249:3222/)
 
 Chrisanthy Surya [3rd week assignment] (http://104.236.197.15:3200/week3hw.html)
 
