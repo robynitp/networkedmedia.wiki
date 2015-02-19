@@ -22,7 +22,7 @@ Jaclyn Wickham
 
 Jie Ding [week3](http://104.236.25.248:3222/)
 
-Jie Dong
+Jie Dong [Week3] (http://104.236.243.219:3222/about.html)
 
 Julian K Hyde [Color Changes] (http://104.236.196.149:3000/color.html)
 
