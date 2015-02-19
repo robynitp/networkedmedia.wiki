@@ -34,3 +34,5 @@ See the [p5.js Reference](http://p5js.org/reference/) for a list of methods avai
 
 ## p5.js and the DOM
 You can use p5.js with the canvas element while at the same time interacting with DOM elements as we did in plain Javascript last week. However, p5 also has a library especially designed for manipulating the DOM with p5. You don't *have* to use it -- regular Javascript will still work just fine -- but you might find that it simplifies some of Javascript's lengthy functions. For an intro to the **[p5 DOM library](http://p5js.org/reference/#/libraries/p5.dom)**, see [Beyond the Canvas](https://github.com/lmccart/p5.js/wiki/Beyond-the-canvas).
+
+**Example** using p5.js with p5.dom:  [jsfiddle](http://jsfiddle.net/rover/0r7ydo1s/) | [github](https://github.com/robynitp/networkedmedia/tree/master/week4/02-p5_dom/14a_canvas_p5_dom) (*This is possible in jsfiddle by using the [hosted versions](http://cdnjs.com/libraries/p5.js) of p5.js and p5.dom.js in the "External Resources" area on the left sidebar in jsfiddle*)
