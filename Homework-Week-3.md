@@ -14,7 +14,7 @@ Chrisanthy Surya [3rd week assignment] (http://104.236.197.15:3200/week3hw.html)
 
 Clare Carroll
 
-Dinos Koumoussis
+Dinos Koumoussis [3rd week assignment] (http://104.236.76.130:3211/)
 
 Hochien Shih
 
