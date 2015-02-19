@@ -16,7 +16,7 @@ Clare Carroll
 
 Dinos Koumoussis [3rd week assignment] (http://104.236.76.130:3211/)
 
-Hochien Shih
+Hochien Shih [Survey] (http://104.236.59.251:3002/public2/photos.html)
 
 Jaclyn Wickham 
 
