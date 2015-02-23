@@ -6,7 +6,7 @@
 
 **See the code examples**
 
-Don't forget to check out the new code in the repo this week, particularly the directories [07-json](https://github.com/robynitp/networkedmedia/tree/master/07-json), **[08-apis](https://github.com/robynitp/networkedmedia/tree/master/08-apis)**, and [09-jquery](https://github.com/robynitp/networkedmedia/tree/master/09-jquery).
+Don't forget to check out the new code in the repo this week.
 
 #### Publishing JSON data
 
