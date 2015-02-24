@@ -114,8 +114,10 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 ### Week 5: Consuming Data with APIs
 * Web Services, APIs: AJAX and JSON
 
-**Assignment TBA**
+**Assignment**
 
+1. Publish some JSON data of your own by forking [this gist](https://gist.github.com/robynitp/3ee8f3708d86dcde2e61). Delete my example data and add your own. It can be anything: a list of your favorite songs, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use [JSON Editor Online](http://www.jsoneditoronline.org/) to check if your JSON is valid.
+1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram, and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
 
 ### Week 6: Server-side Data Storage
 * GET, POST, and Forms
