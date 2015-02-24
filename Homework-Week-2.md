@@ -20,7 +20,7 @@ Dinos Koumoussis [Reading Response] (http://www.constantinekoumoussis.com/networ
 
 Hochien Shih [Web](http://104.236.59.251:3002/) [response](http://hs1718.blogspot.com)
 
-Jaclyn Wickham [Web] (http://104.236.207.110:3222/); [Reading Response] (http://www.jaclynwickham.com/?p=575)
+Jaclyn Wickham [Web] (http://104.236.207.110:3000/itp.html); [Reading Response] (http://www.jaclynwickham.com/?p=575)
 
 Jie Ding [web](http://104.236.25.248:3222/)|[Blog](https://jiedingdesign.wordpress.com/2015/02/12/as-we-may-think-week-2/)|[Code](https://github.com/djneverland/myweb)
 
