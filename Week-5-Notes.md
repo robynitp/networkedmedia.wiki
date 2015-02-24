@@ -1,4 +1,4 @@
-### APIs
+### APIs: Getting Data from the Outside World
 **Read:**
 * [[Ajax, JSON, APIs]]
 * [Ajax in p5.js](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON#ajax-with-p5js)
@@ -33,10 +33,10 @@ Paste the link to your Gist on [[Class JSON feeds]].
 #### Available APIs
 Try out some of these APIs or find others on your own:
 
-* [OpenWeatherMap](http://openweathermap.org/API) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/01weather)
-* [Sunlight Foundation](http://sunlightfoundation.com/api/ "Sunlight API") | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/02capitol_words)
-* [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/04_nytimes)
-* [Instagram](http://instagram.com/developer) | [Example](https://github.com/robynitp/networkedmedia/tree/master/8-apis/03_instagram)
+* [OpenWeatherMap](http://openweathermap.org/API) | [Example](https://github.com/robynitp/networkedmedia/tree/master/week5/01-apis/01_weather)
+* [Sunlight Foundation](http://sunlightfoundation.com/api/ "Sunlight API") | [Example](https://github.com/robynitp/networkedmedia/tree/master/week5/01-apis/02_capitol_words)
+* [NY Times](http://developer.nytimes.com/docs/read/article_search_api_v2) | [Example](https://github.com/robynitp/networkedmedia/tree/master/week5/01-apis/04_nytimes)
+* [Instagram](http://instagram.com/developer) | [Example](https://github.com/robynitp/networkedmedia/tree/master/week5/01-apis/03_instagram)
 * [Foursquare](http://developer.foursquare.com "Foursquare API") 
 * [YouTube](https://developers.google.com/youtube/v3/getting-started) | [jsfiddle example](http://jsfiddle.net/rover/cf8u2z0d/) (uses jQuery)
 * [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial) | [jsfiddle example](http://jsfiddle.net/rover/F9sPP/)
