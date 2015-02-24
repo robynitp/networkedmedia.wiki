@@ -21,11 +21,7 @@ Refer to the [notes on JSON](https://github.com/robynitp/networkedmedia/wiki/AJA
 
 **Publishing JSON**
 
-Post your JSON to [gist](https://gist.github.com/). Gist is a service run by github that lets you post code snippets online; you can log in with your github account. Paste your code, click "Create Public Gist", and you'll see that your code has a URL. 
-
-For example, here's the link to my gist with some json text: https://gist.github.com/robynitp/10153952
-
-Paste the link to your Gist on [[Class JSON feeds]]. 
+Publish your JSON to gist by forking my [example JSON gist](https://gist.github.com/robynitp/3ee8f3708d86dcde2e61) and replacing my code with your own. Make sure to validate your JSON using [JSON Editor Online](http://www.jsoneditoronline.org/). 
 
 #####JSON Tools
 - Chrome extension for viewing JSON files in the browser: https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en
