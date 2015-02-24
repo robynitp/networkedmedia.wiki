@@ -18,7 +18,7 @@ Dinos Koumoussis [3rd week assignment] (http://104.236.76.130:3211/)
 
 Hochien Shih [Survey] (http://104.236.59.251:3002/public2/photos.html)
 
-Jaclyn Wickham 
+Jaclyn Wickham [Week 3 Assignment] (http://104.236.207.110:3000/quiz.html)
 
 Jie Ding [week3](http://104.236.25.248:3222/)
 
