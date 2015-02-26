@@ -12,7 +12,7 @@ Dinos Koumoussis [p5 exercise] (http://104.236.76.130:3200/)
 
 Hochien Shih
 
-Jaclyn Wickham 
+Jaclyn Wickham [p5 Page] (http://104.236.207.110:3000/fireworks.html) [blog post] (http://www.jaclynwickham.com/?p=580)
 
 Jie Ding 
 
