@@ -1,4 +1,4 @@
-Ainsley O'Connell
+Ainsley O'Connell [Reading response] (http://www.ainsleyoc.com/netmedia/reading-response-art-and-the-api/)
 
 Ashley Cortez
 
