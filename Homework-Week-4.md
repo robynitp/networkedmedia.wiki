@@ -8,7 +8,7 @@ Chrisanthy Surya [p5 page](http://104.236.197.15:3200/weekp5.html)
 
 Clare Carroll
 
-Dinos Koumoussis
+Dinos Koumoussis [p5 exercise] (http://104.236.76.130:3200/)
 
 Hochien Shih
 
