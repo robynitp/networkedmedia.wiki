@@ -14,7 +14,7 @@ Hochien Shih
 
 Jaclyn Wickham [p5 Page] (http://104.236.207.110:3000/fireworks.html) [blog post] (http://www.jaclynwickham.com/?p=580)
 
-Jie Ding 
+Jie Ding [P5](http://104.236.25.248:3222/)
 
 Jie Dong
 
