@@ -24,6 +24,6 @@ Pierre Depaz
 
 Sisa B. Holguín 
 
-Tanya Campbell [page](104.236.197.101:3914) & blog post
+Tanya Campbell [page](http://104.236.197.101:3914) & blog post
 
 Yang Xu
