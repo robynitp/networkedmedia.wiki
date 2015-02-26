@@ -2,7 +2,7 @@ Ainsley O'Connell
 
 Ashley Cortez
 
-Caroline Chiu 
+Caroline Chiu [Reading](http://www.crispythought.com/reading-response-art-and-the-api/)
 
 Chrisanthy Surya [p5 page](http://104.236.197.15:3200/weekp5.html) 
 
