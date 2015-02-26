@@ -22,7 +22,7 @@ Julian K Hyde [Blog Post] (http://itp-thejhyde.tumblr.com/post/112003083858/ive-
 
 Pierre Depaz [good tv] (http://104.236.239.60:2046/p5.html)
 
-Sisa B. Holguín 
+Sisa B. Holguín [blog post](http://www.itp.sisabueno.com/response-to-art-and-the-api/)
 
 Tanya Campbell [page](http://104.236.197.101:3914) & [blog post](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
