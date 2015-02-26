@@ -18,7 +18,7 @@ Jie Ding [P5](http://104.236.25.248:3222/) | [blog](https://jiedingdesign.wordpr
 
 Jie Dong
 
-Julian K Hyde [Blog Post] (http://itp-thejhyde.tumblr.com/post/112003083858/ive-actually-made-some-art-that-uses-api-in-the), [Ball Bounce] (http://104.236.196.149:3000/BallBounce.html)
+Julian K Hyde [Blog Post] (http://itp-thejhyde.tumblr.com/post/112003083858/ive-actually-made-some-art-that-uses-api-in-the), [Ball Bounce] (http://104.236.196.149:3000/BallBounce.html), [Boxes](http://104.236.196.149:3000/boxes.html)
 
 Pierre Depaz 
 
