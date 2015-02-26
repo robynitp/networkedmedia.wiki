@@ -6,7 +6,7 @@ Caroline Chiu [Reading](http://www.crispythought.com/reading-response-art-and-th
 
 Chrisanthy Surya [p5 page](http://104.236.197.15:3200/weekp5.html) 
 
-Clare Carroll
+Clare Carroll [blog post w/ hw] (http://networkedmedia2015.tumblr.com/)
 
 Dinos Koumoussis [p5 exercise] (http://104.236.76.130:3200/)
 
