@@ -24,6 +24,6 @@ Pierre Depaz
 
 Sisa B. Holguín 
 
-Tanya Campbell [page](http://104.236.197.101:3914) & blog post
+Tanya Campbell [page](http://104.236.197.101:3914) & [blog post](http://www.tanyacampbell.org/category/comm-lab-networked-media)
 
 Yang Xu  [P5](http://104.236.239.239:3000/p5w.html) | [Blog](https://yangnetmedia.wordpress.com/2015/02/26/19/)
