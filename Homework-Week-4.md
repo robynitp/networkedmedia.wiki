@@ -16,7 +16,7 @@ Jaclyn Wickham [p5 Page] (http://104.236.207.110:3000/fireworks.html) [blog post
 
 Jie Ding [P5](http://104.236.25.248:3222/) | [blog](https://jiedingdesign.wordpress.com/2015/02/26/art-and-the-api-week4/)
 
-Jie Dong [blog](https://jiedong.wordpress.com/) | P5 (file:///private/var/folders/gf/0hfs7lr90ts6_07q14xjnjy40000gn/T/7b0f829a-c930-44c2-8b85-f2551464927e/root/public/four.html)
+Jie Dong [blog](https://jiedong.wordpress.com/) | P5 (http://104.236.243.219:3222/four.html)
 
 Julian K Hyde [Blog Post] (http://itp-thejhyde.tumblr.com/post/112003083858/ive-actually-made-some-art-that-uses-api-in-the), [Ball Bounce] (http://104.236.196.149:3000/BallBounce.html), [Boxes](http://104.236.196.149:3000/boxes.html)
 
