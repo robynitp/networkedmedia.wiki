@@ -10,7 +10,7 @@ Clare Carroll [blog post w/ hw] (http://networkedmedia2015.tumblr.com/)
 
 Dinos Koumoussis [p5 exercise] (http://104.236.76.130:3200/)
 
-Hochien Shih   [p5 Page] (http://104.236.59.251:3002/hw4/index.html)
+Hochien Shih   [p5 Page] (http://104.236.59.251:3002/hw4/index.html)[][blog](http://hs1718.blogspot.com/2015/02/art-and-api.html?m=1)
 
 Jaclyn Wickham [p5 Page] (http://104.236.207.110:3000/fireworks.html) [blog post] (http://www.jaclynwickham.com/?p=580)
 
