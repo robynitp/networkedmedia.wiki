@@ -4,7 +4,7 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 
 ---
 
-Ainsley O'Connell
+Ainsley O'Connell [Oscars fashion poll] (http://104.236.197.236:8080/HW_JS/mypoll_v4.html)
 
 Ashley Cortez [Moz & Macabre] (http://104.236.237.126:3222/picarray.html)
 
