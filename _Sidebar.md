@@ -30,3 +30,4 @@
 
 *Week 5*
 * [[Week 5 Notes]]
+* [[Instagram API How To]]
