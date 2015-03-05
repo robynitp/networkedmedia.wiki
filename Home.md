@@ -103,7 +103,7 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 * Drawing to Canvas with P5
 * Manipulating the DOM with P5
 
-**Details:** [[Week 4 Notes]] <--- read this!
+**Details:** [[Week 4 Notes]] 
 
 **Assignment**
 
@@ -119,17 +119,17 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 1. Publish some JSON data of your own by forking [this gist](https://gist.github.com/robynitp/3ee8f3708d86dcde2e61). Delete my example data and add your own. It can be anything: a list of your favorite songs, statistics on global warming, the number of steps you took in a day. It should be in valid JSON. Use [JSON Editor Online](http://www.jsoneditoronline.org/) to check if your JSON is valid.
 1. Create a page that uses JSON data from an outside source, like OpenWeatherMap, NYC Open Data, or Instagram, and manipulates DOM elements based on the data. For example, show images of snow when it's snowing outside.
 
-### Week 6: Server-side Data Storage
+### Week 6: Server-side Data & Data Storage
 * GET, POST, and Forms
 * Servi database
 * Data storage options
-* Project proposals
+
+**Details:** [[Week 6 Notes]] 
 
 **Assignment**
+Your final project may focus on server-side or client-side programming or both. Even you focus on the client-side, you should create a server with Node and Servi that serves static files (if needed) **and** uses at least one additional feature available in Servi, such as routing, templating, or a database.
 
-* Work on Projects
-* Additional topics as time and interest allow
-
+Please email me your (informal) project proposal by **Tuesday March 7 at 12 noon**. If you are not sure what direction to go with your project, I am happy to help you figure out a plan, either in person or over email. 
 
 ### Week 7: Presentations
 
