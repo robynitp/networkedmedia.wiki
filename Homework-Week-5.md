@@ -18,7 +18,7 @@ Jie Ding
 
 Jie Dong
 
-Julian K Hyde [Your Location Simulator](http://104.236.196.149:3000/APIProject/)
+Julian K Hyde [Your Location Simulator](http://104.236.196.149:3000/APIProject/), [JSON] (https://gist.github.com/TheJhyde/c5f072e9fea15ee87ab6)
 
 Pierre Depaz 
 
