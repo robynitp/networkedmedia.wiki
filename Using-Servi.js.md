@@ -40,8 +40,8 @@ Define a variable in a route by using a colon (`:`) in front of the variable nam
 
 See the following scripts in the repo for examples using parameter variables:
 
-* https://github.com/robynitp/networkedmedia/tree/master/10-server-side/01-servi-userprofiles/server.js
-* https://github.com/robynitp/networkedmedia/blob/master/10-server-side/02-servi-userprofiles-data/server.js
+* https://github.com/robynitp/networkedmedia/blob/master/week6/01-servi-userprofiles/server.js
+* https://github.com/robynitp/networkedmedia/blob/master/week6/02-servi-userprofiles-data/server.js
 
 ### Forms
 #####The query string
@@ -73,7 +73,7 @@ function handleQuery(request){
 ```
 
 See the following folder in the repo for a form example using GET: 
-https://github.com/robynitp/networkedmedia/tree/master/10-server-side/03-servi-form-get
+https://github.com/robynitp/networkedmedia/tree/master/week6/03-servi-form-get
 
 ##### POST
 If we change the form "method" to "POST" the content is sent in a manner that we can't see in the URL. You would use this method for information that shouldn't be submitted more than once (such as entering a comment) or that shouldn't be visible in the URL such as username/password:
@@ -98,7 +98,7 @@ function handleQuery(request){
 }		
 ```		
 See the following folder in the repo for a form example using POST: 
-https://github.com/robynitp/networkedmedia/tree/master/10-server-side/04-servi-form-post
+https://github.com/robynitp/networkedmedia/tree/master/week6/04-servi-form-post
 
 ### The Servi database
 ####Saving Data
@@ -150,7 +150,7 @@ function viewData(request) {
 }
 ```
 
-See this Servi database example in the repo: https://github.com/robynitp/networkedmedia/blob/master/10-server-side/06-servi-db/server.js
+See this Servi database example in the repo: https://github.com/robynitp/networkedmedia/blob/master/week6/08-servi-db/server.js
 
 For more info on using the Servi database, see the [Servi documentation](https://github.com/antiboredom/servi.js/wiki#database-get-data).
 
@@ -221,8 +221,9 @@ Then, using `request.render("my_template.html",data);`, you could hook it up to 
 
 See these template examples in the repo: 
 
-* https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05-servi-template
-* https://github.com/robynitp/networkedmedia/tree/master/10-server-side/05a-servi-template-loop
+* https://github.com/robynitp/networkedmedia/tree/master/week6/05-servi-template
+* https://github.com/robynitp/networkedmedia/tree/master/week6/06-servi-template-loop
+* https://github.com/robynitp/networkedmedia/tree/master/week6/07-servi-template-data
 
 #####More Servi documentation
 See the [Servi.js github wiki](https://github.com/antiboredom/servi.js/wiki) for more documentation.
