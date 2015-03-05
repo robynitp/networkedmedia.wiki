@@ -38,3 +38,5 @@ _**Remotely**, on your Digital Ocean server_
 
 ---
 
+## Doing More with Servi
+In week one, we covered the first section, about routing, of the [[Using Sevi.js]] page. Now we'll move on to more things we can do with Servi, like processing forms, using a databases, and templating. **Please Read and try the examples on [[Using Sevi.js]]**.
