@@ -32,6 +32,7 @@
 * [[Week 5 Notes]]
 * [[Ajax, JSON, APIs]]
 * [[Instagram API How To]]
+* **[[Submit your Homework | Homework Week 5 ]]**
 
 *Week 6*
 * [[Week 6 Notes]]
