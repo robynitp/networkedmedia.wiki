@@ -10,7 +10,7 @@ With Node and Servi on server side, we're going to intercept the request, decide
 
 ----
 
-## Tools and Workflow
+### Review: Tools and Workflow
 When we were just serving static files from our node server (the server.js file), we just started the server once and uploaded any new code to the public folder. Now that we're back with node and servi, we will have to restart the server when we make changes to the node (server-side) Javascript.
 
 As a reminder, here's what your toolset and workflow might look like:
@@ -35,3 +35,6 @@ _**Remotely**, on your Digital Ocean server_
     Run `node NAME_OF_YOUR_JAVASCRIPT_FILE.js`. Servi will tell you which port it is running on. If you did not set a port explicitly, it will usually be port 3000. Once you have it working like you want, you can run it with `forever` instead, as we've discussed in class and is [documented on this wiki here](https://github.com/robynitp/networkedmedia/wiki/Web-Servers-with-Servi#keep-it-running-optional-for-now).
 
 1. Test in the **browser**, just as you did locally. This time, instead of localhost, you'll go to your IP address. For example, `http://123.456.78:3000`
+
+---
+
