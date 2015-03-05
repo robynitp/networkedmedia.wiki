@@ -8,7 +8,7 @@ Caroline Chiu
 
 [Clare Carroll] (http://104.236.62.203:1165/designertools)
 
-Dinos Koumoussis
+Dinos Koumoussis (http://104.236.76.130:3200/)
 
 Hochien Shih
 
