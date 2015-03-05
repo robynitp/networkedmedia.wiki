@@ -32,3 +32,7 @@
 * [[Week 5 Notes]]
 * [[Ajax, JSON, APIs]]
 * [[Instagram API How To]]
+
+*Week 6*
+* [[Week 6 Notes]]
+* [[Using Servi.js]]
