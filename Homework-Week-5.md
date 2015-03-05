@@ -26,4 +26,4 @@ Sisa B. Holguín
 
 Tanya Campbell 
 
-Yang Xu
+Yang Xu [Earthquake](http://104.236.239.239:3000/w5/assign/map.html)
