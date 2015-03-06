@@ -16,7 +16,7 @@ Hochien Shih [Tell Me Where I am](http://104.236.59.251:3002/hw5/tellMeMyLocatio
 
 Jie Ding [weather](http://104.236.25.248:3222/api/api_demo.html)
 
-Jie Dong
+Jie Dong [JSON](https://gist.github.com/jiedongnyu/7b07189ccdd36cff994f#file-json)
 
 Julian K Hyde [Your Location Simulator](http://104.236.196.149:3000/APIProject/), [JSON] (https://gist.github.com/TheJhyde/c5f072e9fea15ee87ab6)
 
