@@ -12,7 +12,7 @@ Dinos Koumoussis (http://104.236.76.130:3200/)
 
 Hochien Shih [Tell Me Where I am](http://104.236.59.251:3002/hw5/tellMeMyLocation.html)
 
-Jaclyn Wickham 
+[Jaclyn Wickham] (http://104.236.207.110:3000/weatherapp.html)
 
 Jie Ding [weather](http://104.236.25.248:3222/api/api_demo.html)
 
