@@ -8,7 +8,7 @@ Caroline Chiu [JSON](https://gist.github.com/CarChi/cfe0ef89865c3f50bf41)
 
 Clare Carroll [use of apis (offline)] (http://104.236.62.203:1184/designertools/) [JSON] (https://gist.github.com/claremcarroll/5530d9ab66a837a81067)
 
-Dinos Koumoussis (http://104.236.76.130:3200/)
+Dinos Koumoussis (http://104.236.76.130:3200/) [JSON](https://gist.github.com/koumou92/f3f0713cbf3b4eeea2dd)
 
 Hochien Shih [Tell Me Where I am](http://104.236.59.251:3002/hw5/tellMeMyLocation.html)
 
