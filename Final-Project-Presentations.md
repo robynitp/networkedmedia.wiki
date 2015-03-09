@@ -1,4 +1,4 @@
-_Final Project Presentations, Monday, December 8, 3:20pm_
+_Final Project Presentations, Thurs. March 12, 2015_
 ##### Add your name to a slot and cross out your name from the list at the bottom 
 
 _Add the URL to your final project write-up on your blog_
@@ -37,7 +37,7 @@ _Add the URL to your final project write-up on your blog_
 
 #####Not signed up yet:
 
-* ~~Cross out when you sign up~~
+* ~~Cross out your name when you sign up~~
 
 * Ainsley
 
