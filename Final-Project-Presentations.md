@@ -3,32 +3,32 @@ _Final Project Presentations, Monday, December 8, 3:20pm_
 
 _Add the URL to your final project write-up on your blog_
 
-1. 
+1.
 
-2. 
+2.
 
-3. 
+3.
 
-4. 
+4.
 
-5. 
+5.
 
-6. 
+6.
 
-7. 
+7.
 
-8. 
+8.
 
-9. 
+9.
 
-10. 
+10.
 
-11. 
-
+11.
+ 
 12.
 
-13. 
-
+13.
+ 
 14.
 
 15.
@@ -36,19 +36,35 @@ _Add the URL to your final project write-up on your blog_
 -----
 
 #####Not signed up yet:
+
 * ~~Cross out when you sign up~~
-*Ainsley
-*Ashley
-*Caroline
-*Chrisanthy 
-*Clare
-*Dinos
-*Hochien
-*Jaclyn
-*Jie Ding 
-*Jie Dong
-*Julian
-*Pierre 
-*Sisa 
-*Tanya 
-*Yang 
+
+* Ainsley
+
+* Ashley 
+
+* Caroline
+
+* Chrisanthy 
+
+* Clare
+
+* Dinos
+
+* Hochien
+
+* Jaclyn
+
+* Jie Ding
+ 
+* Jie Dong
+
+* Julian
+
+* Pierre
+ 
+* Sisa 
+
+* Tanya 
+
+* Yang 
