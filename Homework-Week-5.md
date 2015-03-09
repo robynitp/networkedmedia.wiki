@@ -6,7 +6,7 @@ Caroline Chiu [JSON](https://gist.github.com/CarChi/cfe0ef89865c3f50bf41)
 
 [Chrisanthy Surya] (http://104.236.197.15:3200/apihw3/broadway_api.html)
 
-[Clare Carroll] (http://104.236.62.203:1184/designertools/)
+Clare Carroll [use of apis (offline)] (http://104.236.62.203:1184/designertools/) [JSON] (https://gist.github.com/claremcarroll/5530d9ab66a837a81067)
 
 Dinos Koumoussis (http://104.236.76.130:3200/)
 
