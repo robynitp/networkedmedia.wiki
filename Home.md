@@ -127,7 +127,7 @@ Create an interactive HTML/CSS page using Javascript. It should incorporate even
 **Details:** [[Week 6 Notes]] 
 
 **Assignment**
-Your final project may focus on server-side or client-side programming or both. Even you focus on the client-side, you should create a server with Node and Servi that serves static files (if needed) **and** uses at least one additional feature available in Servi, such as routing, templating, or a database.
+Your final project may focus on server-side or client-side programming or both.
 
 Please email me your (informal) project proposal by **Tuesday March 10 at 12 noon**. If you are not sure what direction to go with your project, I am happy to help you figure out a plan, either in person or over email. 
 
