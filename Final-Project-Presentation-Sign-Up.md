@@ -7,7 +7,7 @@ _Add the URL to your final project write-up on your blog_
 
 2.
 
-3. Jaclyn Wickham
+3.Jaclyn Wickham
 
 4.
 
