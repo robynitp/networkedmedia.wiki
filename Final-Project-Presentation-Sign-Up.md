@@ -25,7 +25,7 @@ _Add the URL to your final project write-up on your blog_
 
 10. Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
 
-11. Hochien [http://hs1718.blogspot.com]
+11. Hochien (http://hs1718.blogspot.com)
  
 12. Sisa
 
