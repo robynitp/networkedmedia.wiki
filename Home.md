@@ -132,7 +132,8 @@ Your final project may focus on server-side or client-side programming or both.
 Please email me your (informal) project proposal by **Tuesday March 10 at 12 noon**. If you are not sure what direction to go with your project, I am happy to help you figure out a plan, either in person or over email. 
 
 ### Week 7: Presentations
-
+**Assignment**
+Document your final project in a blog post. If your project uses backend code, include that code in your post (or link to a gist or other code file).
 
 ##Resources
 
