@@ -9,7 +9,7 @@ _Add the URL to your final project write-up on your blog_
 
 3.Jaclyn Wickham
 
-4.
+4. Chrisanthy Surya
 
 5.
 
@@ -45,7 +45,7 @@ _Add the URL to your final project write-up on your blog_
 
 * Caroline
 
-* Chrisanthy 
+* ~~Chrisanthy~~
 
 * Clare
 
