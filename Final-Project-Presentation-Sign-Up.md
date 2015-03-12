@@ -21,7 +21,7 @@ _Add the URL to your final project write-up on your blog_
 
 8. Caroline Chiu
 
-9. 
+9. Pierre [project link](http://104.236.239.60:2046/submittracks.html)
 
 10. Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
 
@@ -63,7 +63,7 @@ _Add the URL to your final project write-up on your blog_
 
 * ~~Julian~~
 
-* Pierre
+* ~~Pierre~~
  
 * ~~Sisa~~ 
 
