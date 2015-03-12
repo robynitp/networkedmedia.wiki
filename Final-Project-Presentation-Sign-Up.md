@@ -29,7 +29,7 @@ _Add the URL to your final project write-up on your blog_
  
 12. Sisa
 
-13. 
+13. Ashley
  
 14. Tanya Campbell ["project concept" --> [le site](http://104.236.197.101:3914/week6final/posflower.html?) ]
 15. 
@@ -42,7 +42,7 @@ _Add the URL to your final project write-up on your blog_
 
 * ~~Ainsley~~
 
-* Ashley 
+* ~~Ashley~~ 
 
 * ~~Caroline~~
 
