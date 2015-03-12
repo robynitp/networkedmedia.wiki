@@ -5,7 +5,7 @@ _Add the URL to your final project write-up on your blog_
 
 1. Dinos Koumoussis (will run the project on a local server. Cannot access my server)
 
-2.
+2. Ainsley O'Connell
 
 3.Jaclyn Wickham
 
@@ -39,7 +39,7 @@ _Add the URL to your final project write-up on your blog_
 
 * ~~Cross out your name when you sign up~~
 
-* Ainsley
+* ~~Ainsley~~
 
 * Ashley 
 
