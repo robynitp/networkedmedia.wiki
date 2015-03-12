@@ -66,6 +66,6 @@ _Add the URL to your final project write-up on your blog_
  
 * ~~Sisa~~ 
 
-~~* Tanya ~~
+*Tanya
 
 * Yang 
