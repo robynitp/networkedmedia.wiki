@@ -3,6 +3,8 @@ _Final Project Presentations, Thurs. March 12, 2015_
 
 _Add the URL to your final project write-up on your blog_
 
+---
+
 1. Dinos Koumoussis (will run the project on a local server. Cannot access my server)
 
 2. Ainsley O'Connell
@@ -21,11 +23,11 @@ _Add the URL to your final project write-up on your blog_
 
 9.
 
-10. Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
+10.Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
 
-11. Hochien
+11.Hochien
  
-12. Sisa
+12.Sisa
 
 13.
  
