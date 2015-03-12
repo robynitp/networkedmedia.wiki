@@ -25,7 +25,7 @@ _Add the URL to your final project write-up on your blog_
 
 11. Hochien
  
-12.
+12. Sisa
 
 13.
  
@@ -63,7 +63,7 @@ _Add the URL to your final project write-up on your blog_
 
 * Pierre
  
-* Sisa 
+* ~~Sisa~~ 
 
 * Tanya 
 
