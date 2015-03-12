@@ -9,31 +9,31 @@ _Add the URL to your final project write-up on your blog_
 
 2. Ainsley O'Connell
 
-3.Jaclyn Wickham
+3. Jaclyn Wickham
 
-4.[Chrisanthy Surya](http://alilsegue.net/2015/03/12/circling-flower-illusion-webpage/)
+4. [Chrisanthy Surya](http://alilsegue.net/2015/03/12/circling-flower-illusion-webpage/)
 
-5.
+5. 
 
-6.
+6. 
 
-7.jie ding
+7. jie ding
 
-8.Caroline Chiu
+8. Caroline Chiu
 
-9.
+9. 
 
-10.Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
+10. Jie Dong [Proposal](https://jiedong.wordpress.com/2015/03/12/week-6-project/)
 
-11.Hochien
+11. Hochien
  
-12.Sisa
+12. Sisa
 
-13.
+13. 
  
-14.
+14. 
 
-15.
+15. 
 
 -----
 
