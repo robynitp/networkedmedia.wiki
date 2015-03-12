@@ -17,7 +17,7 @@ _Add the URL to your final project write-up on your blog_
 
 6. Julian Hyde
 
-7. Jie Ding[Proposal](https://jiedingdesign.wordpress.com/2015/03/12/networked-media-project-proposal/)[web](http://104.236.25.248:3222/weather/index.html)
+7. Jie Ding[Proposal](https://jiedingdesign.wordpress.com/2015/03/12/networked-media-project-proposal/)|[web](http://104.236.25.248:3222/weather/index.html)
 
 8. Caroline Chiu
 
