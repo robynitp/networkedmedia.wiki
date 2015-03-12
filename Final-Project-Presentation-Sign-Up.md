@@ -17,7 +17,7 @@ _Add the URL to your final project write-up on your blog_
 
 6. 
 
-7. jie ding
+7. Jie ding
 
 8. Caroline Chiu
 
@@ -57,7 +57,7 @@ _Add the URL to your final project write-up on your blog_
 
 * ~~Jaclyn~~
 
-* Jie Ding
+* ~~Jie Ding~~
  
 * ~~Jie Dong~~
 
