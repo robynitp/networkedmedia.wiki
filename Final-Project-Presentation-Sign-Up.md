@@ -17,7 +17,7 @@ _Add the URL to your final project write-up on your blog_
 
 6. Julian Hyde
 
-7. Jie Ding
+7. [Jie Ding](https://jiedingdesign.wordpress.com/2015/03/12/networked-media-project-proposal/)
 
 8. Caroline Chiu
 
