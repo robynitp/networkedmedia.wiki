@@ -15,7 +15,7 @@ _Add the URL to your final project write-up on your blog_
 
 5. [Clare] (http://104.236.62.203:1194/generator/info)
 
-6. 
+6. Julian Hyde
 
 7. Jie Ding
 
@@ -61,7 +61,7 @@ _Add the URL to your final project write-up on your blog_
  
 * ~~Jie Dong~~
 
-* Julian
+* ~~Julian~~
 
 * Pierre
  
