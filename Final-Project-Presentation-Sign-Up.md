@@ -19,7 +19,7 @@ _Add the URL to your final project write-up on your blog_
 
 7. Jie Ding[Proposal](https://jiedingdesign.wordpress.com/2015/03/12/networked-media-project-proposal/)|[web](http://104.236.25.248:3222/weather/index.html)
 
-8. Caroline Chiu
+8. Caroline Chiu [HK Umbrella Movement](http://104.131.170.249:8000/)
 
 9. Pierre [project link](http://104.236.239.60:2046/submittracks.html)
 
