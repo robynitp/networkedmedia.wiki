@@ -15,7 +15,7 @@ _Add the URL to your final project write-up on your blog_
 
 5. [Clare] (http://104.236.62.203:1194/generator/info)
 
-6. Julian Hyde (http://104.236.196.149:1986/)[Microscope]
+6. Julian Hyde [Microscope](http://104.236.196.149:1986/)
 
 7. Jie Ding[Proposal](https://jiedingdesign.wordpress.com/2015/03/12/networked-media-project-proposal/)|[web](http://104.236.25.248:3222/weather/index.html)
 
