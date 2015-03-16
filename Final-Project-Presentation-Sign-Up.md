@@ -32,7 +32,7 @@ _Add the URL to your final project write-up on your blog_
 13. Ashley [Worth Map](http://104.236.237.126:3222/worldmap.html)
  
 14. Tanya Campbell ["project concept" --> [le site](http://104.236.197.101:3914/week6final/posflower.html?) ]
-15. Yang Xu [Guess %](http://104.236.239.239:3000/final/level1.html)
+15. Yang Xu [Guess %](http://104.236.239.239:3000/final/level1.html)| [Blog](https://yangnetmedia.wordpress.com/2015/03/16/final-project-guess-percentage/)
 
 -----
 
