@@ -9,7 +9,7 @@ _Add the URL to your final project write-up on your blog_
 
 2. Ainsley O'Connell [Morning Dashboard] (http://104.236.197.236:8080/HW_final/NM_final_v5.html)
 
-3. Jaclyn Wickham
+3. Jaclyn Wickham [Blog] (http://www.jaclynwickham.com/?p=588)
 
 4. [Chrisanthy Surya](http://alilsegue.net/2015/03/12/circling-flower-illusion-webpage/)
 
