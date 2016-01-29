@@ -1,4 +1,6 @@
-# Comm Lab Networked Media Syllabus
+# Networked Media Syllabus
+New York University, Interactive Telecommunications Program
+
 Spring 2015
 
 Thursday 6:30 - 9pm, Jan. 29 - Mar. 12 (7 weeks)
